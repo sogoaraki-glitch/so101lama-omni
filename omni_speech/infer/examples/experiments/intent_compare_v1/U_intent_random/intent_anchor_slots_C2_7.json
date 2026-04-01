@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_8",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "NO",
+      "sentence": "Well...  Let me think about that for a moment.",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 8,
+      "start_ms": 0.0,
+      "end_ms": 2400.0,
+      "duration_ms": 2400.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 1,
+      "span_end_idx": 1,
+      "anchor_text": "let",
+      "anchor_start_ms": 340.0,
+      "anchor_end_ms": 500.0,
+      "reason": "[NO] marker",
+      "gesture_id": "NO_HEAD_SHAKE",
+      "gesture_start_ms": -180.0,
+      "gesture_end_ms": 2220.0,
+      "gesture_peak_ms": 420.0,
+      "word_peak_ms": 420.0,
+      "intent": "NO",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=NO]Well...  Let me think about that for a moment.",
+  "intent_text_raw": "Well... [NO] Let me think about that for a moment.",
+  "intent_labels": [
+    "NO"
+  ],
+  "speech_text": "Well...  Let me think about that for a moment.",
+  "text": "Well,\nlet me think about that for a moment."
+}

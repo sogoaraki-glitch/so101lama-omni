@@ -1,0 +1,14 @@
+{
+  "utterance_id": "question_robot_13",
+  "gesture_slots": [
+    {
+      "slot_id": "beat_1",
+      "span_start_index": 5,
+      "span_end_idx": 5,
+      "anchor_text": "me",
+      "anchor_start_ms": 1260.0,
+      "anchor_end_ms": 1360.0,
+      "reason": "uniform beat (non-context)"
+    }
+  ]
+}

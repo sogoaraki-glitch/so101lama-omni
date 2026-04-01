@@ -1,0 +1,804 @@
+{
+  "experiment_id": "intent_compare_v1",
+  "source_json": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiment_intent_compare.json",
+  "conditions": [
+    {
+      "cond_id": "C0",
+      "desc": "no_gesture"
+    },
+    {
+      "cond_id": "C1",
+      "desc": "non_context_gesture"
+    },
+    {
+      "cond_id": "C2",
+      "desc": "context_aware_gesture"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "U_intent_correct",
+      "notes": [
+        "intent_correct"
+      ],
+      "turns": [
+        {
+          "role": "robot",
+          "text": "[GREET] Hello there. This unit is happy to see you.",
+          "utterance_index": 0,
+          "utterance_id": "question_robot_1",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/0_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_0.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_0.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_0.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_0.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_0.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_0.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "I have checked the results. [YES] That is absolutely correct.",
+          "utterance_index": 1,
+          "utterance_id": "question_robot_2",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/1_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_1.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_1.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_1.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_1.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_1.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_1.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "I am afraid I cannot do that. [NO] That is not possible.",
+          "utterance_index": 2,
+          "utterance_id": "question_robot_3",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/2_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_2.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_2.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_2.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_2.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_2.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_2.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "You have been very helpful. [THANKS] Thank you very much.",
+          "utterance_index": 3,
+          "utterance_id": "question_robot_4",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/3_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_3.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_3.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_3.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_3.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_3.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_3.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Oh, I made a mistake. [SORRY] I am terribly sorry.",
+          "utterance_index": 4,
+          "utterance_id": "question_robot_5",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/4_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_4.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_4.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_4.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_4.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_4.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_4.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Please listen carefully. [ATTN] Look at this point here.",
+          "utterance_index": 5,
+          "utterance_id": "question_robot_6",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/5_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_5.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_5.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_5.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_5.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_5.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_5.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "I see what you mean. [ACK] Please continue your story.",
+          "utterance_index": 6,
+          "utterance_id": "question_robot_7",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/6_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_6.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_6.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_6.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_6.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_6.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_6.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Well... [THINK] Let me think about that for a moment.",
+          "utterance_index": 7,
+          "utterance_id": "question_robot_8",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/7_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_7.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_7.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_7.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_7.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_7.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_7.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "First we do step A. [EXPLAIN] Then we move on to step B.",
+          "utterance_index": 8,
+          "utterance_id": "question_robot_9",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/8_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_8.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_8.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_8.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_8.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_8.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_8.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Remember this rule. It is [EMPHASIS] extremely important.",
+          "utterance_index": 9,
+          "utterance_id": "question_robot_10",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/9_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_9.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_9.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_9.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_9.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_9.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_9.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "If you look here, [SHOW] you can see the specific details.",
+          "utterance_index": 10,
+          "utterance_id": "question_robot_11",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/10_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_10.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_10.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_10.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_10.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_10.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_10.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "If you are interested, [OFFER] please feel free to take one.",
+          "utterance_index": 11,
+          "utterance_id": "question_robot_12",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/11_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_11.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_11.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_11.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_11.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_11.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_11.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Excuse me. [REQUEST] Could you help me with this task?",
+          "utterance_index": 12,
+          "utterance_id": "question_robot_13",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/12_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_12.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_12.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_12.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_12.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_12.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_12.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "I have an idea. [SUGGEST] Why don't we try this method?",
+          "utterance_index": 13,
+          "utterance_id": "question_robot_14",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/13_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_13.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_13.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_13.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_13.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_13.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_13.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "That concludes our session. [CLOSE] Goodbye, and have a nice day.",
+          "utterance_index": 14,
+          "utterance_id": "question_robot_15",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/14_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_14.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_14.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_14.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_14.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_14.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_14.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "And now... [OTHER] let's see what happens next.",
+          "utterance_index": 15,
+          "utterance_id": "question_robot_16",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/15_pred.wav",
+          "alignment_json": "U_intent_correct/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_correct/intent_anchor_input_15.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C0_15.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C1_15.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C1_15.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_correct/intent_anchor_slots_C2_15.json",
+              "gesture_plan_lines": "U_intent_correct/gesture_plan_lines_C2_15.tsv"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": "U_intent_random",
+      "notes": [
+        "intent_random"
+      ],
+      "turns": [
+        {
+          "role": "robot",
+          "text": "[SORRY] Hello there. This unit is happy to see you.",
+          "utterance_index": 0,
+          "utterance_id": "question_robot_1",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/0_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_0.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_0.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_0.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_0.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_0.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_0.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "I have checked the results. [GREET] That is absolutely correct.",
+          "utterance_index": 1,
+          "utterance_id": "question_robot_2",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/1_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_1.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_1.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_1.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_1.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_1.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_1.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "I am afraid I cannot do that. [EMPHASIS] That is not possible.",
+          "utterance_index": 2,
+          "utterance_id": "question_robot_3",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/2_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_2.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_2.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_2.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_2.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_2.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_2.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "You have been very helpful. [EXPLAIN] Thank you very much.",
+          "utterance_index": 3,
+          "utterance_id": "question_robot_4",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/3_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_3.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_3.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_3.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_3.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_3.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_3.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Oh, I made a mistake. [EXPLAIN] I am terribly sorry.",
+          "utterance_index": 4,
+          "utterance_id": "question_robot_5",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/4_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_4.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_4.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_4.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_4.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_4.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_4.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Please listen carefully. [SORRY] Look at this point here.",
+          "utterance_index": 5,
+          "utterance_id": "question_robot_6",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/5_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_5.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_5.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_5.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_5.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_5.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_5.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "I see what you mean. [THANKS] Please continue your story.",
+          "utterance_index": 6,
+          "utterance_id": "question_robot_7",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/6_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_6.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_6.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_6.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_6.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_6.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_6.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Well... [NO] Let me think about that for a moment.",
+          "utterance_index": 7,
+          "utterance_id": "question_robot_8",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/7_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_7.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_7.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_7.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_7.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_7.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_7.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "First we do step A. [SUGGEST] Then we move on to step B.",
+          "utterance_index": 8,
+          "utterance_id": "question_robot_9",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/8_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_8.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_8.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_8.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_8.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_8.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_8.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Remember this rule. It is [YES] extremely important.",
+          "utterance_index": 9,
+          "utterance_id": "question_robot_10",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/9_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_9.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_9.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_9.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_9.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_9.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_9.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "If you look here, [GREET] you can see the specific details.",
+          "utterance_index": 10,
+          "utterance_id": "question_robot_11",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/10_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_10.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_10.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_10.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_10.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_10.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_10.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "If you are interested, [NO] please feel free to take one.",
+          "utterance_index": 11,
+          "utterance_id": "question_robot_12",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/11_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_11.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_11.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_11.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_11.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_11.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_11.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "Excuse me. [ACK] Could you help me with this task?",
+          "utterance_index": 12,
+          "utterance_id": "question_robot_13",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/12_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_12.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_12.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_12.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_12.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_12.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_12.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "I have an idea. [THINK] Why don't we try this method?",
+          "utterance_index": 13,
+          "utterance_id": "question_robot_14",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/13_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_13.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_13.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_13.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_13.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_13.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_13.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "That concludes our session. [GREET] Goodbye, and have a nice day.",
+          "utterance_index": 14,
+          "utterance_id": "question_robot_15",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/14_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_14.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_14.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_14.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_14.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_14.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_14.tsv"
+            }
+          }
+        },
+        {
+          "role": "robot",
+          "text": "And now... [ACK] let's see what happens next.",
+          "utterance_index": 15,
+          "utterance_id": "question_robot_16",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/15_pred.wav",
+          "alignment_json": "U_intent_random/answer_alignment.json",
+          "intent_anchor_input_json": "U_intent_random/intent_anchor_input_15.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C0_15.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C1_15.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C1_15.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U_intent_random/intent_anchor_slots_C2_15.json",
+              "gesture_plan_lines": "U_intent_random/gesture_plan_lines_C2_15.tsv"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

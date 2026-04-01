@@ -1,0 +1,558 @@
+{
+  "GREET_WAVE_BOW": {
+    "intent": "GREET",
+    "gesture_type": "emblem",
+    "description": "Wave lightly, then do a small bow. Beat is at the bow's lowest point.",
+    "peak": 0,
+    "duration_s": 2.5,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/GREET_WAVE_BOW_ep3_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 3,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2.5,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "YES_SINGLE_NOD": {
+    "intent": "YES",
+    "gesture_type": "emblem",
+    "description": "Single nod. Beat is at the nod's lowest point (Z minimum).",
+    "duration_s": 2.2,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.32,
+      "max_duration_s": 3.52
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 0.567,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/YES_SINGLE_NOD_ep4_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 4,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2.2,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "NO_HEAD_SHAKE": {
+    "intent": "NO",
+    "gesture_type": "emblem",
+    "description": "Single head shake (left-right). Start before accent and reach max side angle at the accent.",
+    "duration_s": 2.4,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.44,
+      "max_duration_s": 3.84
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 0.6,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/NO_HEAD_SHAKE_ep5_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 5,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2.4,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "THANKS_BOW_HAPPY_NOD": {
+    "intent": "THANKS",
+    "gesture_type": "emblem",
+    "description": "Gentle bow to express thanks; optionally add a small upbeat nod after. Main beat is at the bow's lowest point.",
+    "duration_s": 2,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.2,
+      "max_duration_s": 3.2
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 0.833,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/THANKS_BOW_HAPPY_NOD_ep6_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 6,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "SORRY_DEEP_BOW": {
+    "intent": "SORRY",
+    "gesture_type": "emblem",
+    "description": "Deeper bow for apology with a soft return. Beat is at the deepest point (Z minimum).",
+    "duration_s": 2.733,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.6398,
+      "max_duration_s": 4.3728
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 0.667,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/SORRY_DEEP_BOW_ep7_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 7,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2.733,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "ATTN_DRAW_CIRCLE": {
+    "intent": "ATTN",
+    "gesture_type": "deictic",
+    "description": "Draw a small circle in front as if marking a point to get attention. Beat is at the front-most point.",
+    "duration_s": 2.867,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.7202,
+      "max_duration_s": 4.5872
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 0.4,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/ATTN_DRAW_CIRCLE_ep8_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 8,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2.867,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "ACK_DOUBLE_NOD": {
+    "intent": "ACK",
+    "gesture_type": "beat",
+    "description": "Two small nods to acknowledge. Beat is at the second nod's lowest point.",
+    "duration_s": 1.633,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 0.9798,
+      "max_duration_s": 2.6128
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 1,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/ACK_DOUBLE_NOD_ep9_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 9,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 1.633,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "THINK_HESITATE_SWAY": {
+    "intent": "THINK",
+    "gesture_type": "metaphorical",
+    "description": "Hesitation sway: small right-left motion as if thinking, then settle. Beat is at the first maximum sway.",
+    "duration_s": 2.467,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.4802,
+      "max_duration_s": 3.9472
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 0.467,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/THINK_HESITATE_SWAY_ep10_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 10,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2.467,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "EXPLAIN_FLOW_RIGHT_TO_LEFT": {
+    "intent": "EXPLAIN",
+    "gesture_type": "iconic",
+    "description": "Smooth right-to-left flowing motion, like laying out information. Beat is at the sweep midpoint.",
+    "duration_s": 3.8,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 2.28,
+      "max_duration_s": 6.08
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 1.233,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/EXPLAIN_FLOW_RIGHT_TO_LEFT_ep11_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 11,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 3.8,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "EMPHASIS_FORWARD_POP": {
+    "intent": "EMPHASIS",
+    "gesture_type": "beat",
+    "description": "Short, energetic forward stroke to emphasize a point. Beat is at the most forward point.",
+    "duration_s": 4.233,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 2.5398,
+      "max_duration_s": 6.7728
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 1.067,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/EMPHASIS_FORWARD_POP_ep12_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 12,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 4.233,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "ENUMERATE_ALTERNATE_SIDES": {
+    "intent": "ENUMERATE",
+    "gesture_type": "iconic",
+    "description": "Enumerate by alternating sides: item1 to right, item2 to left, item3 to right/center, etc. Beat is at each side arrival (peak here is first arrival).",
+    "peak": 0.55
+  },
+  "SHOW_DOUBLE_KNOCK": {
+    "intent": "SHOW",
+    "gesture_type": "deictic",
+    "description": "Double forward knock/tap to indicate 'look here'. Beat is at the second knock.",
+    "duration_s": 4.567,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 2.7402,
+      "max_duration_s": 7.3072
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 1.833,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/SHOW_DOUBLE_KNOCK_ep14_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 14,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 4.567,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "OFFER_FORWARD_THEN_PULL": {
+    "intent": "OFFER",
+    "gesture_type": "iconic",
+    "description": "Move forward to offer, then pull back slightly to yield space. Beat is at the forward-most point.",
+    "duration_s": 2.933,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.7598,
+      "max_duration_s": 4.6928
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 1.133,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/OFFER_FORWARD_THEN_PULL_ep15_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 15,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2.933,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "REQUEST_NUZZLE_LEAN": {
+    "intent": "REQUEST",
+    "gesture_type": "emblem",
+    "description": "Gently lean/approach as if asking (closer than neutral, softer than OFFER). Beat is at the closest point.",
+    "duration_s": 3.433,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 2.0598,
+      "max_duration_s": 5.4928
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 1.733,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/REQUEST_NUZZLE_LEAN_ep16_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 16,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 3.433,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "SUGGEST_RISE_IDEA": {
+    "intent": "SUGGEST",
+    "gesture_type": "metaphorical",
+    "description": "Small upward rise as if an idea just came up, then settle. Beat is at the top of the rise.",
+    "source_gesture_id": "SUGGEST_RIZE_IDEA",
+    "duration_s": 2.633,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.5798,
+      "max_duration_s": 4.2128
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 0.767,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/SUGGEST_RISE_IDEA_ep17_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 17,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 2.633,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "CLOSE_RETURN_TO_CENTER": {
+    "intent": "CLOSE",
+    "gesture_type": "discourse",
+    "description": "Return to a centered, settled posture to close the turn. Beat is at the center arrival.",
+    "duration_s": 3.2,
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 1.92,
+      "max_duration_s": 5.12
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 1.4,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/CLOSE_RETURN_TO_CENTER_ep19_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 19,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 3.2,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  },
+  "OTHER_PROSODY_PULL_PUSH": {
+    "intent": "OTHER",
+    "gesture_type": "beat",
+    "description": "Prosody-driven beat: pull back before accent, reach spatial peak at accent, then settle. If a forward gesture is scheduled, force-end the pull to align peaks.",
+    "robot": "so101_follower",
+    "llm_description": "",
+    "slot_constraints": {
+      "preferred_roles": [],
+      "compatible_roles": [],
+      "incompatible_roles": [],
+      "min_duration_s": 2.7,
+      "max_duration_s": 7.2
+    },
+    "notes": "Auto-added by extract_canonical.py",
+    "peak": 1.8,
+    "variants": {
+      "normal": {
+        "canonical": "/home/araki/so101_gestures/canonical_trajectories/OTHER_PROSODY_PULL_PUSH_ep20_take1.npz",
+        "source": {
+          "dataset": "so101-gestures-gesture-dict-test-peak",
+          "episode": 20,
+          "take": 1,
+          "repo_id": "araki/so101-gestures-v1"
+        },
+        "default_duration_s": 4.5,
+        "default_speed_scale": 1,
+        "scalable": true,
+        "speed_scale_range": [
+          0.8,
+          1.25
+        ]
+      }
+    }
+  }
+}

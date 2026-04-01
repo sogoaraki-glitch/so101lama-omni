@@ -1,0 +1,120 @@
+{
+  "utterance_id": "question_robot_16",
+  "text": "And now,\nlet's see what happens next.",
+  "language": "en",
+  "total_duration_ms": 2380.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "And",
+      "start_ms": 0.0,
+      "end_ms": 280.0,
+      "prosody": {
+        "mean_f0_hz": 148.047413196416,
+        "mean_energy_db": -22.835064328950025,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 80.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "now,",
+      "start_ms": 280.0,
+      "end_ms": 560.0,
+      "prosody": {
+        "mean_f0_hz": 182.90921911797335,
+        "mean_energy_db": -31.62416717923921,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "let's",
+      "start_ms": 560.0,
+      "end_ms": 860.0,
+      "prosody": {
+        "mean_f0_hz": 194.55152584945947,
+        "mean_energy_db": -23.815038496448146,
+        "pre_pause_ms": 80.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "see",
+      "start_ms": 860.0,
+      "end_ms": 1000.0,
+      "prosody": {
+        "mean_f0_hz": 191.37829357389825,
+        "mean_energy_db": -23.446629842122395,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "what",
+      "start_ms": 1000.0,
+      "end_ms": 1300.0,
+      "prosody": {
+        "mean_f0_hz": 185.54406328681983,
+        "mean_energy_db": -27.134221046201645,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "happens",
+      "start_ms": 1300.0,
+      "end_ms": 1760.0,
+      "prosody": {
+        "mean_f0_hz": 171.30166121538096,
+        "mean_energy_db": -26.364831762110935,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "next.",
+      "start_ms": 1760.0,
+      "end_ms": 2380.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -51.37249232095385,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 320.0,
+      "end_ms": 400.0,
+      "dur_ms": 80.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2070.0,
+      "end_ms": 2390.0,
+      "dur_ms": 320.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=OTHER]And now...  let's see what happens next.",
+  "intent_text_raw": "And now... [OTHER] let's see what happens next.",
+  "intent_labels": [
+    "OTHER"
+  ],
+  "speech_text": "And now...  let's see what happens next.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "OTHER",
+      "sentence": "And now...  let's see what happens next.",
+      "continue": 0
+    }
+  ]
+}

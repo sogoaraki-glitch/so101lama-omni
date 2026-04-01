@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+llama_omni.egg-info/
+models/**/*.pt
+models/**/ICTNLP-Llama-3.1-8B-Omni/
+runs/demo/**
+!runs/demo/README.md
+!runs/demo/.gitkeep
+omni_speech/infer/examples/answer_json_debug/
+omni_speech/infer/examples/answer_line_wav/
+omni_speech/infer/examples/question_wav/mic_*.wav
+
+# human study raw responses
+/eval/human_studies/**/responses/raw/*.xlsx

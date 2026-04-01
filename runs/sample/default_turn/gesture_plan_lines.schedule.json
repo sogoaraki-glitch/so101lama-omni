@@ -1,0 +1,29 @@
+{
+  "gesture_plan_lines": "gesture_plan_lines.tsv",
+  "alignment_json": "answer_alignment.json",
+  "intent_anchor_slots_json": "intent_anchor_slots.json",
+  "utterance_index": 0,
+  "audio_path": "answer_wav/0_pred.wav",
+  "schedule": [
+    {
+      "slot_id": "slot_1",
+      "gesture_id": "YES_SINGLE_NOD",
+      "canonical_path": "../../../../../so101_gestures/canonical_trajectories/YES_SINGLE_NOD_ep4_take1.npz",
+      "start_ms": -517.0,
+      "duration_ms": 2200.0,
+      "fps": 30.0,
+      "speed": 1.0,
+      "amplitude": null
+    },
+    {
+      "slot_id": "slot_2",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "canonical_path": "../../../../../so101_gestures/canonical_trajectories/OTHER_PROSODY_PULL_PUSH_ep20_take1.npz",
+      "start_ms": 920.0,
+      "duration_ms": 4500.0,
+      "fps": 30.0,
+      "speed": 1.0,
+      "amplitude": null
+    }
+  ]
+}

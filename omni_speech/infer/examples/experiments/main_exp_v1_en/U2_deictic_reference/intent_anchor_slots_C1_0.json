@@ -1,0 +1,23 @@
+{
+  "utterance_id": "question_robot_1",
+  "gesture_slots": [
+    {
+      "slot_id": "beat_1",
+      "span_start_index": 3,
+      "span_end_idx": 3,
+      "anchor_text": "at",
+      "anchor_start_ms": 1220.0,
+      "anchor_end_ms": 1380.0,
+      "reason": "uniform beat (non-context)"
+    },
+    {
+      "slot_id": "beat_2",
+      "span_start_index": 10,
+      "span_end_idx": 10,
+      "anchor_text": "the",
+      "anchor_start_ms": 3440.0,
+      "anchor_end_ms": 3700.0,
+      "reason": "uniform beat (non-context)"
+    }
+  ]
+}

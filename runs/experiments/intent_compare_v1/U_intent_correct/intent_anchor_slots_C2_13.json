@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_14",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "SUGGEST",
+      "sentence": "I have an idea.  Why don't we try this method?",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 9,
+      "start_ms": 0.0,
+      "end_ms": 2880.0,
+      "duration_ms": 2880.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 4,
+      "span_end_idx": 4,
+      "anchor_text": "Why",
+      "anchor_start_ms": 1040.0,
+      "anchor_end_ms": 1220.0,
+      "reason": "[SUGGEST] marker",
+      "gesture_id": "SUGGEST_RISE_IDEA",
+      "gesture_start_ms": 363.0,
+      "gesture_end_ms": 2996.0,
+      "gesture_peak_ms": 1130.0,
+      "word_peak_ms": 1130.0,
+      "intent": "SUGGEST",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=SUGGEST]I have an idea.  Why don't we try this method?",
+  "intent_text_raw": "I have an idea. [SUGGEST] Why don't we try this method?",
+  "intent_labels": [
+    "SUGGEST"
+  ],
+  "speech_text": "I have an idea.  Why don't we try this method?",
+  "text": "I have an idea.\nWhy don't we try this method?"
+}

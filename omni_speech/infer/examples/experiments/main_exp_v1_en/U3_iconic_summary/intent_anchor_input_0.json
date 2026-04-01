@@ -1,0 +1,260 @@
+{
+  "utterance_id": "question_robot_1",
+  "text": "Explanations become easier to understand.\nImportant parts are emphasized,\nand the flow of speech is clearer.",
+  "language": "en",
+  "total_duration_ms": 7640.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "Explanations",
+      "start_ms": 0.0,
+      "end_ms": 980.0,
+      "prosody": {
+        "mean_f0_hz": 209.18015973528722,
+        "mean_energy_db": -29.01017986644398,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "become",
+      "start_ms": 980.0,
+      "end_ms": 1420.0,
+      "prosody": {
+        "mean_f0_hz": 220.29475604983887,
+        "mean_energy_db": -29.475515937805177,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "easier",
+      "start_ms": 1420.0,
+      "end_ms": 1880.0,
+      "prosody": {
+        "mean_f0_hz": 180.6532657225948,
+        "mean_energy_db": -23.40362045612741,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "to",
+      "start_ms": 1880.0,
+      "end_ms": 2020.0,
+      "prosody": {
+        "mean_f0_hz": 217.63681017419262,
+        "mean_energy_db": -28.455053583780924,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "understand.",
+      "start_ms": 2020.0,
+      "end_ms": 2920.0,
+      "prosody": {
+        "mean_f0_hz": 186.1592482037818,
+        "mean_energy_db": -28.352286286406464,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "Important",
+      "start_ms": 2920.0,
+      "end_ms": 3960.0,
+      "prosody": {
+        "mean_f0_hz": 253.9954931663328,
+        "mean_energy_db": -47.90127717880976,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "parts",
+      "start_ms": 3960.0,
+      "end_ms": 4400.0,
+      "prosody": {
+        "mean_f0_hz": 220.25018610454532,
+        "mean_energy_db": -32.15554576449924,
+        "pre_pause_ms": 230.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "are",
+      "start_ms": 4400.0,
+      "end_ms": 4620.0,
+      "prosody": {
+        "mean_f0_hz": 136.1820508673073,
+        "mean_energy_db": -34.29007364355999,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "emphasized,",
+      "start_ms": 4620.0,
+      "end_ms": 5460.0,
+      "prosody": {
+        "mean_f0_hz": 168.25290491736928,
+        "mean_energy_db": -26.608296181173884,
+        "pre_pause_ms": 120.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "and",
+      "start_ms": 5460.0,
+      "end_ms": 5680.0,
+      "prosody": {
+        "mean_f0_hz": 158.00632416134252,
+        "mean_energy_db": -33.64470075524372,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 160.0
+      }
+    },
+    {
+      "index": 10,
+      "text": "the",
+      "start_ms": 5680.0,
+      "end_ms": 5860.0,
+      "prosody": {
+        "mean_f0_hz": 221.91759647939693,
+        "mean_energy_db": -51.11891254625822,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 11,
+      "text": "flow",
+      "start_ms": 5860.0,
+      "end_ms": 6160.0,
+      "prosody": {
+        "mean_f0_hz": 232.10789254407337,
+        "mean_energy_db": -27.49924881227555,
+        "pre_pause_ms": 160.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "text": "of",
+      "start_ms": 6160.0,
+      "end_ms": 6280.0,
+      "prosody": {
+        "mean_f0_hz": 239.16906380782217,
+        "mean_energy_db": -18.85507268172044,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 13,
+      "text": "speech",
+      "start_ms": 6280.0,
+      "end_ms": 6800.0,
+      "prosody": {
+        "mean_f0_hz": 175.42853129817394,
+        "mean_energy_db": -27.612253333037753,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 14,
+      "text": "is",
+      "start_ms": 6800.0,
+      "end_ms": 6940.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -31.569947942097983,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 15,
+      "text": "clearer.",
+      "start_ms": 6940.0,
+      "end_ms": 7640.0,
+      "prosody": {
+        "mean_f0_hz": 400.3911268852423,
+        "mean_energy_db": -40.35640466716927,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 2890.0,
+      "end_ms": 3260.0,
+      "dur_ms": 370.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3600.0,
+      "end_ms": 3830.0,
+      "dur_ms": 230.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 4370.0,
+      "end_ms": 4490.0,
+      "dur_ms": 120.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 5690.0,
+      "end_ms": 5850.0,
+      "dur_ms": 160.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 7420.0,
+      "end_ms": 7650.0,
+      "dur_ms": 230.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=EMPHASIS]Explanations become easier to understand.\n[INTENT=SHOW]Important parts are emphasized,\n[INTENT=OTHER]and the flow of speech is clearer.",
+  "intent_text_raw": "[EMPHASIS] Explanations become easier to understand. [SHOW] Important parts are emphasized, and the flow of speech is clearer.",
+  "intent_labels": [
+    "EMPHASIS",
+    "SHOW",
+    "OTHER"
+  ],
+  "speech_text": "Explanations become easier to understand.\nImportant parts are emphasized,\nand the flow of speech is clearer.",
+  "utterance_lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "Explanations become easier to understand.",
+      "line_id": 1,
+      "continue": 1
+    },
+    {
+      "intent": "SHOW",
+      "sentence": "Important parts are emphasized,",
+      "line_id": 2,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "and the flow of speech is clearer.",
+      "line_id": 3,
+      "continue": 0
+    }
+  ]
+}

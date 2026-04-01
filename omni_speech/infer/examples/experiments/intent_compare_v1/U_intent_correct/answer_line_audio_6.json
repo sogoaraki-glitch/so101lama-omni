@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_7",
+  "combined_audio_path": "answer_wav/6_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "I see what you mean.",
+      "audio_path": "answer_line_wav/question_robot_7_intent_1.wav",
+      "duration_ms": 1320.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "ACK",
+      "sentence": "Please continue your story.",
+      "audio_path": "answer_line_wav/question_robot_7_intent_2.wav",
+      "duration_ms": 1880.0,
+      "offset_ms": null
+    }
+  ]
+}

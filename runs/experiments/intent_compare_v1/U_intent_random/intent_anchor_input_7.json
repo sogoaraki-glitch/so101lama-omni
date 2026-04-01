@@ -1,0 +1,144 @@
+{
+  "utterance_id": "question_robot_8",
+  "text": "Well,\nlet me think about that for a moment.",
+  "language": "en",
+  "total_duration_ms": 2400.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "Well,",
+      "start_ms": 0.0,
+      "end_ms": 340.0,
+      "prosody": {
+        "mean_f0_hz": 153.56030097283576,
+        "mean_energy_db": -21.199830109732492,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "let",
+      "start_ms": 340.0,
+      "end_ms": 500.0,
+      "prosody": {
+        "mean_f0_hz": 198.25506745268316,
+        "mean_energy_db": -27.458634600919837,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "me",
+      "start_ms": 500.0,
+      "end_ms": 580.0,
+      "prosody": {
+        "mean_f0_hz": 171.0571681519697,
+        "mean_energy_db": -23.20340092976888,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "think",
+      "start_ms": 580.0,
+      "end_ms": 820.0,
+      "prosody": {
+        "mean_f0_hz": 169.94672136995476,
+        "mean_energy_db": -32.51786102294922,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "about",
+      "start_ms": 820.0,
+      "end_ms": 1200.0,
+      "prosody": {
+        "mean_f0_hz": 147.25986123376043,
+        "mean_energy_db": -27.551841833652595,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "that",
+      "start_ms": 1200.0,
+      "end_ms": 1540.0,
+      "prosody": {
+        "mean_f0_hz": 176.0673298254183,
+        "mean_energy_db": -27.98068002973284,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "for",
+      "start_ms": 1540.0,
+      "end_ms": 1720.0,
+      "prosody": {
+        "mean_f0_hz": 193.899575056082,
+        "mean_energy_db": -20.343975669459294,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "a",
+      "start_ms": 1720.0,
+      "end_ms": 1780.0,
+      "prosody": {
+        "mean_f0_hz": 165.51287003289852,
+        "mean_energy_db": -22.06428963797433,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 90.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "moment.",
+      "start_ms": 1780.0,
+      "end_ms": 2400.0,
+      "prosody": {
+        "mean_f0_hz": 148.3761663631265,
+        "mean_energy_db": -51.64421320718432,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 1940.0,
+      "end_ms": 2030.0,
+      "dur_ms": 90.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2080.0,
+      "end_ms": 2410.0,
+      "dur_ms": 330.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=NO]Well...  Let me think about that for a moment.",
+  "intent_text_raw": "Well... [NO] Let me think about that for a moment.",
+  "intent_labels": [
+    "NO"
+  ],
+  "speech_text": "Well...  Let me think about that for a moment.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "NO",
+      "sentence": "Well...  Let me think about that for a moment.",
+      "continue": 0
+    }
+  ]
+}

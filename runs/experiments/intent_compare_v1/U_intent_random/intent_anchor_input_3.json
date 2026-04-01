@@ -1,0 +1,150 @@
+{
+  "utterance_id": "question_robot_4",
+  "text": "You have been very helpful.\nThank you very much.",
+  "language": "en",
+  "total_duration_ms": 2600.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "You",
+      "start_ms": 0.0,
+      "end_ms": 220.0,
+      "prosody": {
+        "mean_f0_hz": 235.81061029323416,
+        "mean_energy_db": -27.646607191666313,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "have",
+      "start_ms": 220.0,
+      "end_ms": 540.0,
+      "prosody": {
+        "mean_f0_hz": 206.54680825977383,
+        "mean_energy_db": -22.94708841497248,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "been",
+      "start_ms": 540.0,
+      "end_ms": 840.0,
+      "prosody": {
+        "mean_f0_hz": 219.6918793827682,
+        "mean_energy_db": -30.064816074986613,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "very",
+      "start_ms": 840.0,
+      "end_ms": 1100.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -39.42091016416197,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "helpful.",
+      "start_ms": 1100.0,
+      "end_ms": 1520.0,
+      "prosody": {
+        "mean_f0_hz": 274.20088057350733,
+        "mean_energy_db": -55.391397254411565,
+        "pre_pause_ms": 180.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "Thank",
+      "start_ms": 1520.0,
+      "end_ms": 1940.0,
+      "prosody": {
+        "mean_f0_hz": 256.6751445012151,
+        "mean_energy_db": -20.635370565015215,
+        "pre_pause_ms": 350.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "you",
+      "start_ms": 1940.0,
+      "end_ms": 2160.0,
+      "prosody": {
+        "mean_f0_hz": 230.9010493056718,
+        "mean_energy_db": -21.72141460750414,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "very",
+      "start_ms": 2160.0,
+      "end_ms": 2400.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -33.91336418151855,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 140.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "much.",
+      "start_ms": 2400.0,
+      "end_ms": 2600.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -51.75182378859747,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 770.0,
+      "end_ms": 950.0,
+      "dur_ms": 180.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1070.0,
+      "end_ms": 1420.0,
+      "dur_ms": 350.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2470.0,
+      "end_ms": 2610.0,
+      "dur_ms": 140.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=EXPLAIN]You have been very helpful.  Thank you very much.",
+  "intent_text_raw": "You have been very helpful. [EXPLAIN] Thank you very much.",
+  "intent_labels": [
+    "EXPLAIN"
+  ],
+  "speech_text": "You have been very helpful.  Thank you very much.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "EXPLAIN",
+      "sentence": "You have been very helpful.  Thank you very much.",
+      "continue": 0
+    }
+  ]
+}

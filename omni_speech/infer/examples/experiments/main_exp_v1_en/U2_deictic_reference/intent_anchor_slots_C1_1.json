@@ -1,0 +1,23 @@
+{
+  "utterance_id": "question_robot_2",
+  "gesture_slots": [
+    {
+      "slot_id": "beat_1",
+      "span_start_index": 4,
+      "span_end_idx": 4,
+      "anchor_text": "Please",
+      "anchor_start_ms": 1240.0,
+      "anchor_end_ms": 1620.0,
+      "reason": "uniform beat (non-context)"
+    },
+    {
+      "slot_id": "beat_2",
+      "span_start_index": 12,
+      "span_end_idx": 12,
+      "anchor_text": "process.",
+      "anchor_start_ms": 3420.0,
+      "anchor_end_ms": 4200.0,
+      "reason": "uniform beat (non-context)"
+    }
+  ]
+}

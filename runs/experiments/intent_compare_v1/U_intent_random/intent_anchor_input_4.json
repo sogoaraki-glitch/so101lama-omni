@@ -1,0 +1,144 @@
+{
+  "utterance_id": "question_robot_5",
+  "text": "Oh,\nI made a mistake.\nI am terribly sorry.",
+  "language": "en",
+  "total_duration_ms": 2880.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "Oh,",
+      "start_ms": 0.0,
+      "end_ms": 260.0,
+      "prosody": {
+        "mean_f0_hz": 236.27618484747734,
+        "mean_energy_db": -15.127556412308305,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "I",
+      "start_ms": 260.0,
+      "end_ms": 300.0,
+      "prosody": {
+        "mean_f0_hz": 232.70798606257185,
+        "mean_energy_db": -20.786001205444336,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "made",
+      "start_ms": 300.0,
+      "end_ms": 560.0,
+      "prosody": {
+        "mean_f0_hz": 240.78555295849915,
+        "mean_energy_db": -15.765087480898258,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "a",
+      "start_ms": 560.0,
+      "end_ms": 600.0,
+      "prosody": {
+        "mean_f0_hz": 261.7788889802814,
+        "mean_energy_db": -19.074102020263673,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "mistake.",
+      "start_ms": 600.0,
+      "end_ms": 1260.0,
+      "prosody": {
+        "mean_f0_hz": 260.87041395311286,
+        "mean_energy_db": -38.549596928838476,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "I",
+      "start_ms": 1260.0,
+      "end_ms": 1440.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -71.06446998997738,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "am",
+      "start_ms": 1440.0,
+      "end_ms": 1660.0,
+      "prosody": {
+        "mean_f0_hz": 236.17821696279728,
+        "mean_energy_db": -38.11033456221871,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "terribly",
+      "start_ms": 1660.0,
+      "end_ms": 2300.0,
+      "prosody": {
+        "mean_f0_hz": 245.33320773801117,
+        "mean_energy_db": -20.584408202538125,
+        "pre_pause_ms": 580.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "sorry.",
+      "start_ms": 2300.0,
+      "end_ms": 2880.0,
+      "prosody": {
+        "mean_f0_hz": 168.56456165611124,
+        "mean_energy_db": -35.22214045767057,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 950.0,
+      "end_ms": 1530.0,
+      "dur_ms": 580.0,
+      "type": "long_pause"
+    },
+    {
+      "start_ms": 2710.0,
+      "end_ms": 2890.0,
+      "dur_ms": 180.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=EXPLAIN]Oh, I made a mistake.  I am terribly sorry.",
+  "intent_text_raw": "Oh, I made a mistake. [EXPLAIN] I am terribly sorry.",
+  "intent_labels": [
+    "EXPLAIN"
+  ],
+  "speech_text": "Oh, I made a mistake.  I am terribly sorry.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "EXPLAIN",
+      "sentence": "Oh, I made a mistake.  I am terribly sorry.",
+      "continue": 0
+    }
+  ]
+}

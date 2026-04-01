@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_3",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "NO",
+      "sentence": "I am afraid I cannot do that.  That is not possible.",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 10,
+      "start_ms": 0.0,
+      "end_ms": 3320.0,
+      "duration_ms": 3320.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 7,
+      "span_end_idx": 7,
+      "anchor_text": "That",
+      "anchor_start_ms": 2000.0,
+      "anchor_end_ms": 2280.0,
+      "reason": "[NO] marker",
+      "gesture_id": "NO_HEAD_SHAKE",
+      "gesture_start_ms": 1040.0,
+      "gesture_end_ms": 3440.0,
+      "gesture_peak_ms": 1640.0,
+      "word_peak_ms": 2140.0,
+      "intent": "NO",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=NO]I am afraid I cannot do that.  That is not possible.",
+  "intent_text_raw": "I am afraid I cannot do that. [NO] That is not possible.",
+  "intent_labels": [
+    "NO"
+  ],
+  "speech_text": "I am afraid I cannot do that.  That is not possible.",
+  "text": "I am afraid I cannot do that.\nThat is not possible."
+}

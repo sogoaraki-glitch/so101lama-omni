@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_8",
+  "combined_audio_path": "answer_wav/7_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "Well,",
+      "audio_path": "answer_line_wav/question_robot_8_intent_1.wav",
+      "duration_ms": 340.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "THINK",
+      "sentence": "let me think about that for a moment.",
+      "audio_path": "answer_line_wav/question_robot_8_intent_2.wav",
+      "duration_ms": 2060.0,
+      "offset_ms": null
+    }
+  ]
+}

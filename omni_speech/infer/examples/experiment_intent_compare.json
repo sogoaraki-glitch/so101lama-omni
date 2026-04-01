@@ -1,0 +1,196 @@
+{
+  "experiment_id": "intent_compare_v1",
+  "language": "en",
+  "units": [
+    {
+      "unit_id": "U_intent_correct",
+      "turns": [
+        {
+          "role": "robot",
+          "text": "[GREET] Hello there. This unit is happy to see you.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/0_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "I have checked the results. [YES] That is absolutely correct.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/1_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "I am afraid I cannot do that. [NO] That is not possible.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/2_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "You have been very helpful. [THANKS] Thank you very much.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/3_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Oh, I made a mistake. [SORRY] I am terribly sorry.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/4_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Please listen carefully. [ATTN] Look at this point here.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/5_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "I see what you mean. [ACK] Please continue your story.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/6_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Well... [THINK] Let me think about that for a moment.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/7_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "First we do step A. [EXPLAIN] Then we move on to step B.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/8_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Remember this rule. It is [EMPHASIS] extremely important.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/9_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "If you look here, [SHOW] you can see the specific details.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/10_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "If you are interested, [OFFER] please feel free to take one.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/11_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Excuse me. [REQUEST] Could you help me with this task?",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/12_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "I have an idea. [SUGGEST] Why don't we try this method?",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/13_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "That concludes our session. [CLOSE] Goodbye, and have a nice day.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/14_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "And now... [OTHER] let's see what happens next.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/15_pred.wav"
+        }
+      ],
+      "notes": [
+        "intent_correct"
+      ]
+    },
+    {
+      "unit_id": "U_intent_random",
+      "turns": [
+        {
+          "role": "robot",
+          "text": "[SORRY] Hello there. This unit is happy to see you.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/0_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "I have checked the results. [GREET] That is absolutely correct.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/1_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "I am afraid I cannot do that. [EMPHASIS] That is not possible.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/2_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "You have been very helpful. [EXPLAIN] Thank you very much.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/3_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Oh, I made a mistake. [EXPLAIN] I am terribly sorry.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/4_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Please listen carefully. [SORRY] Look at this point here.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/5_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "I see what you mean. [THANKS] Please continue your story.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/6_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Well... [NO] Let me think about that for a moment.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/7_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "First we do step A. [SUGGEST] Then we move on to step B.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/8_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Remember this rule. It is [YES] extremely important.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/9_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "If you look here, [GREET] you can see the specific details.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/10_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "If you are interested, [NO] please feel free to take one.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/11_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "Excuse me. [ACK] Could you help me with this task?",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/12_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "I have an idea. [THINK] Why don't we try this method?",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/13_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "That concludes our session. [GREET] Goodbye, and have a nice day.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/14_pred.wav"
+        },
+        {
+          "role": "robot",
+          "text": "And now... [ACK] let's see what happens next.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/15_pred.wav"
+        }
+      ],
+      "notes": [
+        "intent_random"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "cond_id": "C0",
+      "desc": "no_gesture"
+    },
+    {
+      "cond_id": "C1",
+      "desc": "non_context_gesture"
+    },
+    {
+      "cond_id": "C2",
+      "desc": "context_aware_gesture"
+    }
+  ]
+}

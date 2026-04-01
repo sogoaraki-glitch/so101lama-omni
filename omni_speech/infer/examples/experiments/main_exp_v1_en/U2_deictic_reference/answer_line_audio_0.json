@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_1",
+  "combined_audio_path": "answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "ATTN",
+      "sentence": "Please look here,",
+      "audio_path": "answer_line_wav/question_robot_1_intent_1.wav",
+      "duration_ms": 1220.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "SHOW",
+      "sentence": "at this robot arm. The arm supports",
+      "audio_path": "answer_line_wav/question_robot_1_intent_2.wav",
+      "duration_ms": 2220.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 3,
+      "intent": "EMPHASIS",
+      "sentence": "the intention of the speech.",
+      "audio_path": "answer_line_wav/question_robot_1_intent_3.wav",
+      "duration_ms": 2020.0,
+      "offset_ms": null
+    }
+  ]
+}

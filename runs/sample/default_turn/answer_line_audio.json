@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "turn_id": "text_1768974234",
+  "combined_audio_path": "answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "YES",
+      "sentence": "I love sushi too! What's your favorite kind?",
+      "audio_path": "answer_line_wav/text_1768974234_intent_1.wav",
+      "duration_ms": 3420.0,
+      "offset_ms": null
+    }
+  ]
+}

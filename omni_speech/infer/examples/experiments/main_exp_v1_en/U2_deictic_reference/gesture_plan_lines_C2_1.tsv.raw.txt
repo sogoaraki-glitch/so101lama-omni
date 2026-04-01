@@ -1,0 +1,26 @@
+[anchor_text]
+sentence
+correction
+
+Please assign the most suitable gesture_id and execution parameters to each slot based on the anchor_text and the meaning of the text. Do not output any gesture_id that is not in the gesture_dictionary. 
+
+The output should be in the following format:
+<gesture_id>\t<params>\t<why>
+
+Please output the lines for each slot in the order of the slots. 
+
+Note: 
+- gesture_id is only from the gesture_dictionary. If no gesture is needed, output NONE.
+- params is in the format "k=v;k=v;..." with default values if not specified.
+  - speed: execution speed (default is 1.0)
+  - amplitude: movement amplitude (default is 1.0)
+- why is a short sentence (based on the reason).
+- Any output that is not in the above format will not be accepted. 
+
+Please output the lines for each slot in the following format:
+<gesture_id>\t<params>\t<why>
+
+For example:
+CIRCLE_DRAW_CW\tdefault;speed=1.0;amplitude=1.0\tAt the end of a sentence or before a correction, at those moments, the motion pauses briefly. 
+
+Please output the lines

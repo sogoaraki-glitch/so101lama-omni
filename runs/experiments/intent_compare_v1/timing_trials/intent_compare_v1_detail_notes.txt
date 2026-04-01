@@ -1,0 +1,93 @@
+1. 実装環境の詳細
+- ロボット機種は SO-101 follower アーム（robot type = so101_follower）として扱われ、Gesture-Plan/再生系の前提ロボット名もこの値で統一されている。`LLaMA-Omni/README_gesture_system.md`
+- 再生時に送るアクション軸は `shoulder_pan.pos`, `shoulder_lift.pos`, `elbow_flex.pos`, `wrist_flex.pos`, `wrist_roll.pos`, `gripper.pos` の6軸で、実装上は6軸の関節コマンドとして扱う。`LLaMA-Omni/scripts/replay_gestures_with_audio.py`
+- 実機のモータ構成は Feetech STS3215 を 1〜6 番IDに割り当て（肩/肘/手首/ロール/グリッパ）、FeetechMotorsBus を介して通信する。`lerobot/src/lerobot/robots/so101_follower/so101_follower.py`
+- ジェスチャ設計の記述上は「SO-101, 5DOF arm」とされ、グリッパを除く 5 自由度の腕として動作レンジが書かれている。`so101_gestures/gesture_dict/pre_gestures.txt`
+- キャリブレーションは「可動域の中間位置に置く→全関節を全域に動かして range_min/range_max を記録」の手順で、具体的な可動域数値はファイル内で固定値としては持たない。`lerobot/src/lerobot/robots/so101_follower/so101_follower.py`
+- 速度制限の明示的な「上限値」はコード中に固定値がなく、相対目標量 `max_relative_target` による安全制限と、辞書内 `speed_scale_range` の運用が主な安全策として存在する。`lerobot/src/lerobot/robots/so101_follower/config_so101_follower.py`
+- 具体ジェスチャ記述では、例として base_yaw ±10°以内、shoulder_pitch +20〜25°、elbow_pitch +40°前後などの「目安レンジ」と、speed_scale 0.8〜1.2 程度の推奨が示される（機構の絶対制限ではなく運用目安）。`so101_gestures/gesture_dict/pre_gestures.txt`
+- USB シリアルの接続ポート指定は `/dev/serial/by-id/...` の形で明示されており、PC側の実機接続を前提としたコマンドが残っている。`LLaMA-Omni/so101_commands.json`
+- LeRobot のバージョンは `pyproject.toml` 上で 0.4.1 と定義されている（実環境のインストール版は pip に依存）。`lerobot/pyproject.toml`
+- Dynamixel SDK の版数は依存関係として `dynamixel-sdk==3.8.4` が固定され、許容レンジは `>=3.7.31,<3.9.0` と記載されている。`lerobot/requirements-ubuntu.txt` `lerobot/pyproject.toml`
+- SO100/SO101 は Feetech SDK を使う旨が明記され、依存関係として `feetech-servo-sdk==1.0.0` が指定されている。`lerobot/docs/source/installation.mdx` `lerobot/requirements-ubuntu.txt`
+- PC/OS の明示的な記載は LLaMA-Omni 側に無く、LeRobot の requirements 生成環境として Ubuntu 24.04.3 LTS (x86_64) / macOS 26.0.1 (arm64) のみ記載がある。`lerobot/requirements.in`
+
+2. LLaMA-Omniの設定
+- モデル系列は「Llama-3.1-8B-Instruct をベースにした LLaMA-Omni」と明記されている。`LLaMA-Omni/README.md`
+- 実験データの `answer_alignment.json` には実際に使われたモデルパスが `.../ICTNLP-Llama-3.1-8B-Omni` として記録される。`LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_alignment.json`
+- 推論生成パラメータは `temperature=0.0`, `top_p=None`, `num_beams=1`, `max_new_tokens=256` が記録されている。`LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_alignment.json`
+- 推論 CLI のデフォルト設定は `temperature=0.0`, `conv-mode=llama_3`, `input-type=mel`, `mel-size=128`, `s2s` が基本、`--max-new-tokens` は 256 デフォルト。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- `run.sh` でも `--temperature 0`, `--conv-mode llama_3`, `--input_type mel`, `--mel_size 128`, `--s2s` が明示されている。`LLaMA-Omni/omni_speech/infer/run.sh`
+- 音声出力のサンプリング周波数は vocoder 設定の `sampling_rate: 16000` を基準にし、alignment メタにも 16000Hz が記録される。`LLaMA-Omni/vocoder/config.json` `LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_alignment.json`
+- マイク録音のデフォルトも 16000Hz で、ffmpeg/arecord/sounddevice の順に使用される。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- （UI系）Gradio サーバ側でも入力音声は 16kHz にリサンプルされる。`LLaMA-Omni/omni_speech/serve/gradio_web_server.py`
+- プロンプト全文（デフォルト音声プロンプト）は以下の固定文。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+```text
+<speech>
+あなたはユーザーとフレンドリーな日常会話をしています。ユーザーと同じ言語で、自然かつ短く返答してください。
+
+重要（出力は文字列のみ。JSONは出力しない）:
+- 出力は1行または2行のみ。
+- 各行は必ず「1文だけ」。行末は「。」または「.」を1回だけ置いて終える（文中に句点を追加しない）。
+- 各行の先頭に、角括弧の意図タグを付け、その後に半角スペース、続けて本文を出力する。
+  形式: [INTENT] 本文
+- 1文（=1行）につき意図は1つ。
+- 必要な形式以外の行、説明、注釈、マークアップは絶対に出力しない。
+
+自己言及ルール:
+- 自分のことを言うときは「私/僕/I」を使わず、「SO-101」を使う（例: 「SO-101は〜」）。
+- 「家庭用ロボット」などの設定説明やペルソナ付与はしない。
+
+意図ラベル:
+GREET, YES, NO, THANKS, SORRY, ATTN, ACK, THINK, EXPLAIN, EMPHASIS, ENUMERATE, SHOW, OFFER, REQUEST, SUGGEST, CLOSE, OTHER
+
+フォールバック:
+- どれにも自然に当てはまらない場合は [OTHER] もしくは [OTHER:短いメモ] を使ってよい。
+```
+
+3. 単語アラインメントの作り方（answer_alignment.json）
+- 生成箇所は `build_alignment_metadata()` で、入力は `answer.json`(JSONL), `answer.unit`, `answer.unit_durations.json`(任意), 生成 WAV, vocoder config/ckpt。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- ユニット→時間は unit_durations があればそれを使い、無ければ CodeHiFiGAN の duration predictor で推定（`predict_unit_frames`）する。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- WAV から `sample_rate`, `duration_ms` を算出し、`frame_ms` を使って各 unit に `start_ms`/`end_ms` を付与する。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- 文字列→単語の単位割り当ては `build_word_unit_spans()` が長さ比に応じて unit を分配する簡易アロケーション（語長に比例）。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- CTC の best path (`ctc_best_path`) から `build_ctc_segments` を作成し、alignment 情報（confidence など）は `words[].alignment` に入る。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- Prosody 抽出は librosa を使い、`pyin` による F0、`feature.rms`→`amplitude_to_db` によるエネルギーを 10ms hop で計算する。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- 無音検出はエネルギーが `<= -40dB` の区間を `min_silence_ms=80ms` 以上で silence として抽出する。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- 単語の `pre_pause_ms` / `post_pause_ms` は、該当単語前後の silence と 200ms 未満のギャップのみを pause として採用する。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+  - 無音区間（silence）を検出しておく（`energy_db <= -40dB` かつ `80ms以上`）。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+  - 直前の無音区間の終端と単語開始のギャップが `200ms` 未満なら、その無音区間の長さを `pre_pause_ms` として採用。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+  - `200ms` 以上離れていたら `0.0` にする。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- エラー/不足時の扱い: librosa が無ければ prosody をスキップ、pyin 失敗時は f0 を 0.0 埋め、unit_durations 不一致時は再推定、duration model 不在で durations 無しなら alignment 生成自体を中止する。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- `answer_alignment.json` は `utterances[].audio/words/units/prosody_frames/silences/llm_meta` を含むメタ構造で書き出される。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+
+4. Prosody Scoreの完全仕様
+- Prosody Score は Intent-Anchor の implicit [OTHER] アンカー用に `compute_prosody_scores()` で計算される。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- 入力特徴は、各単語の `mean_energy_db`, `mean_f0_hz`, `duration_ms`, `post_pause_ms`（`prosody` に入った値）で、単語境界なら +0.2 のボーナスを加える。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- 正規化は z-score（平均と分散で標準化）。有効値が無い/標準偏差が 0 の場合は 0.0 に置き換える。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- 重みは `0.45*energy_z + 0.25*f0_z + 0.15*dur_z + 0.15*pause_z + boundary_bonus`。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- 生スコアはシグモイドに通して 0〜1 に正規化する。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- Boundary(B_i) 判定は句点/感嘆/疑問/読点等の末尾記号（`. ! ? , 。 ！ ？ 、`）で行われ、該当語に +0.2 する。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- 特徴抽出元の prosody は librosa による F0/エネルギー列と、無音検出（閾値 -40dB, 80ms 以上）から作られる。`LLaMA-Omni/omni_speech/infer/omni_all_in_one.py`
+- [OTHER] 割り当ては「明示タグがない行」に限り、その行の単語群で Prosody Score 最大の単語を `[OTHER]` アンカーにする。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- [OTHER] の具体ジェスチャは辞書内 intent=OTHER の `OTHER_PROSODY_PULL_PUSH` にマップされる（intent→gesture_id 変換）。`so101_gestures/gesture_dict/gesture_dict_v1.json`
+
+5. Gesture-Planの選択ロジック
+- Gesture-Plan の LLM 用 system prompt は「5-DOF SO-101 のジェスチャセレクタ」であること、slot の onset/peak/offset/role を入力にして選定することを明示している。`LLaMA-Omni/scripts/run_gesture_plan.py`
+- 候補選択の優先順位は `role_tags`/`preferred_roles` → `compatible_roles` の順、`incompatible_roles` は絶対に使わない。`LLaMA-Omni/scripts/run_gesture_plan.py`
+- slot_duration_s は `(offset_ms - onset_ms)/1000` で算出し、スケール可能なら `speed_scale_range` 内で調整して合わせる（ただしピーク優先のため slot より長くても許容）。`LLaMA-Omni/scripts/run_gesture_plan.py`
+- priority は振幅の大小に反映（high=大きめ, low=小さめ, medium=デフォルト）。`LLaMA-Omni/scripts/run_gesture_plan.py`
+- gesture_dict_v1 の各エントリは intent/gesture_type/description/peak/duration_s/slot_constraints/variants を持ち、variants は canonical パスと default_duration_s, default_speed_scale, speed_scale_range を含む。`so101_gestures/gesture_dict/gesture_dict_v1.json`
+- canonical 形式は `.npz` で、`action`（関節軌跡）、`observation_state`, `timestamp`, `frame_index`, `fps` を格納する。`so101_gestures/scripts/extract_canonical.py`
+- action ベクトルの軸順は replay 実装で 6軸（shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll, gripper）として扱う。`LLaMA-Omni/scripts/replay_gestures_with_audio.py`
+- run_gesture_plan_lines の出力 params は `speed` と `amplitude`（`k=v;k=v` 形式）で、未指定は `default` と書く規約。`LLaMA-Omni/scripts/run_gesture_plan_lines.py`
+- 実再生では `speed` が 1.0 基準でフレーム間隔を割る（=時間伸縮）、`amplitude` は初期姿勢からの差分に倍率を掛ける。`LLaMA-Omni/scripts/replay_gestures_with_audio.py`
+- gesture_dict 側に amplitude_scale_range は現状見当たらず、振幅制約は LLM 側の判断と再生側の倍率設定に委ねられている。`so101_gestures/gesture_dict/gesture_dict_v1.json`
+
+6. Peak matching実装
+- ジェスチャ辞書の `peak` は秒単位で保存され、`peak_mark` チャンネルが立ったフレームを基準に算出される（速度ピーク検出ではなく明示マークによるピーク）。`so101_gestures/scripts/extract_canonical.py`
+- `peak_mark` が無い場合は `peak` が未設定になり、再生側は `duration_ms/2` をピークの代替にする。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- ワード側のピークは単語の `start_ms` と `end_ms` の中点で、ジェスチャの開始時刻は `gesture_start_ms = word_peak - peak_offset` として計算される。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- `gesture_peak_ms` は `gesture_start_ms + peak_offset` で固定し、word_peak と一致するようにオフセットで合わせる（時間伸縮はこの段階では行わない）。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- 実再生の時間伸縮は `speed` パラメータにより `duration_s / speed` としてフレーム間隔を変える方式で、ピーク合わせ自体はオフセット計算に依存する。`LLaMA-Omni/scripts/replay_gestures_with_audio.py`
+- 衝突回避（audio shift）は `apply_line_delays_for_collisions()` が行い、前行の終了時刻と次行の最短開始時刻の重なり量だけ後ろへシフトする。`LLaMA-Omni/scripts/run_llm_ts_replay.py`
+- 上限/刻みの固定値はなく、重なり量（ms）をそのままシフト量に使うルールで、必要なギャップ分だけ `answer_wav/*_combined_shifted.wav` を再生成する。`LLaMA-Omni/scripts/run_llm_ts_replay.py`

@@ -1,0 +1,34 @@
+[OUTPUT]
+GREET
+YES
+```
+```
+import re
+import random
+
+# 意図ラベル集合
+intention_labels = ['GREET', 'YES', 'NO', 'THANKS', 'SORRY', 'ATTN', 'ACK', 'THINK', 'EXPLAIN', 'EMPHASIS', 'ENUMERATE', 'SHOW', 'OFFER', 'REQUEST', 'SUGGEST', 'CLOSE', 'OTHER']
+
+# テキスト
+text = ['I\'m good, thanks.', 'How about you?']
+
+# 出力
+output = []
+
+for sentence in text:
+    # 1文ごとにラベルを選択
+    label = random.choice(intention_labels)
+    output.append(label)
+
+print('\n'.join(output))
+```
+```
+GREET
+YES
+```
+```
+import re
+import random
+
+# 意図ラベル集合
+intention_labels = ['GREET', 'YES', 'NO', 'THANKS', 'SORRY', 'ATTN', 'ACK', 'THINK', 'EXPLAIN', 'EMPHASIS', 'ENUMERATE', 'SHOW', 'OFFER', 'REQUEST', 'SUGGEST', 'CLOSE', '

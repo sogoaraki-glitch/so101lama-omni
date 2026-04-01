@@ -1,0 +1,138 @@
+{
+  "utterance_id": "question_robot_13",
+  "text": "Excuse me,\ncould you help me with this task?",
+  "language": "en",
+  "total_duration_ms": 2140.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "Excuse",
+      "start_ms": 0.0,
+      "end_ms": 320.0,
+      "prosody": {
+        "mean_f0_hz": 232.9727072248244,
+        "mean_energy_db": -30.07019106547038,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "me,",
+      "start_ms": 320.0,
+      "end_ms": 500.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -37.541331341392116,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "could",
+      "start_ms": 500.0,
+      "end_ms": 780.0,
+      "prosody": {
+        "mean_f0_hz": 253.48101267991876,
+        "mean_energy_db": -21.619039995916957,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "you",
+      "start_ms": 780.0,
+      "end_ms": 1000.0,
+      "prosody": {
+        "mean_f0_hz": 258.4291183402294,
+        "mean_energy_db": -25.547362534896187,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "help",
+      "start_ms": 1000.0,
+      "end_ms": 1260.0,
+      "prosody": {
+        "mean_f0_hz": 154.66898183705686,
+        "mean_energy_db": -28.990160977398908,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "me",
+      "start_ms": 1260.0,
+      "end_ms": 1360.0,
+      "prosody": {
+        "mean_f0_hz": 167.06079413950107,
+        "mean_energy_db": -20.250635753978383,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "with",
+      "start_ms": 1360.0,
+      "end_ms": 1560.0,
+      "prosody": {
+        "mean_f0_hz": 243.67474774242726,
+        "mean_energy_db": -22.685370763142902,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "this",
+      "start_ms": 1560.0,
+      "end_ms": 1820.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -25.003684008563006,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 220.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "task?",
+      "start_ms": 1820.0,
+      "end_ms": 2140.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -48.87004291650021,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 1930.0,
+      "end_ms": 2150.0,
+      "dur_ms": 220.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=ACK]Excuse me.  Could you help me with this task?",
+  "intent_text_raw": "Excuse me. [ACK] Could you help me with this task?",
+  "intent_labels": [
+    "ACK"
+  ],
+  "speech_text": "Excuse me.  Could you help me with this task?",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "ACK",
+      "sentence": "Excuse me.  Could you help me with this task?",
+      "continue": 0
+    }
+  ]
+}

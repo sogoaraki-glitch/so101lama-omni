@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_1",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "GREET",
+      "sentence": "Hello there. This unit is happy to see you.",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 8,
+      "start_ms": 0.0,
+      "end_ms": 2900.0,
+      "duration_ms": 2900.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 0,
+      "span_end_idx": 0,
+      "anchor_text": "Hello",
+      "anchor_start_ms": 0.0,
+      "anchor_end_ms": 380.0,
+      "reason": "[GREET] marker",
+      "gesture_id": "GREET_WAVE_BOW",
+      "gesture_start_ms": 190.0,
+      "gesture_end_ms": 2690.0,
+      "gesture_peak_ms": 190.0,
+      "word_peak_ms": 190.0,
+      "intent": "GREET",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=GREET]Hello there. This unit is happy to see you.",
+  "intent_text_raw": "[GREET] Hello there. This unit is happy to see you.",
+  "intent_labels": [
+    "GREET"
+  ],
+  "speech_text": "Hello there. This unit is happy to see you.",
+  "text": "Hello there.\nThis unit is happy to see you."
+}

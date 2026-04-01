@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_3",
+  "combined_audio_path": "answer_wav/2_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "I am afraid I cannot do that.",
+      "audio_path": "answer_line_wav/question_robot_3_intent_1.wav",
+      "duration_ms": 2000.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "NO",
+      "sentence": "That is not possible.",
+      "audio_path": "answer_line_wav/question_robot_3_intent_2.wav",
+      "duration_ms": 1320.0,
+      "offset_ms": null
+    }
+  ]
+}

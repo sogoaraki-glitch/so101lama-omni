@@ -1,0 +1,15 @@
+slot_2	anchor_text="out"	start_end_ms=2000	slot_reason="To indicate the end of a new idea or concept"
+slot_3	anchor_text="list"	start_end_ms=3000	slot_reason="To indicate the start of a list or enumeration"
+slot_4	anchor_text="emphasize"	start_end_ms=4000	slot_reason="To emphasize a point or highlight an important detail"
+slot_5	anchor_text="conclude"	start_end_ms=5000	slot_reason="To conclude or summarize a point"
+
+Please select the most suitable gesture_id and parameters for each slot based on the anchor_text and the meaning of the anchor_text. Do not output any gesture_id that is not in the gesture_dictionary. 
+
+Output format:
+<gesture_id>\t<params>\t<why>
+
+Note: The output should be in the format above, and the number of lines should be equal to the number of slots (n=1 in this case). 
+
+Here is the output:
+CIRCLE_DRAW_CW\tdefault;speed=1.0;amplitude=1.0\tTo indicate the start of a new idea or concept
+INTRO_SOFT_FORWARD_OFFER\tdefault;speed=1.0;amplitude=

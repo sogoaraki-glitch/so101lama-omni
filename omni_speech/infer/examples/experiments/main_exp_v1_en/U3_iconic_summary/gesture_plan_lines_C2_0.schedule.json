@@ -1,0 +1,92 @@
+{
+  "gesture_plan_lines": "U3_iconic_summary/gesture_plan_lines_C2_0.tsv",
+  "intent_anchor_slots_json": "U3_iconic_summary/intent_anchor_slots_C2_0.json",
+  "alignment_json": "U3_iconic_summary/answer_alignment.json",
+  "utterance_index": 0,
+  "audio_path": "U3_iconic_summary/answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "Explanations become easier to understand.",
+      "line_id": 1,
+      "continue": 1,
+      "start_idx": 0,
+      "end_idx": 4,
+      "start_ms": 0.0,
+      "end_ms": 2920.0,
+      "duration_ms": 2920.0
+    },
+    {
+      "intent": "SHOW",
+      "sentence": "Important parts are emphasized,",
+      "line_id": 2,
+      "continue": 1,
+      "start_idx": 5,
+      "end_idx": 8,
+      "start_ms": 2920.0,
+      "end_ms": 5460.0,
+      "duration_ms": 2540.0
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "and the flow of speech is clearer.",
+      "line_id": 3,
+      "continue": 0,
+      "start_idx": 9,
+      "end_idx": 15,
+      "start_ms": 5460.0,
+      "end_ms": 7640.0,
+      "duration_ms": 2180.0
+    }
+  ],
+  "schedule": [
+    {
+      "slot_id": "slot_1",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "params": "default",
+      "why": "[EMPHASIS] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/EMPHASIS_FORWARD_POP_ep12_take1.npz",
+      "start_ms": -577.0,
+      "duration_ms": 4233.0,
+      "gesture_peak_ms": 490.0,
+      "word_peak_ms": 490.0,
+      "line_id": 1,
+      "intent": "EMPHASIS",
+      "sentence": "Explanations become easier to understand.",
+      "line_duration_ms": 2920.0,
+      "intent_anchor_raw_output": ""
+    },
+    {
+      "slot_id": "slot_2",
+      "gesture_id": "SHOW_DOUBLE_KNOCK",
+      "params": "default",
+      "why": "[SHOW] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/SHOW_DOUBLE_KNOCK_ep14_take1.npz",
+      "start_ms": 1607.0,
+      "duration_ms": 4567.0,
+      "gesture_peak_ms": 3440.0,
+      "word_peak_ms": 3440.0,
+      "line_id": 2,
+      "intent": "SHOW",
+      "sentence": "Important parts are emphasized,",
+      "line_duration_ms": 2540.0,
+      "intent_anchor_raw_output": ""
+    },
+    {
+      "slot_id": "slot_3",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "params": "default",
+      "why": "[OTHER] score",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/OTHER_PROSODY_PULL_PUSH_ep20_take1.npz",
+      "start_ms": 5490.0,
+      "duration_ms": 4500.0,
+      "gesture_peak_ms": 7290.0,
+      "word_peak_ms": 7290.0,
+      "line_id": 3,
+      "intent": "OTHER",
+      "sentence": "and the flow of speech is clearer.",
+      "line_duration_ms": 2180.0,
+      "intent_anchor_raw_output": ""
+    }
+  ]
+}

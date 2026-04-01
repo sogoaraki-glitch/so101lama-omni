@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_2",
+  "combined_audio_path": "answer_wav/1_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "I have checked the results.",
+      "audio_path": "answer_line_wav/question_robot_2_intent_1.wav",
+      "duration_ms": 1800.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "YES",
+      "sentence": "That is absolutely correct.",
+      "audio_path": "answer_line_wav/question_robot_2_intent_2.wav",
+      "duration_ms": 1700.0,
+      "offset_ms": null
+    }
+  ]
+}

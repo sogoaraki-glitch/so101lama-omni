@@ -1,0 +1,248 @@
+{
+  "utterance_id": "question_robot_2",
+  "text": "In summary,\neven in short conversations,\nwe aim to improve clarity through arm motions.",
+  "language": "en",
+  "total_duration_ms": 6420.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "In",
+      "start_ms": 0.0,
+      "end_ms": 140.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -22.930500157674153,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "summary,",
+      "start_ms": 140.0,
+      "end_ms": 800.0,
+      "prosody": {
+        "mean_f0_hz": 172.99107379709744,
+        "mean_energy_db": -24.489761808025303,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 160.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "even",
+      "start_ms": 800.0,
+      "end_ms": 1140.0,
+      "prosody": {
+        "mean_f0_hz": 166.41651698681716,
+        "mean_energy_db": -41.16629208156041,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "in",
+      "start_ms": 1140.0,
+      "end_ms": 1260.0,
+      "prosody": {
+        "mean_f0_hz": 202.23133970272298,
+        "mean_energy_db": -20.039099326500526,
+        "pre_pause_ms": 160.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "short",
+      "start_ms": 1260.0,
+      "end_ms": 1620.0,
+      "prosody": {
+        "mean_f0_hz": 170.19772899410304,
+        "mean_energy_db": -20.449414098584974,
+        "pre_pause_ms": 160.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "conversations,",
+      "start_ms": 1620.0,
+      "end_ms": 2660.0,
+      "prosody": {
+        "mean_f0_hz": 230.00701467646093,
+        "mean_energy_db": -26.09384529477074,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "we",
+      "start_ms": 2660.0,
+      "end_ms": 2840.0,
+      "prosody": {
+        "mean_f0_hz": 173.5275864389167,
+        "mean_energy_db": -25.44681247911955,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "aim",
+      "start_ms": 2840.0,
+      "end_ms": 3140.0,
+      "prosody": {
+        "mean_f0_hz": 205.276667616366,
+        "mean_energy_db": -30.678721704790668,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "to",
+      "start_ms": 3140.0,
+      "end_ms": 3340.0,
+      "prosody": {
+        "mean_f0_hz": 173.53790614867975,
+        "mean_energy_db": -47.891781670706614,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "improve",
+      "start_ms": 3340.0,
+      "end_ms": 3960.0,
+      "prosody": {
+        "mean_f0_hz": 197.42517093039763,
+        "mean_energy_db": -21.937207827492365,
+        "pre_pause_ms": 180.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 10,
+      "text": "clarity",
+      "start_ms": 3960.0,
+      "end_ms": 4480.0,
+      "prosody": {
+        "mean_f0_hz": 211.41970409638466,
+        "mean_energy_db": -32.7758384560639,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 11,
+      "text": "through",
+      "start_ms": 4480.0,
+      "end_ms": 5180.0,
+      "prosody": {
+        "mean_f0_hz": 187.77968248357408,
+        "mean_energy_db": -26.916956646341674,
+        "pre_pause_ms": 100.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "text": "arm",
+      "start_ms": 5180.0,
+      "end_ms": 5400.0,
+      "prosody": {
+        "mean_f0_hz": 190.9251755503574,
+        "mean_energy_db": -20.561816588692043,
+        "pre_pause_ms": 130.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 13,
+      "text": "motions.",
+      "start_ms": 5400.0,
+      "end_ms": 6420.0,
+      "prosody": {
+        "mean_f0_hz": 142.9173069476174,
+        "mean_energy_db": -40.46577997115052,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 950.0,
+      "end_ms": 1110.0,
+      "dur_ms": 160.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3110.0,
+      "end_ms": 3290.0,
+      "dur_ms": 180.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3940.0,
+      "end_ms": 4020.0,
+      "dur_ms": 80.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 4260.0,
+      "end_ms": 4360.0,
+      "dur_ms": 100.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 4910.0,
+      "end_ms": 5040.0,
+      "dur_ms": 130.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 5900.0,
+      "end_ms": 6020.0,
+      "dur_ms": 120.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 6120.0,
+      "end_ms": 6430.0,
+      "dur_ms": 310.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=EMPHASIS]In summary,\n[INTENT=ENUMERATE]even in short conversations,\n[INTENT=EMPHASIS]we aim to improve clarity through arm motions.",
+  "intent_text_raw": "[SUMMARY] In [EMPHASIS] summary, even in [ENUMERATE] short conversations, we aim to improve [EMPHASIS] clarity through arm motions.",
+  "intent_labels": [
+    "EMPHASIS",
+    "ENUMERATE",
+    "EMPHASIS"
+  ],
+  "speech_text": "In summary,\neven in short conversations,\nwe aim to improve clarity through arm motions.",
+  "utterance_lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "In summary,",
+      "line_id": 1,
+      "continue": 1
+    },
+    {
+      "intent": "ENUMERATE",
+      "sentence": "even in short conversations,",
+      "line_id": 2,
+      "continue": 1
+    },
+    {
+      "intent": "EMPHASIS",
+      "sentence": "we aim to improve clarity through arm motions.",
+      "line_id": 3,
+      "continue": 0
+    }
+  ]
+}

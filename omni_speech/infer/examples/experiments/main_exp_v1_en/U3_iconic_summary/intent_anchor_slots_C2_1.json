@@ -1,0 +1,121 @@
+{
+  "utterance_id": "question_robot_2",
+  "lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "In summary,",
+      "line_id": 1,
+      "continue": 1,
+      "start_idx": 0,
+      "end_idx": 1,
+      "start_ms": 0.0,
+      "end_ms": 800.0,
+      "duration_ms": 800.0
+    },
+    {
+      "intent": "ENUMERATE",
+      "sentence": "even in short conversations,",
+      "line_id": 2,
+      "continue": 1,
+      "start_idx": 2,
+      "end_idx": 5,
+      "start_ms": 800.0,
+      "end_ms": 2660.0,
+      "duration_ms": 1860.0
+    },
+    {
+      "intent": "EMPHASIS",
+      "sentence": "we aim to improve clarity through arm motions.",
+      "line_id": 3,
+      "continue": 0,
+      "start_idx": 6,
+      "end_idx": 13,
+      "start_ms": 2660.0,
+      "end_ms": 6420.0,
+      "duration_ms": 3760.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 0,
+      "span_end_idx": 0,
+      "anchor_text": "In",
+      "anchor_start_ms": 0.0,
+      "anchor_end_ms": 140.0,
+      "reason": "[SUMMARY] marker",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "gesture_start_ms": -1730.0,
+      "gesture_end_ms": 2770.0,
+      "gesture_peak_ms": 70.0,
+      "word_peak_ms": 70.0,
+      "intent": "OTHER",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    },
+    {
+      "slot_id": "slot_2",
+      "span_start_index": 1,
+      "span_end_idx": 1,
+      "anchor_text": "summary,",
+      "anchor_start_ms": 140.0,
+      "anchor_end_ms": 800.0,
+      "reason": "[EMPHASIS] marker",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "gesture_start_ms": -597.0,
+      "gesture_end_ms": 3636.0,
+      "gesture_peak_ms": 470.0,
+      "word_peak_ms": 470.0,
+      "intent": "EMPHASIS",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    },
+    {
+      "slot_id": "slot_3",
+      "span_start_index": 4,
+      "span_end_idx": 4,
+      "anchor_text": "short",
+      "anchor_start_ms": 1260.0,
+      "anchor_end_ms": 1620.0,
+      "reason": "[ENUMERATE] marker",
+      "gesture_id": "ENUMERATE_ALTERNATE_SIDES",
+      "gesture_start_ms": 890.0,
+      "gesture_end_ms": 2890.0,
+      "gesture_peak_ms": 1440.0,
+      "word_peak_ms": 1440.0,
+      "intent": "ENUMERATE",
+      "line_id": 2,
+      "marker_explicit": true,
+      "anchor_type": null
+    },
+    {
+      "slot_id": "slot_4",
+      "span_start_index": 10,
+      "span_end_idx": 10,
+      "anchor_text": "clarity",
+      "anchor_start_ms": 3960.0,
+      "anchor_end_ms": 4480.0,
+      "reason": "[EMPHASIS] marker",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "gesture_start_ms": 3153.0,
+      "gesture_end_ms": 7386.0,
+      "gesture_peak_ms": 4220.0,
+      "word_peak_ms": 4220.0,
+      "intent": "EMPHASIS",
+      "line_id": 3,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=EMPHASIS]In summary,\n[INTENT=ENUMERATE]even in short conversations,\n[INTENT=EMPHASIS]we aim to improve clarity through arm motions.",
+  "intent_text_raw": "[SUMMARY] In [EMPHASIS] summary, even in [ENUMERATE] short conversations, we aim to improve [EMPHASIS] clarity through arm motions.",
+  "intent_labels": [
+    "EMPHASIS",
+    "ENUMERATE",
+    "EMPHASIS"
+  ],
+  "speech_text": "In summary,\neven in short conversations,\nwe aim to improve clarity through arm motions.",
+  "text": "In summary,\neven in short conversations,\nwe aim to improve clarity through arm motions."
+}

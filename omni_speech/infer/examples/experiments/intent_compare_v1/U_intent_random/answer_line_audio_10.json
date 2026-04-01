@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_11",
+  "combined_audio_path": "answer_wav/10_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "If you look here,",
+      "audio_path": "answer_line_wav/question_robot_11_intent_1.wav",
+      "duration_ms": 1060.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "GREET",
+      "sentence": "you can see the specific details.",
+      "audio_path": "answer_line_wav/question_robot_11_intent_2.wav",
+      "duration_ms": 2120.0,
+      "offset_ms": null
+    }
+  ]
+}

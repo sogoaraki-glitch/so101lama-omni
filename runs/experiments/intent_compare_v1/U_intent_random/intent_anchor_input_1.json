@@ -1,0 +1,156 @@
+{
+  "utterance_id": "question_robot_2",
+  "text": "I have checked the results.\nThat is absolutely correct.",
+  "language": "en",
+  "total_duration_ms": 3500.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "I",
+      "start_ms": 0.0,
+      "end_ms": 100.0,
+      "prosody": {
+        "mean_f0_hz": 279.9084514009304,
+        "mean_energy_db": -19.788050738247957,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "have",
+      "start_ms": 100.0,
+      "end_ms": 380.0,
+      "prosody": {
+        "mean_f0_hz": 302.5744289584088,
+        "mean_energy_db": -27.903974796163624,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "checked",
+      "start_ms": 380.0,
+      "end_ms": 780.0,
+      "prosody": {
+        "mean_f0_hz": 224.26742081177903,
+        "mean_energy_db": -25.770205032534715,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "the",
+      "start_ms": 780.0,
+      "end_ms": 1060.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -25.33371011142073,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "results.",
+      "start_ms": 1060.0,
+      "end_ms": 1800.0,
+      "prosody": {
+        "mean_f0_hz": 208.1401522886023,
+        "mean_energy_db": -53.3384816233317,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "That",
+      "start_ms": 1800.0,
+      "end_ms": 2060.0,
+      "prosody": {
+        "mean_f0_hz": 238.13639191262487,
+        "mean_energy_db": -18.62109601056134,
+        "pre_pause_ms": 430.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "is",
+      "start_ms": 2060.0,
+      "end_ms": 2160.0,
+      "prosody": {
+        "mean_f0_hz": 167.7548666065342,
+        "mean_energy_db": -17.17822265625,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "absolutely",
+      "start_ms": 2160.0,
+      "end_ms": 2780.0,
+      "prosody": {
+        "mean_f0_hz": 206.0542231483539,
+        "mean_energy_db": -29.50245445493668,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "correct.",
+      "start_ms": 2780.0,
+      "end_ms": 3500.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -48.2673891929731,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 1030.0,
+      "end_ms": 1140.0,
+      "dur_ms": 110.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1280.0,
+      "end_ms": 1710.0,
+      "dur_ms": 430.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3020.0,
+      "end_ms": 3130.0,
+      "dur_ms": 110.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3180.0,
+      "end_ms": 3510.0,
+      "dur_ms": 330.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=GREET]I have checked the results.  That is absolutely correct.",
+  "intent_text_raw": "I have checked the results. [GREET] That is absolutely correct.",
+  "intent_labels": [
+    "GREET"
+  ],
+  "speech_text": "I have checked the results.  That is absolutely correct.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "GREET",
+      "sentence": "I have checked the results.  That is absolutely correct.",
+      "continue": 0
+    }
+  ]
+}

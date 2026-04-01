@@ -1,0 +1,2018 @@
+[
+  {
+    "utterance_index": 0,
+    "utterance_id": "question_robot_1",
+    "text": "Hello there.\nThis unit is happy to see you.",
+    "ctc_frame_ms": 9.666666666666666,
+    "ctc_len": 300,
+    "unit_len": 79,
+    "unit_segments_len": 79,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "Hello",
+        "start_ms": 0.0,
+        "end_ms": 380.0
+      },
+      {
+        "index": 1,
+        "text": "there.",
+        "start_ms": 380.0,
+        "end_ms": 900.0
+      },
+      {
+        "index": 2,
+        "text": "This",
+        "start_ms": 900.0,
+        "end_ms": 1200.0
+      },
+      {
+        "index": 3,
+        "text": "unit",
+        "start_ms": 1200.0,
+        "end_ms": 1560.0
+      },
+      {
+        "index": 4,
+        "text": "is",
+        "start_ms": 1560.0,
+        "end_ms": 1720.0
+      },
+      {
+        "index": 5,
+        "text": "happy",
+        "start_ms": 1720.0,
+        "end_ms": 2080.0
+      },
+      {
+        "index": 6,
+        "text": "to",
+        "start_ms": 2080.0,
+        "end_ms": 2180.0
+      },
+      {
+        "index": 7,
+        "text": "see",
+        "start_ms": 2180.0,
+        "end_ms": 2480.0
+      },
+      {
+        "index": 8,
+        "text": "you.",
+        "start_ms": 2480.0,
+        "end_ms": 2900.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "Hello",
+        "start_ms": 357.66666666666663,
+        "end_ms": 763.6666666666666
+      },
+      {
+        "index": 1,
+        "text": "there.",
+        "start_ms": 763.6666666666666,
+        "end_ms": 1189.0
+      },
+      {
+        "index": 2,
+        "text": "This",
+        "start_ms": 1247.0,
+        "end_ms": 1411.3333333333333
+      },
+      {
+        "index": 3,
+        "text": "unit",
+        "start_ms": 1421.0,
+        "end_ms": 1798.0
+      },
+      {
+        "index": 4,
+        "text": "is",
+        "start_ms": 1798.0,
+        "end_ms": 1875.3333333333333
+      },
+      {
+        "index": 5,
+        "text": "happy",
+        "start_ms": 1875.3333333333333,
+        "end_ms": 2281.333333333333
+      },
+      {
+        "index": 6,
+        "text": "to",
+        "start_ms": 2281.333333333333,
+        "end_ms": 2329.6666666666665
+      },
+      {
+        "index": 7,
+        "text": "see",
+        "start_ms": 2329.6666666666665,
+        "end_ms": 2639.0
+      },
+      {
+        "index": 8,
+        "text": "you.",
+        "start_ms": 2639.0,
+        "end_ms": 2861.333333333333
+      }
+    ]
+  },
+  {
+    "utterance_index": 1,
+    "utterance_id": "question_robot_2",
+    "text": "I have checked the results.\nThat is absolutely correct.",
+    "ctc_frame_ms": 11.666666666666666,
+    "ctc_len": 300,
+    "unit_len": 97,
+    "unit_segments_len": 97,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "I",
+        "start_ms": 0.0,
+        "end_ms": 100.0
+      },
+      {
+        "index": 1,
+        "text": "have",
+        "start_ms": 100.0,
+        "end_ms": 380.0
+      },
+      {
+        "index": 2,
+        "text": "checked",
+        "start_ms": 380.0,
+        "end_ms": 780.0
+      },
+      {
+        "index": 3,
+        "text": "the",
+        "start_ms": 780.0,
+        "end_ms": 1060.0
+      },
+      {
+        "index": 4,
+        "text": "results.",
+        "start_ms": 1060.0,
+        "end_ms": 1800.0
+      },
+      {
+        "index": 5,
+        "text": "That",
+        "start_ms": 1800.0,
+        "end_ms": 2060.0
+      },
+      {
+        "index": 6,
+        "text": "is",
+        "start_ms": 2060.0,
+        "end_ms": 2160.0
+      },
+      {
+        "index": 7,
+        "text": "absolutely",
+        "start_ms": 2160.0,
+        "end_ms": 2780.0
+      },
+      {
+        "index": 8,
+        "text": "correct.",
+        "start_ms": 2780.0,
+        "end_ms": 3500.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "I",
+        "start_ms": 723.3333333333333,
+        "end_ms": 781.6666666666666
+      },
+      {
+        "index": 1,
+        "text": "have",
+        "start_ms": 781.6666666666666,
+        "end_ms": 1003.3333333333333
+      },
+      {
+        "index": 2,
+        "text": "checked",
+        "start_ms": 1003.3333333333333,
+        "end_ms": 1575.0
+      },
+      {
+        "index": 3,
+        "text": "the",
+        "start_ms": 1575.0,
+        "end_ms": 1726.6666666666665
+      },
+      {
+        "index": 4,
+        "text": "results.",
+        "start_ms": 1726.6666666666665,
+        "end_ms": 2263.333333333333
+      },
+      {
+        "index": 5,
+        "text": "That",
+        "start_ms": 2263.333333333333,
+        "end_ms": 2636.6666666666665
+      },
+      {
+        "index": 6,
+        "text": "is",
+        "start_ms": 2636.6666666666665,
+        "end_ms": 2706.6666666666665
+      },
+      {
+        "index": 7,
+        "text": "absolutely",
+        "start_ms": 2706.6666666666665,
+        "end_ms": 3033.333333333333
+      },
+      {
+        "index": 8,
+        "text": "correct.",
+        "start_ms": 3033.333333333333,
+        "end_ms": 3441.6666666666665
+      }
+    ]
+  },
+  {
+    "utterance_index": 2,
+    "utterance_id": "question_robot_3",
+    "text": "I am afraid I cannot do that.\nThat is not possible.",
+    "ctc_frame_ms": 9.485714285714286,
+    "ctc_len": 350,
+    "unit_len": 95,
+    "unit_segments_len": 95,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "I",
+        "start_ms": 0.0,
+        "end_ms": 40.0
+      },
+      {
+        "index": 1,
+        "text": "am",
+        "start_ms": 40.0,
+        "end_ms": 200.0
+      },
+      {
+        "index": 2,
+        "text": "afraid",
+        "start_ms": 200.0,
+        "end_ms": 680.0
+      },
+      {
+        "index": 3,
+        "text": "I",
+        "start_ms": 680.0,
+        "end_ms": 720.0
+      },
+      {
+        "index": 4,
+        "text": "cannot",
+        "start_ms": 720.0,
+        "end_ms": 1260.0
+      },
+      {
+        "index": 5,
+        "text": "do",
+        "start_ms": 1260.0,
+        "end_ms": 1440.0
+      },
+      {
+        "index": 6,
+        "text": "that.",
+        "start_ms": 1440.0,
+        "end_ms": 2000.0
+      },
+      {
+        "index": 7,
+        "text": "That",
+        "start_ms": 2000.0,
+        "end_ms": 2280.0
+      },
+      {
+        "index": 8,
+        "text": "is",
+        "start_ms": 2280.0,
+        "end_ms": 2460.0
+      },
+      {
+        "index": 9,
+        "text": "not",
+        "start_ms": 2460.0,
+        "end_ms": 2720.0
+      },
+      {
+        "index": 10,
+        "text": "possible.",
+        "start_ms": 2720.0,
+        "end_ms": 3320.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "I",
+        "start_ms": 626.0571428571428,
+        "end_ms": 654.5142857142857
+      },
+      {
+        "index": 1,
+        "text": "am",
+        "start_ms": 654.5142857142857,
+        "end_ms": 796.8
+      },
+      {
+        "index": 2,
+        "text": "afraid",
+        "start_ms": 796.8,
+        "end_ms": 1252.1142857142856
+      },
+      {
+        "index": 3,
+        "text": "I",
+        "start_ms": 1252.1142857142856,
+        "end_ms": 1318.5142857142857
+      },
+      {
+        "index": 4,
+        "text": "cannot",
+        "start_ms": 1318.5142857142857,
+        "end_ms": 1802.2857142857142
+      },
+      {
+        "index": 5,
+        "text": "do",
+        "start_ms": 1802.2857142857142,
+        "end_ms": 1859.2
+      },
+      {
+        "index": 6,
+        "text": "that.",
+        "start_ms": 1859.2,
+        "end_ms": 2248.114285714286
+      },
+      {
+        "index": 7,
+        "text": "That",
+        "start_ms": 2248.114285714286,
+        "end_ms": 2551.657142857143
+      },
+      {
+        "index": 8,
+        "text": "is",
+        "start_ms": 2551.657142857143,
+        "end_ms": 2722.4
+      },
+      {
+        "index": 9,
+        "text": "not",
+        "start_ms": 2722.4,
+        "end_ms": 2921.6
+      },
+      {
+        "index": 10,
+        "text": "possible.",
+        "start_ms": 2921.6,
+        "end_ms": 3272.5714285714284
+      }
+    ]
+  },
+  {
+    "utterance_index": 3,
+    "utterance_id": "question_robot_4",
+    "text": "You have been very helpful.\nThank you very much.",
+    "ctc_frame_ms": 8.666666666666666,
+    "ctc_len": 300,
+    "unit_len": 69,
+    "unit_segments_len": 69,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "You",
+        "start_ms": 0.0,
+        "end_ms": 220.0
+      },
+      {
+        "index": 1,
+        "text": "have",
+        "start_ms": 220.0,
+        "end_ms": 540.0
+      },
+      {
+        "index": 2,
+        "text": "been",
+        "start_ms": 540.0,
+        "end_ms": 840.0
+      },
+      {
+        "index": 3,
+        "text": "very",
+        "start_ms": 840.0,
+        "end_ms": 1100.0
+      },
+      {
+        "index": 4,
+        "text": "helpful.",
+        "start_ms": 1100.0,
+        "end_ms": 1520.0
+      },
+      {
+        "index": 5,
+        "text": "Thank",
+        "start_ms": 1520.0,
+        "end_ms": 1940.0
+      },
+      {
+        "index": 6,
+        "text": "you",
+        "start_ms": 1940.0,
+        "end_ms": 2160.0
+      },
+      {
+        "index": 7,
+        "text": "very",
+        "start_ms": 2160.0,
+        "end_ms": 2400.0
+      },
+      {
+        "index": 8,
+        "text": "much.",
+        "start_ms": 2400.0,
+        "end_ms": 2600.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "You",
+        "start_ms": 329.3333333333333,
+        "end_ms": 624.0
+      },
+      {
+        "index": 1,
+        "text": "have",
+        "start_ms": 745.3333333333333,
+        "end_ms": 1040.0
+      },
+      {
+        "index": 2,
+        "text": "been",
+        "start_ms": 1100.6666666666665,
+        "end_ms": 1222.0
+      },
+      {
+        "index": 3,
+        "text": "very",
+        "start_ms": 1222.0,
+        "end_ms": 1317.3333333333333
+      },
+      {
+        "index": 4,
+        "text": "helpful.",
+        "start_ms": 1317.3333333333333,
+        "end_ms": 1655.3333333333333
+      },
+      {
+        "index": 5,
+        "text": "Thank",
+        "start_ms": 1655.3333333333333,
+        "end_ms": 2045.3333333333333
+      },
+      {
+        "index": 6,
+        "text": "you",
+        "start_ms": 2062.6666666666665,
+        "end_ms": 2279.333333333333
+      },
+      {
+        "index": 7,
+        "text": "very",
+        "start_ms": 2279.333333333333,
+        "end_ms": 2374.6666666666665
+      },
+      {
+        "index": 8,
+        "text": "much.",
+        "start_ms": 2374.6666666666665,
+        "end_ms": 2556.6666666666665
+      }
+    ]
+  },
+  {
+    "utterance_index": 4,
+    "utterance_id": "question_robot_5",
+    "text": "Oh,\nI made a mistake.\nI am terribly sorry.",
+    "ctc_frame_ms": 8.861538461538462,
+    "ctc_len": 325,
+    "unit_len": 82,
+    "unit_segments_len": 82,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "Oh,",
+        "start_ms": 0.0,
+        "end_ms": 260.0
+      },
+      {
+        "index": 1,
+        "text": "I",
+        "start_ms": 260.0,
+        "end_ms": 300.0
+      },
+      {
+        "index": 2,
+        "text": "made",
+        "start_ms": 300.0,
+        "end_ms": 560.0
+      },
+      {
+        "index": 3,
+        "text": "a",
+        "start_ms": 560.0,
+        "end_ms": 600.0
+      },
+      {
+        "index": 4,
+        "text": "mistake.",
+        "start_ms": 600.0,
+        "end_ms": 1260.0
+      },
+      {
+        "index": 5,
+        "text": "I",
+        "start_ms": 1260.0,
+        "end_ms": 1440.0
+      },
+      {
+        "index": 6,
+        "text": "am",
+        "start_ms": 1440.0,
+        "end_ms": 1660.0
+      },
+      {
+        "index": 7,
+        "text": "terribly",
+        "start_ms": 1660.0,
+        "end_ms": 2300.0
+      },
+      {
+        "index": 8,
+        "text": "sorry.",
+        "start_ms": 2300.0,
+        "end_ms": 2880.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "Oh,",
+        "start_ms": 327.8769230769231,
+        "end_ms": 965.9076923076924
+      },
+      {
+        "index": 1,
+        "text": "I",
+        "start_ms": 965.9076923076924,
+        "end_ms": 992.4923076923078
+      },
+      {
+        "index": 2,
+        "text": "made",
+        "start_ms": 992.4923076923078,
+        "end_ms": 1373.5384615384617
+      },
+      {
+        "index": 3,
+        "text": "a",
+        "start_ms": 1373.5384615384617,
+        "end_ms": 1400.123076923077
+      },
+      {
+        "index": 4,
+        "text": "mistake.",
+        "start_ms": 1400.123076923077,
+        "end_ms": 1701.4153846153847
+      },
+      {
+        "index": 5,
+        "text": "I",
+        "start_ms": 1701.4153846153847,
+        "end_ms": 1745.723076923077
+      },
+      {
+        "index": 6,
+        "text": "am",
+        "start_ms": 1869.7846153846156,
+        "end_ms": 1967.2615384615385
+      },
+      {
+        "index": 7,
+        "text": "terribly",
+        "start_ms": 2135.630769230769,
+        "end_ms": 2463.5076923076927
+      },
+      {
+        "index": 8,
+        "text": "sorry.",
+        "start_ms": 2463.5076923076927,
+        "end_ms": 2844.5538461538463
+      }
+    ]
+  },
+  {
+    "utterance_index": 5,
+    "utterance_id": "question_robot_6",
+    "text": "Please listen carefully.\nLook at this point here.",
+    "ctc_frame_ms": 10.036363636363637,
+    "ctc_len": 275,
+    "unit_len": 83,
+    "unit_segments_len": 83,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "Please",
+        "start_ms": 0.0,
+        "end_ms": 380.0
+      },
+      {
+        "index": 1,
+        "text": "listen",
+        "start_ms": 380.0,
+        "end_ms": 820.0
+      },
+      {
+        "index": 2,
+        "text": "carefully.",
+        "start_ms": 820.0,
+        "end_ms": 1600.0
+      },
+      {
+        "index": 3,
+        "text": "Look",
+        "start_ms": 1600.0,
+        "end_ms": 1780.0
+      },
+      {
+        "index": 4,
+        "text": "at",
+        "start_ms": 1780.0,
+        "end_ms": 1880.0
+      },
+      {
+        "index": 5,
+        "text": "this",
+        "start_ms": 1880.0,
+        "end_ms": 2140.0
+      },
+      {
+        "index": 6,
+        "text": "point",
+        "start_ms": 2140.0,
+        "end_ms": 2480.0
+      },
+      {
+        "index": 7,
+        "text": "here.",
+        "start_ms": 2480.0,
+        "end_ms": 2760.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "Please",
+        "start_ms": 321.1636363636364,
+        "end_ms": 712.5818181818182
+      },
+      {
+        "index": 1,
+        "text": "listen",
+        "start_ms": 782.8363636363637,
+        "end_ms": 1003.6363636363637
+      },
+      {
+        "index": 2,
+        "text": "carefully.",
+        "start_ms": 1003.6363636363637,
+        "end_ms": 1475.3454545454547
+      },
+      {
+        "index": 3,
+        "text": "Look",
+        "start_ms": 1676.0727272727274,
+        "end_ms": 1926.9818181818182
+      },
+      {
+        "index": 4,
+        "text": "at",
+        "start_ms": 1926.9818181818182,
+        "end_ms": 1997.2363636363639
+      },
+      {
+        "index": 5,
+        "text": "this",
+        "start_ms": 1997.2363636363639,
+        "end_ms": 2177.890909090909
+      },
+      {
+        "index": 6,
+        "text": "point",
+        "start_ms": 2177.890909090909,
+        "end_ms": 2478.981818181818
+      },
+      {
+        "index": 7,
+        "text": "here.",
+        "start_ms": 2478.981818181818,
+        "end_ms": 2699.7818181818184
+      }
+    ]
+  },
+  {
+    "utterance_index": 6,
+    "utterance_id": "question_robot_7",
+    "text": "I see what you mean.\nPlease continue your story.",
+    "ctc_frame_ms": 10.666666666666666,
+    "ctc_len": 300,
+    "unit_len": 89,
+    "unit_segments_len": 89,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "I",
+        "start_ms": 0.0,
+        "end_ms": 60.0
+      },
+      {
+        "index": 1,
+        "text": "see",
+        "start_ms": 60.0,
+        "end_ms": 260.0
+      },
+      {
+        "index": 2,
+        "text": "what",
+        "start_ms": 260.0,
+        "end_ms": 540.0
+      },
+      {
+        "index": 3,
+        "text": "you",
+        "start_ms": 540.0,
+        "end_ms": 740.0
+      },
+      {
+        "index": 4,
+        "text": "mean.",
+        "start_ms": 740.0,
+        "end_ms": 1320.0
+      },
+      {
+        "index": 5,
+        "text": "Please",
+        "start_ms": 1320.0,
+        "end_ms": 1700.0
+      },
+      {
+        "index": 6,
+        "text": "continue",
+        "start_ms": 1700.0,
+        "end_ms": 2300.0
+      },
+      {
+        "index": 7,
+        "text": "your",
+        "start_ms": 2300.0,
+        "end_ms": 2540.0
+      },
+      {
+        "index": 8,
+        "text": "story.",
+        "start_ms": 2540.0,
+        "end_ms": 3200.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "I",
+        "start_ms": 576.0,
+        "end_ms": 629.3333333333333
+      },
+      {
+        "index": 1,
+        "text": "see",
+        "start_ms": 629.3333333333333,
+        "end_ms": 736.0
+      },
+      {
+        "index": 2,
+        "text": "what",
+        "start_ms": 736.0,
+        "end_ms": 1248.0
+      },
+      {
+        "index": 3,
+        "text": "you",
+        "start_ms": 1248.0,
+        "end_ms": 1461.3333333333333
+      },
+      {
+        "index": 4,
+        "text": "mean.",
+        "start_ms": 1461.3333333333333,
+        "end_ms": 1952.0
+      },
+      {
+        "index": 5,
+        "text": "Please",
+        "start_ms": 1952.0,
+        "end_ms": 2165.333333333333
+      },
+      {
+        "index": 6,
+        "text": "continue",
+        "start_ms": 2165.333333333333,
+        "end_ms": 2592.0
+      },
+      {
+        "index": 7,
+        "text": "your",
+        "start_ms": 2592.0,
+        "end_ms": 2773.333333333333
+      },
+      {
+        "index": 8,
+        "text": "story.",
+        "start_ms": 2773.333333333333,
+        "end_ms": 3146.6666666666665
+      }
+    ]
+  },
+  {
+    "utterance_index": 7,
+    "utterance_id": "question_robot_8",
+    "text": "Well,\nlet me think about that for a moment.",
+    "ctc_frame_ms": 8.0,
+    "ctc_len": 300,
+    "unit_len": 68,
+    "unit_segments_len": 68,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "Well,",
+        "start_ms": 0.0,
+        "end_ms": 340.0
+      },
+      {
+        "index": 1,
+        "text": "let",
+        "start_ms": 340.0,
+        "end_ms": 500.0
+      },
+      {
+        "index": 2,
+        "text": "me",
+        "start_ms": 500.0,
+        "end_ms": 580.0
+      },
+      {
+        "index": 3,
+        "text": "think",
+        "start_ms": 580.0,
+        "end_ms": 820.0
+      },
+      {
+        "index": 4,
+        "text": "about",
+        "start_ms": 820.0,
+        "end_ms": 1200.0
+      },
+      {
+        "index": 5,
+        "text": "that",
+        "start_ms": 1200.0,
+        "end_ms": 1540.0
+      },
+      {
+        "index": 6,
+        "text": "for",
+        "start_ms": 1540.0,
+        "end_ms": 1720.0
+      },
+      {
+        "index": 7,
+        "text": "a",
+        "start_ms": 1720.0,
+        "end_ms": 1780.0
+      },
+      {
+        "index": 8,
+        "text": "moment.",
+        "start_ms": 1780.0,
+        "end_ms": 2400.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "Well,",
+        "start_ms": 264.0,
+        "end_ms": 712.0
+      },
+      {
+        "index": 1,
+        "text": "let",
+        "start_ms": 712.0,
+        "end_ms": 920.0
+      },
+      {
+        "index": 2,
+        "text": "me",
+        "start_ms": 920.0,
+        "end_ms": 968.0
+      },
+      {
+        "index": 3,
+        "text": "think",
+        "start_ms": 1048.0,
+        "end_ms": 1280.0
+      },
+      {
+        "index": 4,
+        "text": "about",
+        "start_ms": 1280.0,
+        "end_ms": 1536.0
+      },
+      {
+        "index": 5,
+        "text": "that",
+        "start_ms": 1536.0,
+        "end_ms": 1944.0
+      },
+      {
+        "index": 6,
+        "text": "for",
+        "start_ms": 1944.0,
+        "end_ms": 2064.0
+      },
+      {
+        "index": 7,
+        "text": "a",
+        "start_ms": 2064.0,
+        "end_ms": 2112.0
+      },
+      {
+        "index": 8,
+        "text": "moment.",
+        "start_ms": 2112.0,
+        "end_ms": 2360.0
+      }
+    ]
+  },
+  {
+    "utterance_index": 8,
+    "utterance_id": "question_robot_9",
+    "text": "First we do step A.\nThen we move on to step B.",
+    "ctc_frame_ms": 8.746666666666666,
+    "ctc_len": 375,
+    "unit_len": 98,
+    "unit_segments_len": 98,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "First",
+        "start_ms": 0.0,
+        "end_ms": 560.0
+      },
+      {
+        "index": 1,
+        "text": "we",
+        "start_ms": 560.0,
+        "end_ms": 720.0
+      },
+      {
+        "index": 2,
+        "text": "do",
+        "start_ms": 720.0,
+        "end_ms": 940.0
+      },
+      {
+        "index": 3,
+        "text": "step",
+        "start_ms": 940.0,
+        "end_ms": 1300.0
+      },
+      {
+        "index": 4,
+        "text": "A.",
+        "start_ms": 1300.0,
+        "end_ms": 1540.0
+      },
+      {
+        "index": 5,
+        "text": "Then",
+        "start_ms": 1540.0,
+        "end_ms": 1900.0
+      },
+      {
+        "index": 6,
+        "text": "we",
+        "start_ms": 1900.0,
+        "end_ms": 2060.0
+      },
+      {
+        "index": 7,
+        "text": "move",
+        "start_ms": 2060.0,
+        "end_ms": 2420.0
+      },
+      {
+        "index": 8,
+        "text": "on",
+        "start_ms": 2420.0,
+        "end_ms": 2560.0
+      },
+      {
+        "index": 9,
+        "text": "to",
+        "start_ms": 2560.0,
+        "end_ms": 2780.0
+      },
+      {
+        "index": 10,
+        "text": "step",
+        "start_ms": 2780.0,
+        "end_ms": 3180.0
+      },
+      {
+        "index": 11,
+        "text": "B.",
+        "start_ms": 3180.0,
+        "end_ms": 3280.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "First",
+        "start_ms": 262.4,
+        "end_ms": 638.5066666666667
+      },
+      {
+        "index": 1,
+        "text": "we",
+        "start_ms": 734.7199999999999,
+        "end_ms": 830.9333333333333
+      },
+      {
+        "index": 2,
+        "text": "do",
+        "start_ms": 830.9333333333333,
+        "end_ms": 962.1333333333333
+      },
+      {
+        "index": 3,
+        "text": "step",
+        "start_ms": 962.1333333333333,
+        "end_ms": 1285.76
+      },
+      {
+        "index": 4,
+        "text": "A.",
+        "start_ms": 1285.76,
+        "end_ms": 1478.1866666666665
+      },
+      {
+        "index": 5,
+        "text": "Then",
+        "start_ms": 1486.9333333333332,
+        "end_ms": 1933.0133333333333
+      },
+      {
+        "index": 6,
+        "text": "we",
+        "start_ms": 2011.7333333333331,
+        "end_ms": 2090.4533333333334
+      },
+      {
+        "index": 7,
+        "text": "move",
+        "start_ms": 2090.4533333333334,
+        "end_ms": 2396.5866666666666
+      },
+      {
+        "index": 8,
+        "text": "on",
+        "start_ms": 2396.5866666666666,
+        "end_ms": 2632.7466666666664
+      },
+      {
+        "index": 9,
+        "text": "to",
+        "start_ms": 2632.7466666666664,
+        "end_ms": 2720.213333333333
+      },
+      {
+        "index": 10,
+        "text": "step",
+        "start_ms": 2728.96,
+        "end_ms": 3078.8266666666664
+      },
+      {
+        "index": 11,
+        "text": "B.",
+        "start_ms": 3078.8266666666664,
+        "end_ms": 3227.52
+      }
+    ]
+  },
+  {
+    "utterance_index": 9,
+    "utterance_id": "question_robot_10",
+    "text": "Remember this rule,\nit is extremely important.",
+    "ctc_frame_ms": 11.04,
+    "ctc_len": 250,
+    "unit_len": 73,
+    "unit_segments_len": 73,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "Remember",
+        "start_ms": 0.0,
+        "end_ms": 420.0
+      },
+      {
+        "index": 1,
+        "text": "this",
+        "start_ms": 420.0,
+        "end_ms": 680.0
+      },
+      {
+        "index": 2,
+        "text": "rule,",
+        "start_ms": 680.0,
+        "end_ms": 960.0
+      },
+      {
+        "index": 3,
+        "text": "it",
+        "start_ms": 960.0,
+        "end_ms": 1160.0
+      },
+      {
+        "index": 4,
+        "text": "is",
+        "start_ms": 1160.0,
+        "end_ms": 1260.0
+      },
+      {
+        "index": 5,
+        "text": "extremely",
+        "start_ms": 1260.0,
+        "end_ms": 1940.0
+      },
+      {
+        "index": 6,
+        "text": "important.",
+        "start_ms": 1940.0,
+        "end_ms": 2760.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "Remember",
+        "start_ms": 298.08,
+        "end_ms": 739.68
+      },
+      {
+        "index": 1,
+        "text": "this",
+        "start_ms": 739.68,
+        "end_ms": 993.5999999999999
+      },
+      {
+        "index": 2,
+        "text": "rule,",
+        "start_ms": 993.5999999999999,
+        "end_ms": 1545.6
+      },
+      {
+        "index": 3,
+        "text": "it",
+        "start_ms": 1545.6,
+        "end_ms": 1887.84
+      },
+      {
+        "index": 4,
+        "text": "is",
+        "start_ms": 1887.84,
+        "end_ms": 1987.1999999999998
+      },
+      {
+        "index": 5,
+        "text": "extremely",
+        "start_ms": 1987.1999999999998,
+        "end_ms": 2307.3599999999997
+      },
+      {
+        "index": 6,
+        "text": "important.",
+        "start_ms": 2307.3599999999997,
+        "end_ms": 2715.8399999999997
+      }
+    ]
+  },
+  {
+    "utterance_index": 10,
+    "utterance_id": "question_robot_11",
+    "text": "If you look here,\nyou can see the specific details.",
+    "ctc_frame_ms": 9.784615384615385,
+    "ctc_len": 325,
+    "unit_len": 103,
+    "unit_segments_len": 103,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "If",
+        "start_ms": 0.0,
+        "end_ms": 220.0
+      },
+      {
+        "index": 1,
+        "text": "you",
+        "start_ms": 220.0,
+        "end_ms": 440.0
+      },
+      {
+        "index": 2,
+        "text": "look",
+        "start_ms": 440.0,
+        "end_ms": 740.0
+      },
+      {
+        "index": 3,
+        "text": "here,",
+        "start_ms": 740.0,
+        "end_ms": 1060.0
+      },
+      {
+        "index": 4,
+        "text": "you",
+        "start_ms": 1060.0,
+        "end_ms": 1240.0
+      },
+      {
+        "index": 5,
+        "text": "can",
+        "start_ms": 1240.0,
+        "end_ms": 1400.0
+      },
+      {
+        "index": 6,
+        "text": "see",
+        "start_ms": 1400.0,
+        "end_ms": 1560.0
+      },
+      {
+        "index": 7,
+        "text": "the",
+        "start_ms": 1560.0,
+        "end_ms": 1760.0
+      },
+      {
+        "index": 8,
+        "text": "specific",
+        "start_ms": 1760.0,
+        "end_ms": 2360.0
+      },
+      {
+        "index": 9,
+        "text": "details.",
+        "start_ms": 2360.0,
+        "end_ms": 3180.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "If",
+        "start_ms": 401.1692307692308,
+        "end_ms": 694.7076923076924
+      },
+      {
+        "index": 1,
+        "text": "you",
+        "start_ms": 812.123076923077,
+        "end_ms": 929.5384615384617
+      },
+      {
+        "index": 2,
+        "text": "look",
+        "start_ms": 929.5384615384617,
+        "end_ms": 1213.2923076923078
+      },
+      {
+        "index": 3,
+        "text": "here,",
+        "start_ms": 1213.2923076923078,
+        "end_ms": 1868.8615384615387
+      },
+      {
+        "index": 4,
+        "text": "you",
+        "start_ms": 1868.8615384615387,
+        "end_ms": 2044.9846153846156
+      },
+      {
+        "index": 5,
+        "text": "can",
+        "start_ms": 2044.9846153846156,
+        "end_ms": 2142.8307692307694
+      },
+      {
+        "index": 6,
+        "text": "see",
+        "start_ms": 2142.8307692307694,
+        "end_ms": 2455.9384615384615
+      },
+      {
+        "index": 7,
+        "text": "the",
+        "start_ms": 2455.9384615384615,
+        "end_ms": 2534.2153846153847
+      },
+      {
+        "index": 8,
+        "text": "specific",
+        "start_ms": 2534.2153846153847,
+        "end_ms": 2778.8307692307694
+      },
+      {
+        "index": 9,
+        "text": "details.",
+        "start_ms": 2778.8307692307694,
+        "end_ms": 3160.4307692307693
+      }
+    ]
+  },
+  {
+    "utterance_index": 11,
+    "utterance_id": "question_robot_12",
+    "text": "If you are interested,\nplease feel free to take one.",
+    "ctc_frame_ms": 9.723076923076922,
+    "ctc_len": 325,
+    "unit_len": 96,
+    "unit_segments_len": 96,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "If",
+        "start_ms": 0.0,
+        "end_ms": 180.0
+      },
+      {
+        "index": 1,
+        "text": "you",
+        "start_ms": 180.0,
+        "end_ms": 400.0
+      },
+      {
+        "index": 2,
+        "text": "are",
+        "start_ms": 400.0,
+        "end_ms": 640.0
+      },
+      {
+        "index": 3,
+        "text": "interested,",
+        "start_ms": 640.0,
+        "end_ms": 1460.0
+      },
+      {
+        "index": 4,
+        "text": "please",
+        "start_ms": 1460.0,
+        "end_ms": 1780.0
+      },
+      {
+        "index": 5,
+        "text": "feel",
+        "start_ms": 1780.0,
+        "end_ms": 2180.0
+      },
+      {
+        "index": 6,
+        "text": "free",
+        "start_ms": 2180.0,
+        "end_ms": 2440.0
+      },
+      {
+        "index": 7,
+        "text": "to",
+        "start_ms": 2440.0,
+        "end_ms": 2540.0
+      },
+      {
+        "index": 8,
+        "text": "take",
+        "start_ms": 2540.0,
+        "end_ms": 2880.0
+      },
+      {
+        "index": 9,
+        "text": "one.",
+        "start_ms": 2880.0,
+        "end_ms": 3160.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "If",
+        "start_ms": 350.0307692307692,
+        "end_ms": 437.5384615384615
+      },
+      {
+        "index": 1,
+        "text": "you",
+        "start_ms": 641.7230769230769,
+        "end_ms": 943.1384615384615
+      },
+      {
+        "index": 2,
+        "text": "are",
+        "start_ms": 982.0307692307691,
+        "end_ms": 1088.9846153846154
+      },
+      {
+        "index": 3,
+        "text": "interested,",
+        "start_ms": 1088.9846153846154,
+        "end_ms": 1652.9230769230767
+      },
+      {
+        "index": 4,
+        "text": "please",
+        "start_ms": 1652.9230769230767,
+        "end_ms": 1876.553846153846
+      },
+      {
+        "index": 5,
+        "text": "feel",
+        "start_ms": 1876.553846153846,
+        "end_ms": 2148.7999999999997
+      },
+      {
+        "index": 6,
+        "text": "free",
+        "start_ms": 2168.2461538461534,
+        "end_ms": 2547.4461538461537
+      },
+      {
+        "index": 7,
+        "text": "to",
+        "start_ms": 2547.4461538461537,
+        "end_ms": 2605.7846153846153
+      },
+      {
+        "index": 8,
+        "text": "take",
+        "start_ms": 2605.7846153846153,
+        "end_ms": 2858.584615384615
+      },
+      {
+        "index": 9,
+        "text": "one.",
+        "start_ms": 2858.584615384615,
+        "end_ms": 3111.3846153846152
+      }
+    ]
+  },
+  {
+    "utterance_index": 12,
+    "utterance_id": "question_robot_13",
+    "text": "Excuse me,\ncould you help me with this task?",
+    "ctc_frame_ms": 6.584615384615384,
+    "ctc_len": 325,
+    "unit_len": 72,
+    "unit_segments_len": 72,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "Excuse",
+        "start_ms": 0.0,
+        "end_ms": 320.0
+      },
+      {
+        "index": 1,
+        "text": "me,",
+        "start_ms": 320.0,
+        "end_ms": 500.0
+      },
+      {
+        "index": 2,
+        "text": "could",
+        "start_ms": 500.0,
+        "end_ms": 780.0
+      },
+      {
+        "index": 3,
+        "text": "you",
+        "start_ms": 780.0,
+        "end_ms": 1000.0
+      },
+      {
+        "index": 4,
+        "text": "help",
+        "start_ms": 1000.0,
+        "end_ms": 1260.0
+      },
+      {
+        "index": 5,
+        "text": "me",
+        "start_ms": 1260.0,
+        "end_ms": 1360.0
+      },
+      {
+        "index": 6,
+        "text": "with",
+        "start_ms": 1360.0,
+        "end_ms": 1560.0
+      },
+      {
+        "index": 7,
+        "text": "this",
+        "start_ms": 1560.0,
+        "end_ms": 1820.0
+      },
+      {
+        "index": 8,
+        "text": "task?",
+        "start_ms": 1820.0,
+        "end_ms": 2140.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "Excuse",
+        "start_ms": 230.46153846153845,
+        "end_ms": 592.6153846153846
+      },
+      {
+        "index": 1,
+        "text": "me,",
+        "start_ms": 592.6153846153846,
+        "end_ms": 902.0923076923076
+      },
+      {
+        "index": 2,
+        "text": "could",
+        "start_ms": 902.0923076923076,
+        "end_ms": 1119.3846153846152
+      },
+      {
+        "index": 3,
+        "text": "you",
+        "start_ms": 1119.3846153846152,
+        "end_ms": 1251.076923076923
+      },
+      {
+        "index": 4,
+        "text": "help",
+        "start_ms": 1251.076923076923,
+        "end_ms": 1580.3076923076922
+      },
+      {
+        "index": 5,
+        "text": "me",
+        "start_ms": 1580.3076923076922,
+        "end_ms": 1619.8153846153846
+      },
+      {
+        "index": 6,
+        "text": "with",
+        "start_ms": 1712.0,
+        "end_ms": 1797.6
+      },
+      {
+        "index": 7,
+        "text": "this",
+        "start_ms": 1797.6,
+        "end_ms": 1929.2923076923075
+      },
+      {
+        "index": 8,
+        "text": "task?",
+        "start_ms": 1929.2923076923075,
+        "end_ms": 2107.076923076923
+      }
+    ]
+  },
+  {
+    "utterance_index": 13,
+    "utterance_id": "question_robot_14",
+    "text": "I have an idea.\nWhy don't we try this method?",
+    "ctc_frame_ms": 8.228571428571428,
+    "ctc_len": 350,
+    "unit_len": 84,
+    "unit_segments_len": 84,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "I",
+        "start_ms": 0.0,
+        "end_ms": 100.0
+      },
+      {
+        "index": 1,
+        "text": "have",
+        "start_ms": 100.0,
+        "end_ms": 400.0
+      },
+      {
+        "index": 2,
+        "text": "an",
+        "start_ms": 400.0,
+        "end_ms": 560.0
+      },
+      {
+        "index": 3,
+        "text": "idea.",
+        "start_ms": 560.0,
+        "end_ms": 1040.0
+      },
+      {
+        "index": 4,
+        "text": "Why",
+        "start_ms": 1040.0,
+        "end_ms": 1220.0
+      },
+      {
+        "index": 5,
+        "text": "don't",
+        "start_ms": 1220.0,
+        "end_ms": 1600.0
+      },
+      {
+        "index": 6,
+        "text": "we",
+        "start_ms": 1600.0,
+        "end_ms": 1840.0
+      },
+      {
+        "index": 7,
+        "text": "try",
+        "start_ms": 1840.0,
+        "end_ms": 2040.0
+      },
+      {
+        "index": 8,
+        "text": "this",
+        "start_ms": 2040.0,
+        "end_ms": 2240.0
+      },
+      {
+        "index": 9,
+        "text": "method?",
+        "start_ms": 2240.0,
+        "end_ms": 2880.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "I",
+        "start_ms": 518.4,
+        "end_ms": 559.5428571428571
+      },
+      {
+        "index": 1,
+        "text": "have",
+        "start_ms": 559.5428571428571,
+        "end_ms": 921.5999999999999
+      },
+      {
+        "index": 2,
+        "text": "an",
+        "start_ms": 921.5999999999999,
+        "end_ms": 987.4285714285713
+      },
+      {
+        "index": 3,
+        "text": "idea.",
+        "start_ms": 987.4285714285713,
+        "end_ms": 1316.5714285714284
+      },
+      {
+        "index": 4,
+        "text": "Why",
+        "start_ms": 1316.5714285714284,
+        "end_ms": 1390.6285714285714
+      },
+      {
+        "index": 5,
+        "text": "don't",
+        "start_ms": 1390.6285714285714,
+        "end_ms": 2032.4571428571426
+      },
+      {
+        "index": 6,
+        "text": "we",
+        "start_ms": 2106.5142857142855,
+        "end_ms": 2197.028571428571
+      },
+      {
+        "index": 7,
+        "text": "try",
+        "start_ms": 2197.028571428571,
+        "end_ms": 2410.9714285714285
+      },
+      {
+        "index": 8,
+        "text": "this",
+        "start_ms": 2410.9714285714285,
+        "end_ms": 2534.3999999999996
+      },
+      {
+        "index": 9,
+        "text": "method?",
+        "start_ms": 2534.3999999999996,
+        "end_ms": 2838.8571428571427
+      }
+    ]
+  },
+  {
+    "utterance_index": 14,
+    "utterance_id": "question_robot_15",
+    "text": "That concludes our session.\nGoodbye,\nand have a nice day.",
+    "ctc_frame_ms": 9.813333333333333,
+    "ctc_len": 375,
+    "unit_len": 101,
+    "unit_segments_len": 101,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "That",
+        "start_ms": 0.0,
+        "end_ms": 260.0
+      },
+      {
+        "index": 1,
+        "text": "concludes",
+        "start_ms": 260.0,
+        "end_ms": 960.0
+      },
+      {
+        "index": 2,
+        "text": "our",
+        "start_ms": 960.0,
+        "end_ms": 1120.0
+      },
+      {
+        "index": 3,
+        "text": "session.",
+        "start_ms": 1120.0,
+        "end_ms": 1960.0
+      },
+      {
+        "index": 4,
+        "text": "Goodbye,",
+        "start_ms": 1960.0,
+        "end_ms": 2540.0
+      },
+      {
+        "index": 5,
+        "text": "and",
+        "start_ms": 2540.0,
+        "end_ms": 2800.0
+      },
+      {
+        "index": 6,
+        "text": "have",
+        "start_ms": 2800.0,
+        "end_ms": 3020.0
+      },
+      {
+        "index": 7,
+        "text": "a",
+        "start_ms": 3020.0,
+        "end_ms": 3060.0
+      },
+      {
+        "index": 8,
+        "text": "nice",
+        "start_ms": 3060.0,
+        "end_ms": 3300.0
+      },
+      {
+        "index": 9,
+        "text": "day.",
+        "start_ms": 3300.0,
+        "end_ms": 3680.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "That",
+        "start_ms": 353.28,
+        "end_ms": 539.7333333333333
+      },
+      {
+        "index": 1,
+        "text": "concludes",
+        "start_ms": 539.7333333333333,
+        "end_ms": 1020.5866666666666
+      },
+      {
+        "index": 2,
+        "text": "our",
+        "start_ms": 1020.5866666666666,
+        "end_ms": 1138.3466666666666
+      },
+      {
+        "index": 3,
+        "text": "session.",
+        "start_ms": 1138.3466666666666,
+        "end_ms": 1599.5733333333333
+      },
+      {
+        "index": 4,
+        "text": "Goodbye,",
+        "start_ms": 1599.5733333333333,
+        "end_ms": 2394.453333333333
+      },
+      {
+        "index": 5,
+        "text": "and",
+        "start_ms": 2571.0933333333332,
+        "end_ms": 2904.7466666666664
+      },
+      {
+        "index": 6,
+        "text": "have",
+        "start_ms": 2993.0666666666666,
+        "end_ms": 3101.0133333333333
+      },
+      {
+        "index": 7,
+        "text": "a",
+        "start_ms": 3101.0133333333333,
+        "end_ms": 3120.64
+      },
+      {
+        "index": 8,
+        "text": "nice",
+        "start_ms": 3120.64,
+        "end_ms": 3385.6
+      },
+      {
+        "index": 9,
+        "text": "day.",
+        "start_ms": 3385.6,
+        "end_ms": 3630.933333333333
+      }
+    ]
+  },
+  {
+    "utterance_index": 15,
+    "utterance_id": "question_robot_16",
+    "text": "And now,\nlet's see what happens next.",
+    "ctc_frame_ms": 8.654545454545454,
+    "ctc_len": 275,
+    "unit_len": 64,
+    "unit_segments_len": 64,
+    "collapsed_matches_units": true,
+    "unit_segments_len_matches_units": true,
+    "words_simple": [
+      {
+        "index": 0,
+        "text": "And",
+        "start_ms": 0.0,
+        "end_ms": 280.0
+      },
+      {
+        "index": 1,
+        "text": "now,",
+        "start_ms": 280.0,
+        "end_ms": 560.0
+      },
+      {
+        "index": 2,
+        "text": "let's",
+        "start_ms": 560.0,
+        "end_ms": 860.0
+      },
+      {
+        "index": 3,
+        "text": "see",
+        "start_ms": 860.0,
+        "end_ms": 1000.0
+      },
+      {
+        "index": 4,
+        "text": "what",
+        "start_ms": 1000.0,
+        "end_ms": 1300.0
+      },
+      {
+        "index": 5,
+        "text": "happens",
+        "start_ms": 1300.0,
+        "end_ms": 1760.0
+      },
+      {
+        "index": 6,
+        "text": "next.",
+        "start_ms": 1760.0,
+        "end_ms": 2380.0
+      }
+    ],
+    "words_ctc": [
+      {
+        "index": 0,
+        "text": "And",
+        "start_ms": 519.2727272727273,
+        "end_ms": 631.7818181818182
+      },
+      {
+        "index": 1,
+        "text": "now,",
+        "start_ms": 631.7818181818182,
+        "end_ms": 1021.2363636363636
+      },
+      {
+        "index": 2,
+        "text": "let's",
+        "start_ms": 1038.5454545454545,
+        "end_ms": 1471.2727272727273
+      },
+      {
+        "index": 3,
+        "text": "see",
+        "start_ms": 1471.2727272727273,
+        "end_ms": 1670.3272727272727
+      },
+      {
+        "index": 4,
+        "text": "what",
+        "start_ms": 1670.3272727272727,
+        "end_ms": 1834.7636363636364
+      },
+      {
+        "index": 5,
+        "text": "happens",
+        "start_ms": 1834.7636363636364,
+        "end_ms": 2094.4
+      },
+      {
+        "index": 6,
+        "text": "next.",
+        "start_ms": 2094.4,
+        "end_ms": 2345.3818181818183
+      }
+    ]
+  }
+]

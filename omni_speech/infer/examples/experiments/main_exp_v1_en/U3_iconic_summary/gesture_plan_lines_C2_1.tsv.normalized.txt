@@ -1,0 +1,4 @@
+slot_2	anchor_text="out"	start_end_ms=2000	slot_reason="To indicate the end of a new idea or concept"
+slot_3	anchor_text="list"	start_end_ms=3000	slot_reason="To indicate the start of a list or enumeration"
+slot_4	anchor_text="emphasize"	start_end_ms=4000	slot_reason="To emphasize a point or highlight an important detail"
+slot_5	anchor_text="conclude"	start_end_ms=5000	slot_reason="To conclude or summarize a point"

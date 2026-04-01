@@ -1,0 +1,9 @@
+[slots]
+
+出力：
+P03_serial_listing_three_points	;params=speed=1.0;amplitude=1.0;	;Because it's a good gesture to enumerate three items and it's compatible with the anchor text "intention"
+P05_center_focus_gather	;params=speed=1.0;amplitude=1.0;	;Because it's a metaphorical gesture that can help the listener focus on the robot arm's capabilities
+SMALL_FORWARD_BEAT	;params=speed=1.0;amplitude=1.0;	;Because it's a gentle gesture that can acknowledge the anchor text "intention" and emphasize the robot arm's capabilities
+```
+
+Note: The output should be in the format `<gesture_id>\t<params>\t<why>`. Each line should be exactly one line, without any extra text or formatting. The `params` field should be in the format `speed=k;amplitude=v;...`, where `k` and `v` are default values if not specified. The `why` field should be a short sentence explaining the reasoning behind the chosen gesture. The output should be exactly 3 lines, corresponding to the 3 slots. The `

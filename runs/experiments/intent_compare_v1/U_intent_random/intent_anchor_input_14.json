@@ -1,0 +1,162 @@
+{
+  "utterance_id": "question_robot_15",
+  "text": "That concludes our session.\nGoodbye,\nand have a nice day.",
+  "language": "en",
+  "total_duration_ms": 3680.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "That",
+      "start_ms": 0.0,
+      "end_ms": 260.0,
+      "prosody": {
+        "mean_f0_hz": 205.68472447837388,
+        "mean_energy_db": -25.96154601485641,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "concludes",
+      "start_ms": 260.0,
+      "end_ms": 960.0,
+      "prosody": {
+        "mean_f0_hz": 195.52881675550373,
+        "mean_energy_db": -26.538140458120427,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "our",
+      "start_ms": 960.0,
+      "end_ms": 1120.0,
+      "prosody": {
+        "mean_f0_hz": 194.18787884993495,
+        "mean_energy_db": -21.35622075024773,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "session.",
+      "start_ms": 1120.0,
+      "end_ms": 1960.0,
+      "prosody": {
+        "mean_f0_hz": 203.11848085322396,
+        "mean_energy_db": -49.59115136090447,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "Goodbye,",
+      "start_ms": 1960.0,
+      "end_ms": 2540.0,
+      "prosody": {
+        "mean_f0_hz": 227.7492365124793,
+        "mean_energy_db": -31.095037977574236,
+        "pre_pause_ms": 510.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "and",
+      "start_ms": 2540.0,
+      "end_ms": 2800.0,
+      "prosody": {
+        "mean_f0_hz": 260.8081855300768,
+        "mean_energy_db": -22.89663826977765,
+        "pre_pause_ms": 160.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "have",
+      "start_ms": 2800.0,
+      "end_ms": 3020.0,
+      "prosody": {
+        "mean_f0_hz": 238.91154680376366,
+        "mean_energy_db": -16.705707425656527,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "a",
+      "start_ms": 3020.0,
+      "end_ms": 3060.0,
+      "prosody": {
+        "mean_f0_hz": 235.1389420149203,
+        "mean_energy_db": -23.22999687194824,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "nice",
+      "start_ms": 3060.0,
+      "end_ms": 3300.0,
+      "prosody": {
+        "mean_f0_hz": 533.0021589510875,
+        "mean_energy_db": -26.534192962646486,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 260.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "day.",
+      "start_ms": 3300.0,
+      "end_ms": 3680.0,
+      "prosody": {
+        "mean_f0_hz": 546.4395731371425,
+        "mean_energy_db": -53.417544389382385,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 1380.0,
+      "end_ms": 1890.0,
+      "dur_ms": 510.0,
+      "type": "long_pause"
+    },
+    {
+      "start_ms": 2270.0,
+      "end_ms": 2430.0,
+      "dur_ms": 160.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3430.0,
+      "end_ms": 3690.0,
+      "dur_ms": 260.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=GREET]That concludes our session.  Goodbye, and have a nice day.",
+  "intent_text_raw": "That concludes our session. [GREET] Goodbye, and have a nice day.",
+  "intent_labels": [
+    "GREET"
+  ],
+  "speech_text": "That concludes our session.  Goodbye, and have a nice day.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "GREET",
+      "sentence": "That concludes our session.  Goodbye, and have a nice day.",
+      "continue": 0
+    }
+  ]
+}

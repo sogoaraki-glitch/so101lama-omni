@@ -1,0 +1,65 @@
+{
+  "gesture_plan_lines": "U2_deictic_reference/gesture_plan_lines_C2_1.tsv",
+  "intent_anchor_slots_json": "U2_deictic_reference/intent_anchor_slots_C2_1.json",
+  "alignment_json": "U2_deictic_reference/answer_alignment.json",
+  "utterance_index": 0,
+  "audio_path": "U2_deictic_reference/answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "intent": "OTHER",
+      "sentence": "I'm happy to help.",
+      "line_id": 1,
+      "continue": 1,
+      "start_idx": 0,
+      "end_idx": 3,
+      "start_ms": 0.0,
+      "end_ms": 1240.0,
+      "duration_ms": 1240.0
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "Please provide the text you'd like me to process.",
+      "line_id": 2,
+      "continue": 0,
+      "start_idx": 4,
+      "end_idx": 12,
+      "start_ms": 1240.0,
+      "end_ms": 4200.0,
+      "duration_ms": 2960.0
+    }
+  ],
+  "schedule": [
+    {
+      "slot_id": "slot_1",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "params": "default",
+      "why": "[OTHER] score",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/OTHER_PROSODY_PULL_PUSH_ep20_take1.npz",
+      "start_ms": -1630.0,
+      "duration_ms": 4500.0,
+      "gesture_peak_ms": 170.0,
+      "word_peak_ms": 170.0,
+      "line_id": 1,
+      "intent": "OTHER",
+      "sentence": "I'm happy to help.",
+      "line_duration_ms": 1240.0,
+      "intent_anchor_raw_output": ""
+    },
+    {
+      "slot_id": "slot_2",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "params": "default",
+      "why": "[OTHER] score",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/OTHER_PROSODY_PULL_PUSH_ep20_take1.npz",
+      "start_ms": -370.0,
+      "duration_ms": 4500.0,
+      "gesture_peak_ms": 1430.0,
+      "word_peak_ms": 1430.0,
+      "line_id": 2,
+      "intent": "OTHER",
+      "sentence": "Please provide the text you'd like me to process.",
+      "line_duration_ms": 2960.0,
+      "intent_anchor_raw_output": ""
+    }
+  ]
+}

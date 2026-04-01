@@ -1,0 +1,92 @@
+{
+  "gesture_plan_lines": "U2_deictic_reference/gesture_plan_lines_C2_0.tsv",
+  "intent_anchor_slots_json": "U2_deictic_reference/intent_anchor_slots_C2_0.json",
+  "alignment_json": "U2_deictic_reference/answer_alignment.json",
+  "utterance_index": 0,
+  "audio_path": "U2_deictic_reference/answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "intent": "ATTN",
+      "sentence": "Please look here,",
+      "line_id": 1,
+      "continue": 1,
+      "start_idx": 0,
+      "end_idx": 2,
+      "start_ms": 0.0,
+      "end_ms": 1220.0,
+      "duration_ms": 1220.0
+    },
+    {
+      "intent": "SHOW",
+      "sentence": "at this robot arm.",
+      "line_id": 2,
+      "continue": 1,
+      "start_idx": 3,
+      "end_idx": 6,
+      "start_ms": 1220.0,
+      "end_ms": 2320.0,
+      "duration_ms": 1100.0
+    },
+    {
+      "intent": "EMPHASIS",
+      "sentence": "The arm supports the intention of the speech.",
+      "line_id": 3,
+      "continue": 0,
+      "start_idx": 7,
+      "end_idx": 14,
+      "start_ms": 2320.0,
+      "end_ms": 5460.0,
+      "duration_ms": 3140.0
+    }
+  ],
+  "schedule": [
+    {
+      "slot_id": "slot_1",
+      "gesture_id": "ATTN_DRAW_CIRCLE",
+      "params": "default",
+      "why": "[ATTN] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/ATTN_DRAW_CIRCLE_ep8_take1.npz",
+      "start_ms": -180.0,
+      "duration_ms": 2867.0,
+      "gesture_peak_ms": 220.0,
+      "word_peak_ms": 220.0,
+      "line_id": 1,
+      "intent": "ATTN",
+      "sentence": "Please look here,",
+      "line_duration_ms": 1220.0,
+      "intent_anchor_raw_output": ""
+    },
+    {
+      "slot_id": "slot_2",
+      "gesture_id": "SHOW_DOUBLE_KNOCK",
+      "params": "default",
+      "why": "[SHOW] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/SHOW_DOUBLE_KNOCK_ep14_take1.npz",
+      "start_ms": -533.0,
+      "duration_ms": 4567.0,
+      "gesture_peak_ms": 1300.0,
+      "word_peak_ms": 1300.0,
+      "line_id": 2,
+      "intent": "SHOW",
+      "sentence": "at this robot arm.",
+      "line_duration_ms": 1100.0,
+      "intent_anchor_raw_output": ""
+    },
+    {
+      "slot_id": "slot_3",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "params": "default",
+      "why": "[EMPHASIS] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/EMPHASIS_FORWARD_POP_ep12_take1.npz",
+      "start_ms": 2503.0,
+      "duration_ms": 4233.0,
+      "gesture_peak_ms": 3570.0,
+      "word_peak_ms": 3570.0,
+      "line_id": 3,
+      "intent": "EMPHASIS",
+      "sentence": "The arm supports the intention of the speech.",
+      "line_duration_ms": 3140.0,
+      "intent_anchor_raw_output": ""
+    }
+  ]
+}

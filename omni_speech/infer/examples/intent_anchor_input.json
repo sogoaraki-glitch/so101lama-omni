@@ -1,0 +1,133 @@
+{
+  "utterance_id": "text_1768974234",
+  "text": "I love sushi too!\nWhat's your favorite kind?",
+  "language": "en",
+  "total_duration_ms": 3420.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "I",
+      "start_ms": 0.0,
+      "end_ms": 100.0,
+      "prosody": {
+        "mean_f0_hz": 146.00954463888937,
+        "mean_energy_db": -26.55829030817205,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "love",
+      "start_ms": 100.0,
+      "end_ms": 460.0,
+      "prosody": {
+        "mean_f0_hz": 143.8924838518224,
+        "mean_energy_db": -26.93456474510399,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "sushi",
+      "start_ms": 460.0,
+      "end_ms": 1080.0,
+      "prosody": {
+        "mean_f0_hz": 212.30587132302884,
+        "mean_energy_db": -24.346837225414458,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "too!",
+      "start_ms": 1080.0,
+      "end_ms": 1440.0,
+      "prosody": {
+        "mean_f0_hz": 235.4091818408324,
+        "mean_energy_db": -24.034588788006758,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "What's",
+      "start_ms": 1440.0,
+      "end_ms": 1880.0,
+      "prosody": {
+        "mean_f0_hz": 258.158871877399,
+        "mean_energy_db": -31.706864081488714,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "your",
+      "start_ms": 1880.0,
+      "end_ms": 2400.0,
+      "prosody": {
+        "mean_f0_hz": 200.51258573802917,
+        "mean_energy_db": -58.21304393264482,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "favorite",
+      "start_ms": 2400.0,
+      "end_ms": 3040.0,
+      "prosody": {
+        "mean_f0_hz": 211.90044106506195,
+        "mean_energy_db": -24.740165402339056,
+        "pre_pause_ms": 440.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "kind?",
+      "start_ms": 3040.0,
+      "end_ms": 3420.0,
+      "prosody": {
+        "mean_f0_hz": 197.9513797927315,
+        "mean_energy_db": -31.330624262491863,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 1830.0,
+      "end_ms": 2270.0,
+      "dur_ms": 440.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=YES]I love sushi too!\n[INTENT=OTHER]What's your favorite kind?",
+  "intent_text_raw": "[YES] I love sushi too! What's your favorite kind?",
+  "intent_labels": [
+    "YES",
+    "OTHER"
+  ],
+  "speech_text": "I love sushi too!\nWhat's your favorite kind?",
+  "utterance_lines": [
+    {
+      "intent": "YES",
+      "sentence": "I love sushi too!",
+      "line_id": 1,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "What's your favorite kind?",
+      "line_id": 2,
+      "continue": 0
+    }
+  ]
+}

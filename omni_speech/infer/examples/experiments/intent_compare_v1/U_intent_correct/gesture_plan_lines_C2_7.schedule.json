@@ -1,0 +1,19 @@
+{
+  "gesture_plan_lines": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/gesture_plan_lines_C2_7.tsv",
+  "alignment_json": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_alignment.json",
+  "intent_anchor_slots_json": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/intent_anchor_slots_C2_7.json",
+  "utterance_index": 7,
+  "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_correct/answer_wav/7_pred.wav",
+  "schedule": [
+    {
+      "slot_id": "slot_1",
+      "gesture_id": "THINK_HESITATE_SWAY",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/THINK_HESITATE_SWAY_ep10_take1.npz",
+      "start_ms": -47.0,
+      "duration_ms": 2466.666666666667,
+      "fps": 30.0,
+      "speed": 1.0,
+      "amplitude": null
+    }
+  ]
+}

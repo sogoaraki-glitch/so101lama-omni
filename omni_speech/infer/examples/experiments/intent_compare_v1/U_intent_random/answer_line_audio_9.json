@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_10",
+  "combined_audio_path": "answer_wav/9_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "Remember this rule, it is",
+      "audio_path": "answer_line_wav/question_robot_10_intent_1.wav",
+      "duration_ms": 1260.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "YES",
+      "sentence": "extremely important.",
+      "audio_path": "answer_line_wav/question_robot_10_intent_2.wav",
+      "duration_ms": 1500.0,
+      "offset_ms": null
+    }
+  ]
+}

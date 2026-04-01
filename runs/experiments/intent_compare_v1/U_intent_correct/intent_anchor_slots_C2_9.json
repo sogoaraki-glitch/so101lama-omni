@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_10",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "EMPHASIS",
+      "sentence": "Remember this rule. It is  extremely important.",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 6,
+      "start_ms": 0.0,
+      "end_ms": 2760.0,
+      "duration_ms": 2760.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 5,
+      "span_end_idx": 5,
+      "anchor_text": "extremely",
+      "anchor_start_ms": 1260.0,
+      "anchor_end_ms": 1940.0,
+      "reason": "[EMPHASIS] marker",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "gesture_start_ms": 533.0,
+      "gesture_end_ms": 4766.0,
+      "gesture_peak_ms": 1600.0,
+      "word_peak_ms": 1600.0,
+      "intent": "EMPHASIS",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=EMPHASIS]Remember this rule. It is  extremely important.",
+  "intent_text_raw": "Remember this rule. It is [EMPHASIS] extremely important.",
+  "intent_labels": [
+    "EMPHASIS"
+  ],
+  "speech_text": "Remember this rule. It is  extremely important.",
+  "text": "Remember this rule,\nit is extremely important."
+}

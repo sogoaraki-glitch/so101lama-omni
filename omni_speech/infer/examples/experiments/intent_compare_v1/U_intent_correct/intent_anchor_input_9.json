@@ -1,0 +1,126 @@
+{
+  "utterance_id": "question_robot_10",
+  "text": "Remember this rule,\nit is extremely important.",
+  "language": "en",
+  "total_duration_ms": 2760.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "Remember",
+      "start_ms": 0.0,
+      "end_ms": 420.0,
+      "prosody": {
+        "mean_f0_hz": 197.47075315367368,
+        "mean_energy_db": -19.7040646575218,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "this",
+      "start_ms": 420.0,
+      "end_ms": 680.0,
+      "prosody": {
+        "mean_f0_hz": 220.89277455187369,
+        "mean_energy_db": -25.435986978036386,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 120.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "rule,",
+      "start_ms": 680.0,
+      "end_ms": 960.0,
+      "prosody": {
+        "mean_f0_hz": 241.1279978878807,
+        "mean_energy_db": -37.828076263953896,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "it",
+      "start_ms": 960.0,
+      "end_ms": 1160.0,
+      "prosody": {
+        "mean_f0_hz": 245.9525850699558,
+        "mean_energy_db": -22.518672670636857,
+        "pre_pause_ms": 120.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "is",
+      "start_ms": 1160.0,
+      "end_ms": 1260.0,
+      "prosody": {
+        "mean_f0_hz": 235.10958125672175,
+        "mean_energy_db": -27.951873952692207,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "extremely",
+      "start_ms": 1260.0,
+      "end_ms": 1940.0,
+      "prosody": {
+        "mean_f0_hz": 258.4299691933976,
+        "mean_energy_db": -24.068647661070894,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 120.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "important.",
+      "start_ms": 1940.0,
+      "end_ms": 2760.0,
+      "prosody": {
+        "mean_f0_hz": 241.8053257770175,
+        "mean_energy_db": -48.07920370906233,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 830.0,
+      "end_ms": 950.0,
+      "dur_ms": 120.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1940.0,
+      "end_ms": 2060.0,
+      "dur_ms": 120.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2440.0,
+      "end_ms": 2770.0,
+      "dur_ms": 330.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=EMPHASIS]Remember this rule. It is  extremely important.",
+  "intent_text_raw": "Remember this rule. It is [EMPHASIS] extremely important.",
+  "intent_labels": [
+    "EMPHASIS"
+  ],
+  "speech_text": "Remember this rule. It is  extremely important.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "EMPHASIS",
+      "sentence": "Remember this rule. It is  extremely important.",
+      "continue": 0
+    }
+  ]
+}

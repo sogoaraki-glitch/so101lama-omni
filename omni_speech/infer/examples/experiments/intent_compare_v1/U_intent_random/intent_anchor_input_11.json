@@ -1,0 +1,156 @@
+{
+  "utterance_id": "question_robot_12",
+  "text": "If you are interested,\nplease feel free to take one.",
+  "language": "en",
+  "total_duration_ms": 3160.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "If",
+      "start_ms": 0.0,
+      "end_ms": 180.0,
+      "prosody": {
+        "mean_f0_hz": 258.2851328017812,
+        "mean_energy_db": -25.587134511847246,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "you",
+      "start_ms": 180.0,
+      "end_ms": 400.0,
+      "prosody": {
+        "mean_f0_hz": 240.3907770026271,
+        "mean_energy_db": -19.03759363423223,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "are",
+      "start_ms": 400.0,
+      "end_ms": 640.0,
+      "prosody": {
+        "mean_f0_hz": 226.4686649753652,
+        "mean_energy_db": -22.844303016662597,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "interested,",
+      "start_ms": 640.0,
+      "end_ms": 1460.0,
+      "prosody": {
+        "mean_f0_hz": 186.42187502083075,
+        "mean_energy_db": -32.71717179539692,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "please",
+      "start_ms": 1460.0,
+      "end_ms": 1780.0,
+      "prosody": {
+        "mean_f0_hz": 226.16593724830966,
+        "mean_energy_db": -27.26428118619052,
+        "pre_pause_ms": 230.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "feel",
+      "start_ms": 1780.0,
+      "end_ms": 2180.0,
+      "prosody": {
+        "mean_f0_hz": 186.776943745791,
+        "mean_energy_db": -28.87822044186476,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "free",
+      "start_ms": 2180.0,
+      "end_ms": 2440.0,
+      "prosody": {
+        "mean_f0_hz": 231.61444407813232,
+        "mean_energy_db": -31.74370617336697,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "to",
+      "start_ms": 2440.0,
+      "end_ms": 2540.0,
+      "prosody": {
+        "mean_f0_hz": 152.84107680785579,
+        "mean_energy_db": -19.139382535761055,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "take",
+      "start_ms": 2540.0,
+      "end_ms": 2880.0,
+      "prosody": {
+        "mean_f0_hz": 168.7402240683153,
+        "mean_energy_db": -29.7836610521589,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 200.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "one.",
+      "start_ms": 2880.0,
+      "end_ms": 3160.0,
+      "prosody": {
+        "mean_f0_hz": 123.5582736524173,
+        "mean_energy_db": -51.09944639534786,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 1040.0,
+      "end_ms": 1270.0,
+      "dur_ms": 230.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2970.0,
+      "end_ms": 3170.0,
+      "dur_ms": 200.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=NO]If you are interested,  please feel free to take one.",
+  "intent_text_raw": "If you are interested, [NO] please feel free to take one.",
+  "intent_labels": [
+    "NO"
+  ],
+  "speech_text": "If you are interested,  please feel free to take one.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "NO",
+      "sentence": "If you are interested,  please feel free to take one.",
+      "continue": 0
+    }
+  ]
+}

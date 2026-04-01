@@ -1,0 +1,3 @@
+P03_serial_listing_three_points	;params=speed=1.0;amplitude=1.0;	;Because it's a good gesture to enumerate three items and it's compatible with the anchor text "intention"
+P05_center_focus_gather	;params=speed=1.0;amplitude=1.0;	;Because it's a metaphorical gesture that can help the listener focus on the robot arm's capabilities
+SMALL_FORWARD_BEAT	;params=speed=1.0;amplitude=1.0;	;Because it's a gentle gesture that can acknowledge the anchor text "intention" and emphasize the robot arm's capabilities

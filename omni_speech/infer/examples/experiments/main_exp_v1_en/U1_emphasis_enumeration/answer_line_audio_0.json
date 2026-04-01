@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_1",
+  "combined_audio_path": "answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "EMPHASIS",
+      "sentence": "There are",
+      "audio_path": "answer_line_wav/question_robot_1_intent_1.wav",
+      "duration_ms": 600.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "ENUMERATE",
+      "sentence": "three main points. [enumerate]",
+      "audio_path": "answer_line_wav/question_robot_1_intent_2.wav",
+      "duration_ms": 2100.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 3,
+      "intent": "ENUMERATE",
+      "sentence": "First, it can respond to short conversations in real time. [enumerate]",
+      "audio_path": "answer_line_wav/question_robot_1_intent_3.wav",
+      "duration_ms": 4280.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 4,
+      "intent": "ENUMERATE",
+      "sentence": "Second, the arm moves in sync with speech boundaries. [enumerate]",
+      "audio_path": "answer_line_wav/question_robot_1_intent_4.wav",
+      "duration_ms": 3940.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 5,
+      "intent": "ENUMERATE",
+      "sentence": "Finally, it can choose motions that match the content.",
+      "audio_path": "answer_line_wav/question_robot_1_intent_5.wav",
+      "duration_ms": 3260.0,
+      "offset_ms": null
+    }
+  ]
+}

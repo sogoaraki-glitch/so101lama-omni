@@ -1,0 +1,180 @@
+{
+  "utterance_id": "question_robot_3",
+  "text": "I am afraid I cannot do that.\nThat is not possible.",
+  "language": "en",
+  "total_duration_ms": 3320.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "I",
+      "start_ms": 0.0,
+      "end_ms": 40.0,
+      "prosody": {
+        "mean_f0_hz": 184.89314155418666,
+        "mean_energy_db": -25.148535919189452,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "am",
+      "start_ms": 40.0,
+      "end_ms": 200.0,
+      "prosody": {
+        "mean_f0_hz": 173.10951667716714,
+        "mean_energy_db": -32.29073950823616,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "afraid",
+      "start_ms": 200.0,
+      "end_ms": 680.0,
+      "prosody": {
+        "mean_f0_hz": 209.16185950801406,
+        "mean_energy_db": -22.30966176792067,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "I",
+      "start_ms": 680.0,
+      "end_ms": 720.0,
+      "prosody": {
+        "mean_f0_hz": 251.18366725847508,
+        "mean_energy_db": -18.662428283691405,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "cannot",
+      "start_ms": 720.0,
+      "end_ms": 1260.0,
+      "prosody": {
+        "mean_f0_hz": 216.26991498336093,
+        "mean_energy_db": -25.2866943359375,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 80.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "do",
+      "start_ms": 1260.0,
+      "end_ms": 1440.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -24.229285892687347,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 480.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "that.",
+      "start_ms": 1440.0,
+      "end_ms": 2000.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -62.583838747258774,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "That",
+      "start_ms": 2000.0,
+      "end_ms": 2280.0,
+      "prosody": {
+        "mean_f0_hz": 223.97998832322526,
+        "mean_energy_db": -21.99786689363677,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "is",
+      "start_ms": 2280.0,
+      "end_ms": 2460.0,
+      "prosody": {
+        "mean_f0_hz": 241.73583627892003,
+        "mean_energy_db": -21.02277193571392,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "not",
+      "start_ms": 2460.0,
+      "end_ms": 2720.0,
+      "prosody": {
+        "mean_f0_hz": 260.1798968353486,
+        "mean_energy_db": -28.84665475068269,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 10,
+      "text": "possible.",
+      "start_ms": 2720.0,
+      "end_ms": 3320.0,
+      "prosody": {
+        "mean_f0_hz": 405.7342426234603,
+        "mean_energy_db": -39.03696785598505,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 940.0,
+      "end_ms": 1040.0,
+      "dur_ms": 100.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1430.0,
+      "end_ms": 1510.0,
+      "dur_ms": 80.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1550.0,
+      "end_ms": 2030.0,
+      "dur_ms": 480.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3120.0,
+      "end_ms": 3330.0,
+      "dur_ms": 210.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=NO]I am afraid I cannot do that.  That is not possible.",
+  "intent_text_raw": "I am afraid I cannot do that. [NO] That is not possible.",
+  "intent_labels": [
+    "NO"
+  ],
+  "speech_text": "I am afraid I cannot do that.  That is not possible.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "NO",
+      "sentence": "I am afraid I cannot do that.  That is not possible.",
+      "continue": 0
+    }
+  ]
+}

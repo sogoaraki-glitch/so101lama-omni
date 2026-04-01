@@ -1,0 +1,73 @@
+{
+  "utterance_id": "text_1768974234",
+  "lines": [
+    {
+      "intent": "YES",
+      "sentence": "I love sushi too!",
+      "line_id": 1,
+      "continue": 1,
+      "start_idx": 0,
+      "end_idx": 3,
+      "start_ms": 0.0,
+      "end_ms": 1440.0,
+      "duration_ms": 1440.0
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "What's your favorite kind?",
+      "line_id": 2,
+      "continue": 0,
+      "start_idx": 4,
+      "end_idx": 7,
+      "start_ms": 1440.0,
+      "end_ms": 3420.0,
+      "duration_ms": 1980.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 0,
+      "span_end_idx": 0,
+      "anchor_text": "I",
+      "anchor_start_ms": 0.0,
+      "anchor_end_ms": 100.0,
+      "reason": "[YES] marker",
+      "gesture_id": "YES_SINGLE_NOD",
+      "gesture_start_ms": -517.0,
+      "gesture_end_ms": 1683.0,
+      "gesture_peak_ms": 50.0,
+      "word_peak_ms": 50.0,
+      "intent": "YES",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    },
+    {
+      "slot_id": "slot_2",
+      "span_start_index": 6,
+      "span_end_idx": 6,
+      "anchor_text": "favorite",
+      "anchor_start_ms": 2400.0,
+      "anchor_end_ms": 3040.0,
+      "reason": "[OTHER] score",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "gesture_start_ms": 920.0,
+      "gesture_end_ms": 5420.0,
+      "gesture_peak_ms": 2720.0,
+      "word_peak_ms": 2720.0,
+      "intent": "OTHER",
+      "line_id": 2,
+      "marker_explicit": false,
+      "anchor_type": "score"
+    }
+  ],
+  "intent_text": "[INTENT=YES]I love sushi too!\n[INTENT=OTHER]What's your favorite kind?",
+  "intent_text_raw": "[YES] I love sushi too! What's your favorite kind?",
+  "intent_labels": [
+    "YES",
+    "OTHER"
+  ],
+  "speech_text": "I love sushi too!\nWhat's your favorite kind?",
+  "text": "I love sushi too!\nWhat's your favorite kind?"
+}

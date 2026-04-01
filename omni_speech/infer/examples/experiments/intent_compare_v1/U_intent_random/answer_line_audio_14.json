@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_15",
+  "combined_audio_path": "answer_wav/14_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "That concludes our session.",
+      "audio_path": "answer_line_wav/question_robot_15_intent_1.wav",
+      "duration_ms": 1960.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "GREET",
+      "sentence": "Goodbye, and have a nice day.",
+      "audio_path": "answer_line_wav/question_robot_15_intent_2.wav",
+      "duration_ms": 1720.0,
+      "offset_ms": null
+    }
+  ]
+}

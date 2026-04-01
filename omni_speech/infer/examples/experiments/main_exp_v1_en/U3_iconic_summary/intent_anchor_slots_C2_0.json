@@ -1,0 +1,103 @@
+{
+  "utterance_id": "question_robot_1",
+  "lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "Explanations become easier to understand.",
+      "line_id": 1,
+      "continue": 1,
+      "start_idx": 0,
+      "end_idx": 4,
+      "start_ms": 0.0,
+      "end_ms": 2920.0,
+      "duration_ms": 2920.0
+    },
+    {
+      "intent": "SHOW",
+      "sentence": "Important parts are emphasized,",
+      "line_id": 2,
+      "continue": 1,
+      "start_idx": 5,
+      "end_idx": 8,
+      "start_ms": 2920.0,
+      "end_ms": 5460.0,
+      "duration_ms": 2540.0
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "and the flow of speech is clearer.",
+      "line_id": 3,
+      "continue": 0,
+      "start_idx": 9,
+      "end_idx": 15,
+      "start_ms": 5460.0,
+      "end_ms": 7640.0,
+      "duration_ms": 2180.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 0,
+      "span_end_idx": 0,
+      "anchor_text": "Explanations",
+      "anchor_start_ms": 0.0,
+      "anchor_end_ms": 980.0,
+      "reason": "[EMPHASIS] marker",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "gesture_start_ms": -577.0,
+      "gesture_end_ms": 3656.0,
+      "gesture_peak_ms": 490.0,
+      "word_peak_ms": 490.0,
+      "intent": "EMPHASIS",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    },
+    {
+      "slot_id": "slot_2",
+      "span_start_index": 5,
+      "span_end_idx": 5,
+      "anchor_text": "Important",
+      "anchor_start_ms": 2920.0,
+      "anchor_end_ms": 3960.0,
+      "reason": "[SHOW] marker",
+      "gesture_id": "SHOW_DOUBLE_KNOCK",
+      "gesture_start_ms": 1607.0,
+      "gesture_end_ms": 6174.0,
+      "gesture_peak_ms": 3440.0,
+      "word_peak_ms": 3440.0,
+      "intent": "SHOW",
+      "line_id": 2,
+      "marker_explicit": true,
+      "anchor_type": null
+    },
+    {
+      "slot_id": "slot_3",
+      "span_start_index": 15,
+      "span_end_idx": 15,
+      "anchor_text": "clearer.",
+      "anchor_start_ms": 6940.0,
+      "anchor_end_ms": 7640.0,
+      "reason": "[OTHER] score",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "gesture_start_ms": 5490.0,
+      "gesture_end_ms": 9990.0,
+      "gesture_peak_ms": 7290.0,
+      "word_peak_ms": 7290.0,
+      "intent": "OTHER",
+      "line_id": 3,
+      "marker_explicit": false,
+      "anchor_type": "score"
+    }
+  ],
+  "intent_text": "[INTENT=EMPHASIS]Explanations become easier to understand.\n[INTENT=SHOW]Important parts are emphasized,\n[INTENT=OTHER]and the flow of speech is clearer.",
+  "intent_text_raw": "[EMPHASIS] Explanations become easier to understand. [SHOW] Important parts are emphasized, and the flow of speech is clearer.",
+  "intent_labels": [
+    "EMPHASIS",
+    "SHOW",
+    "OTHER"
+  ],
+  "speech_text": "Explanations become easier to understand.\nImportant parts are emphasized,\nand the flow of speech is clearer.",
+  "text": "Explanations become easier to understand.\nImportant parts are emphasized,\nand the flow of speech is clearer."
+}

@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_16",
+  "combined_audio_path": "answer_wav/15_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "And now,",
+      "audio_path": "answer_line_wav/question_robot_16_intent_1.wav",
+      "duration_ms": 560.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "ACK",
+      "sentence": "let's see what happens next.",
+      "audio_path": "answer_line_wav/question_robot_16_intent_2.wav",
+      "duration_ms": 1820.0,
+      "offset_ms": null
+    }
+  ]
+}

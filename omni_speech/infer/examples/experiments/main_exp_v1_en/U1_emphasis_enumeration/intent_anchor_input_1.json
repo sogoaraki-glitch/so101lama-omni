@@ -1,0 +1,210 @@
+{
+  "utterance_id": "question_robot_2",
+  "text": "The most important point is that the motion matches what is being said.",
+  "language": "en",
+  "total_duration_ms": 3820.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "The",
+      "start_ms": 0.0,
+      "end_ms": 180.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -50.893582795795645,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "most",
+      "start_ms": 180.0,
+      "end_ms": 420.0,
+      "prosody": {
+        "mean_f0_hz": 204.33958882520284,
+        "mean_energy_db": -19.609775466918947,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "important",
+      "start_ms": 420.0,
+      "end_ms": 1040.0,
+      "prosody": {
+        "mean_f0_hz": 229.21706554567632,
+        "mean_energy_db": -30.05092219700889,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 120.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "point",
+      "start_ms": 1040.0,
+      "end_ms": 1320.0,
+      "prosody": {
+        "mean_f0_hz": 171.49081419455354,
+        "mean_energy_db": -33.417205481693664,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "is",
+      "start_ms": 1320.0,
+      "end_ms": 1400.0,
+      "prosody": {
+        "mean_f0_hz": 172.5796297618147,
+        "mean_energy_db": -27.9437067243788,
+        "pre_pause_ms": 120.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "that",
+      "start_ms": 1400.0,
+      "end_ms": 1640.0,
+      "prosody": {
+        "mean_f0_hz": 192.2547200887034,
+        "mean_energy_db": -29.15881767272949,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "the",
+      "start_ms": 1640.0,
+      "end_ms": 1780.0,
+      "prosody": {
+        "mean_f0_hz": 204.8399169071848,
+        "mean_energy_db": -29.863637415568032,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "motion",
+      "start_ms": 1780.0,
+      "end_ms": 2280.0,
+      "prosody": {
+        "mean_f0_hz": 178.12960760918227,
+        "mean_energy_db": -20.68426451963537,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "matches",
+      "start_ms": 2280.0,
+      "end_ms": 2760.0,
+      "prosody": {
+        "mean_f0_hz": 166.8195152748801,
+        "mean_energy_db": -27.229132632819972,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "what",
+      "start_ms": 2760.0,
+      "end_ms": 3040.0,
+      "prosody": {
+        "mean_f0_hz": 187.49159520995005,
+        "mean_energy_db": -23.22122784318595,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 10,
+      "text": "is",
+      "start_ms": 3040.0,
+      "end_ms": 3260.0,
+      "prosody": {
+        "mean_f0_hz": 176.52929481553377,
+        "mean_energy_db": -27.735423710035242,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 11,
+      "text": "being",
+      "start_ms": 3260.0,
+      "end_ms": 3580.0,
+      "prosody": {
+        "mean_f0_hz": 146.4717508461163,
+        "mean_energy_db": -28.22209560509884,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 130.0
+      }
+    },
+    {
+      "index": 12,
+      "text": "said.",
+      "start_ms": 3580.0,
+      "end_ms": 3820.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -54.96556396484375,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 40.0,
+      "end_ms": 190.0,
+      "dur_ms": 150.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 650.0,
+      "end_ms": 760.0,
+      "dur_ms": 110.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1060.0,
+      "end_ms": 1180.0,
+      "dur_ms": 120.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3570.0,
+      "end_ms": 3670.0,
+      "dur_ms": 100.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3700.0,
+      "end_ms": 3830.0,
+      "dur_ms": 130.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=EMPHASIS]The most important point is that the motion matches what is being said.",
+  "intent_text_raw": "[EMPHASIS] The most important point is that the motion matches what is being said.",
+  "intent_labels": [
+    "EMPHASIS"
+  ],
+  "speech_text": "The most important point is that the motion matches what is being said.",
+  "utterance_lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "The most important point is that the motion matches what is being said.",
+      "line_id": 1,
+      "continue": 0
+    }
+  ]
+}

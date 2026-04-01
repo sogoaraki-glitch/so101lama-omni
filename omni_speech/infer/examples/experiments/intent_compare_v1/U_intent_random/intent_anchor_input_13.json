@@ -1,0 +1,156 @@
+{
+  "utterance_id": "question_robot_14",
+  "text": "I have an idea.\nWhy don't we try this method?",
+  "language": "en",
+  "total_duration_ms": 2880.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "I",
+      "start_ms": 0.0,
+      "end_ms": 100.0,
+      "prosody": {
+        "mean_f0_hz": 285.12778286100087,
+        "mean_energy_db": -19.738168196244672,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "have",
+      "start_ms": 100.0,
+      "end_ms": 400.0,
+      "prosody": {
+        "mean_f0_hz": 257.46098104241526,
+        "mean_energy_db": -20.707613422024636,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "an",
+      "start_ms": 400.0,
+      "end_ms": 560.0,
+      "prosody": {
+        "mean_f0_hz": 246.94969028646466,
+        "mean_energy_db": -19.6372787251192,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 390.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "idea.",
+      "start_ms": 560.0,
+      "end_ms": 1040.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -58.60273707642847,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "Why",
+      "start_ms": 1040.0,
+      "end_ms": 1220.0,
+      "prosody": {
+        "mean_f0_hz": 195.75665782810103,
+        "mean_energy_db": -21.135254107023542,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "don't",
+      "start_ms": 1220.0,
+      "end_ms": 1600.0,
+      "prosody": {
+        "mean_f0_hz": 191.1273979587716,
+        "mean_energy_db": -29.425909580328526,
+        "pre_pause_ms": 390.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "we",
+      "start_ms": 1600.0,
+      "end_ms": 1840.0,
+      "prosody": {
+        "mean_f0_hz": 204.46299207450988,
+        "mean_energy_db": -26.144628410339354,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "try",
+      "start_ms": 1840.0,
+      "end_ms": 2040.0,
+      "prosody": {
+        "mean_f0_hz": 250.70553536165582,
+        "mean_energy_db": -18.269788605826243,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "this",
+      "start_ms": 2040.0,
+      "end_ms": 2240.0,
+      "prosody": {
+        "mean_f0_hz": 206.3108871702146,
+        "mean_energy_db": -24.76188750494094,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "method?",
+      "start_ms": 2240.0,
+      "end_ms": 2880.0,
+      "prosody": {
+        "mean_f0_hz": 150.45601358541194,
+        "mean_energy_db": -52.646039287860575,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 670.0,
+      "end_ms": 1060.0,
+      "dur_ms": 390.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2470.0,
+      "end_ms": 2890.0,
+      "dur_ms": 420.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=THINK]I have an idea.  Why don't we try this method?",
+  "intent_text_raw": "I have an idea. [THINK] Why don't we try this method?",
+  "intent_labels": [
+    "THINK"
+  ],
+  "speech_text": "I have an idea.  Why don't we try this method?",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "THINK",
+      "sentence": "I have an idea.  Why don't we try this method?",
+      "continue": 0
+    }
+  ]
+}

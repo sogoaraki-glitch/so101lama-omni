@@ -1,0 +1,8 @@
+slot_1	EMPHASIS_FORWARD_POP	default	[EMPHASIS] marker
+slot_2	ENUMERATE_ALTERNATE_SIDES	default	[ENUMERATE] marker
+slot_3	ENUMERATE_ALTERNATE_SIDES	default	[enumerate] marker
+slot_4	ENUMERATE_ALTERNATE_SIDES	default	[enumerate] marker
+slot_5	ENUMERATE_ALTERNATE_SIDES	default	[enumerate] marker
+slot_6	OTHER_PROSODY_PULL_PUSH	default	[OTHER] score
+slot_7	OTHER_PROSODY_PULL_PUSH	default	[OTHER] score
+slot_8	OTHER_PROSODY_PULL_PUSH	default	[OTHER] score

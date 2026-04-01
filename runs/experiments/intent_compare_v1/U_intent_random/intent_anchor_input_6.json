@@ -1,0 +1,144 @@
+{
+  "utterance_id": "question_robot_7",
+  "text": "I see what you mean.\nPlease continue your story.",
+  "language": "en",
+  "total_duration_ms": 3200.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "I",
+      "start_ms": 0.0,
+      "end_ms": 60.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -25.927181243896484,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "see",
+      "start_ms": 60.0,
+      "end_ms": 260.0,
+      "prosody": {
+        "mean_f0_hz": 179.93011037499315,
+        "mean_energy_db": -23.269119625999814,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "what",
+      "start_ms": 260.0,
+      "end_ms": 540.0,
+      "prosody": {
+        "mean_f0_hz": 190.715117995467,
+        "mean_energy_db": -27.680160390919653,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "you",
+      "start_ms": 540.0,
+      "end_ms": 740.0,
+      "prosody": {
+        "mean_f0_hz": 245.00209974517185,
+        "mean_energy_db": -22.331750869750977,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 570.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "mean.",
+      "start_ms": 740.0,
+      "end_ms": 1320.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -61.97547214314089,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "Please",
+      "start_ms": 1320.0,
+      "end_ms": 1700.0,
+      "prosody": {
+        "mean_f0_hz": 238.847992452483,
+        "mean_energy_db": -27.025236618824493,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "continue",
+      "start_ms": 1700.0,
+      "end_ms": 2300.0,
+      "prosody": {
+        "mean_f0_hz": 258.3553219010116,
+        "mean_energy_db": -25.07194387717325,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "your",
+      "start_ms": 2300.0,
+      "end_ms": 2540.0,
+      "prosody": {
+        "mean_f0_hz": 242.5681806333913,
+        "mean_energy_db": -24.596591720581056,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "story.",
+      "start_ms": 2540.0,
+      "end_ms": 3200.0,
+      "prosody": {
+        "mean_f0_hz": 333.58176876675634,
+        "mean_energy_db": -45.35659334552822,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 830.0,
+      "end_ms": 1400.0,
+      "dur_ms": 570.0,
+      "type": "long_pause"
+    },
+    {
+      "start_ms": 2850.0,
+      "end_ms": 3210.0,
+      "dur_ms": 360.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=THANKS]I see what you mean.  Please continue your story.",
+  "intent_text_raw": "I see what you mean. [THANKS] Please continue your story.",
+  "intent_labels": [
+    "THANKS"
+  ],
+  "speech_text": "I see what you mean.  Please continue your story.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "THANKS",
+      "sentence": "I see what you mean.  Please continue your story.",
+      "continue": 0
+    }
+  ]
+}

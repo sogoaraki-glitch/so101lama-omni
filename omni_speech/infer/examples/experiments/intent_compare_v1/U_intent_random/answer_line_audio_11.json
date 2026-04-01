@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_12",
+  "combined_audio_path": "answer_wav/11_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "If you are interested,",
+      "audio_path": "answer_line_wav/question_robot_12_intent_1.wav",
+      "duration_ms": 1460.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "NO",
+      "sentence": "please feel free to take one.",
+      "audio_path": "answer_line_wav/question_robot_12_intent_2.wav",
+      "duration_ms": 1700.0,
+      "offset_ms": null
+    }
+  ]
+}

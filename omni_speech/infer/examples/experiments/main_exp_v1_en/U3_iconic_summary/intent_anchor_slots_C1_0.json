@@ -1,0 +1,32 @@
+{
+  "utterance_id": "question_robot_1",
+  "gesture_slots": [
+    {
+      "slot_id": "beat_1",
+      "span_start_index": 1,
+      "span_end_idx": 1,
+      "anchor_text": "become",
+      "anchor_start_ms": 980.0,
+      "anchor_end_ms": 1420.0,
+      "reason": "uniform beat (non-context)"
+    },
+    {
+      "slot_id": "beat_2",
+      "span_start_index": 5,
+      "span_end_idx": 5,
+      "anchor_text": "Important",
+      "anchor_start_ms": 2920.0,
+      "anchor_end_ms": 3960.0,
+      "reason": "uniform beat (non-context)"
+    },
+    {
+      "slot_id": "beat_3",
+      "span_start_index": 12,
+      "span_end_idx": 12,
+      "anchor_text": "of",
+      "anchor_start_ms": 6160.0,
+      "anchor_end_ms": 6280.0,
+      "reason": "uniform beat (non-context)"
+    }
+  ]
+}

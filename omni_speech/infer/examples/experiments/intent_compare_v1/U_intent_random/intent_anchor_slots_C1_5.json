@@ -1,0 +1,14 @@
+{
+  "utterance_id": "question_robot_6",
+  "gesture_slots": [
+    {
+      "slot_id": "beat_1",
+      "span_start_index": 2,
+      "span_end_idx": 2,
+      "anchor_text": "carefully.",
+      "anchor_start_ms": 820.0,
+      "anchor_end_ms": 1600.0,
+      "reason": "uniform beat (non-context)"
+    }
+  ]
+}

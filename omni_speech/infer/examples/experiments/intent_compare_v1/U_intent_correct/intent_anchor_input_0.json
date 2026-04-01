@@ -1,0 +1,144 @@
+{
+  "utterance_id": "question_robot_1",
+  "text": "Hello there.\nThis unit is happy to see you.",
+  "language": "en",
+  "total_duration_ms": 2900.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "Hello",
+      "start_ms": 0.0,
+      "end_ms": 380.0,
+      "prosody": {
+        "mean_f0_hz": 148.2090229359321,
+        "mean_energy_db": -30.666190612010467,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "there.",
+      "start_ms": 380.0,
+      "end_ms": 900.0,
+      "prosody": {
+        "mean_f0_hz": 288.7692708290589,
+        "mean_energy_db": -56.2120676220588,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "This",
+      "start_ms": 900.0,
+      "end_ms": 1200.0,
+      "prosody": {
+        "mean_f0_hz": 219.80658448961174,
+        "mean_energy_db": -24.267922063027658,
+        "pre_pause_ms": 460.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "unit",
+      "start_ms": 1200.0,
+      "end_ms": 1560.0,
+      "prosody": {
+        "mean_f0_hz": 197.9508402076309,
+        "mean_energy_db": -30.222252149839658,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "is",
+      "start_ms": 1560.0,
+      "end_ms": 1720.0,
+      "prosody": {
+        "mean_f0_hz": 181.43118012876053,
+        "mean_energy_db": -34.582855224609375,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "happy",
+      "start_ms": 1720.0,
+      "end_ms": 2080.0,
+      "prosody": {
+        "mean_f0_hz": 181.801269178176,
+        "mean_energy_db": -29.37012022894782,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "to",
+      "start_ms": 2080.0,
+      "end_ms": 2180.0,
+      "prosody": {
+        "mean_f0_hz": 239.76002355118126,
+        "mean_energy_db": -23.39811099659313,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "see",
+      "start_ms": 2180.0,
+      "end_ms": 2480.0,
+      "prosody": {
+        "mean_f0_hz": 214.25943900448775,
+        "mean_energy_db": -24.93177616980768,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 340.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "you.",
+      "start_ms": 2480.0,
+      "end_ms": 2900.0,
+      "prosody": {
+        "mean_f0_hz": 411.7529482398796,
+        "mean_energy_db": -58.65397732756858,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 290.0,
+      "end_ms": 750.0,
+      "dur_ms": 460.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2570.0,
+      "end_ms": 2910.0,
+      "dur_ms": 340.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=GREET]Hello there. This unit is happy to see you.",
+  "intent_text_raw": "[GREET] Hello there. This unit is happy to see you.",
+  "intent_labels": [
+    "GREET"
+  ],
+  "speech_text": "Hello there. This unit is happy to see you.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "GREET",
+      "sentence": "Hello there. This unit is happy to see you.",
+      "continue": 0
+    }
+  ]
+}

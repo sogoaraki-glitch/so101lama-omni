@@ -1,0 +1,162 @@
+[
+  {
+    "id": "question_robot_1",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nHello there. This unit is happy to see you."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_2",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nI have checked the results.  That is absolutely correct."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_3",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nI am afraid I cannot do that.  That is not possible."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_4",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nYou have been very helpful.  Thank you very much."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_5",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nOh, I made a mistake.  I am terribly sorry."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_6",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nPlease listen carefully.  Look at this point here."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_7",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nI see what you mean.  Please continue your story."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_8",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nWell...  Let me think about that for a moment."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_9",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nFirst we do step A.  Then we move on to step B."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_10",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nRemember this rule. It is  extremely important."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_11",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nIf you look here,  you can see the specific details."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_12",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nIf you are interested,  please feel free to take one."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_13",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nExcuse me.  Could you help me with this task?"
+      }
+    ]
+  },
+  {
+    "id": "question_robot_14",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nI have an idea.  Why don't we try this method?"
+      }
+    ]
+  },
+  {
+    "id": "question_robot_15",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nThat concludes our session.  Goodbye, and have a nice day."
+      }
+    ]
+  },
+  {
+    "id": "question_robot_16",
+    "speech": "../question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\n次の文章を、語句を追加・省略せずに、そのまま読み上げてください。\n文章:\nAnd now...  let's see what happens next."
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_6",
+  "combined_audio_path": "answer_wav/5_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "Please listen carefully.",
+      "audio_path": "answer_line_wav/question_robot_6_intent_1.wav",
+      "duration_ms": 1600.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "SORRY",
+      "sentence": "Look at this point here.",
+      "audio_path": "answer_line_wav/question_robot_6_intent_2.wav",
+      "duration_ms": 1160.0,
+      "offset_ms": null
+    }
+  ]
+}

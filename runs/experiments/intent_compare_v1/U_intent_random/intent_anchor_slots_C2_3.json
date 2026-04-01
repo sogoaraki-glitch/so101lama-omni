@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_4",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "EXPLAIN",
+      "sentence": "You have been very helpful.  Thank you very much.",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 8,
+      "start_ms": 0.0,
+      "end_ms": 2600.0,
+      "duration_ms": 2600.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 5,
+      "span_end_idx": 5,
+      "anchor_text": "Thank",
+      "anchor_start_ms": 1520.0,
+      "anchor_end_ms": 1940.0,
+      "reason": "[EXPLAIN] marker",
+      "gesture_id": "EXPLAIN_FLOW_RIGHT_TO_LEFT",
+      "gesture_start_ms": 497.0,
+      "gesture_end_ms": 4297.0,
+      "gesture_peak_ms": 1730.0,
+      "word_peak_ms": 1730.0,
+      "intent": "EXPLAIN",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=EXPLAIN]You have been very helpful.  Thank you very much.",
+  "intent_text_raw": "You have been very helpful. [EXPLAIN] Thank you very much.",
+  "intent_labels": [
+    "EXPLAIN"
+  ],
+  "speech_text": "You have been very helpful.  Thank you very much.",
+  "text": "You have been very helpful.\nThank you very much."
+}

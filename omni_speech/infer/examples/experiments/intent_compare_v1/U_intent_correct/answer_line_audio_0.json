@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_1",
+  "combined_audio_path": "answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "GREET",
+      "sentence": "Hello there. This unit is happy to see you.",
+      "audio_path": "answer_line_wav/question_robot_1_intent_1.wav",
+      "duration_ms": 2900.0,
+      "offset_ms": null
+    }
+  ]
+}

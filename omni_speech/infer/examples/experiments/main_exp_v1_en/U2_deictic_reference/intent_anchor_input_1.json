@@ -1,0 +1,211 @@
+{
+  "utterance_id": "question_robot_2",
+  "text": "I'm happy to help.\nPlease provide the text you'd like me to process.",
+  "language": "en",
+  "total_duration_ms": 4200.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "I'm",
+      "start_ms": 0.0,
+      "end_ms": 340.0,
+      "prosody": {
+        "mean_f0_hz": 222.5077750859863,
+        "mean_energy_db": -22.88711643218994,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "happy",
+      "start_ms": 340.0,
+      "end_ms": 660.0,
+      "prosody": {
+        "mean_f0_hz": 193.55687032816473,
+        "mean_energy_db": -28.951398155905984,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "to",
+      "start_ms": 660.0,
+      "end_ms": 800.0,
+      "prosody": {
+        "mean_f0_hz": 215.0372175277742,
+        "mean_energy_db": -26.729372215270995,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 250.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "help.",
+      "start_ms": 800.0,
+      "end_ms": 1240.0,
+      "prosody": {
+        "mean_f0_hz": 253.53993874848524,
+        "mean_energy_db": -45.23855575985379,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "Please",
+      "start_ms": 1240.0,
+      "end_ms": 1620.0,
+      "prosody": {
+        "mean_f0_hz": 244.02724151914674,
+        "mean_energy_db": -26.711384161924705,
+        "pre_pause_ms": 250.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "provide",
+      "start_ms": 1620.0,
+      "end_ms": 2020.0,
+      "prosody": {
+        "mean_f0_hz": 192.0241508394785,
+        "mean_energy_db": -27.038655304327243,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "the",
+      "start_ms": 2020.0,
+      "end_ms": 2260.0,
+      "prosody": {
+        "mean_f0_hz": 255.56725451003447,
+        "mean_energy_db": -27.666083755493165,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "text",
+      "start_ms": 2260.0,
+      "end_ms": 2600.0,
+      "prosody": {
+        "mean_f0_hz": 254.28227775893026,
+        "mean_energy_db": -28.60494134085519,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "you'd",
+      "start_ms": 2600.0,
+      "end_ms": 3000.0,
+      "prosody": {
+        "mean_f0_hz": 208.38736436224653,
+        "mean_energy_db": -28.209892877718296,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "like",
+      "start_ms": 3000.0,
+      "end_ms": 3200.0,
+      "prosody": {
+        "mean_f0_hz": 168.0968520798823,
+        "mean_energy_db": -29.324717748732795,
+        "pre_pause_ms": 80.0,
+        "post_pause_ms": 80.0
+      }
+    },
+    {
+      "index": 10,
+      "text": "me",
+      "start_ms": 3200.0,
+      "end_ms": 3280.0,
+      "prosody": {
+        "mean_f0_hz": 170.72111007576407,
+        "mean_energy_db": -38.21264839172363,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 11,
+      "text": "to",
+      "start_ms": 3280.0,
+      "end_ms": 3420.0,
+      "prosody": {
+        "mean_f0_hz": 173.8447575812256,
+        "mean_energy_db": -28.795363489786784,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "text": "process.",
+      "start_ms": 3420.0,
+      "end_ms": 4200.0,
+      "prosody": {
+        "mean_f0_hz": 111.60269381231487,
+        "mean_energy_db": -45.75301032730296,
+        "pre_pause_ms": 80.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 920.0,
+      "end_ms": 1170.0,
+      "dur_ms": 250.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2920.0,
+      "end_ms": 3000.0,
+      "dur_ms": 80.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3250.0,
+      "end_ms": 3330.0,
+      "dur_ms": 80.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3910.0,
+      "end_ms": 4210.0,
+      "dur_ms": 300.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=OTHER]I'm happy to help.\n[INTENT=OTHER]Please provide the text you'd like me to process.",
+  "intent_text_raw": "I'm happy to help. Please provide the text you'd like me to process.",
+  "intent_labels": [
+    "OTHER",
+    "OTHER"
+  ],
+  "speech_text": "I'm happy to help.\nPlease provide the text you'd like me to process.",
+  "utterance_lines": [
+    {
+      "intent": "OTHER",
+      "sentence": "I'm happy to help.",
+      "line_id": 1,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "Please provide the text you'd like me to process.",
+      "line_id": 2,
+      "continue": 0
+    }
+  ]
+}

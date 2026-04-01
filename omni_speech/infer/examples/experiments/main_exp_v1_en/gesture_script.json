@@ -1,0 +1,215 @@
+{
+  "experiment_id": "main_exp_v1_en",
+  "source_json": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiment_main_v1.json",
+  "conditions": [
+    {
+      "cond_id": "C0",
+      "desc": "no_gesture"
+    },
+    {
+      "cond_id": "C1",
+      "desc": "non_context_gesture"
+    },
+    {
+      "cond_id": "C2",
+      "desc": "context_aware_gesture"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "U1_emphasis_enumeration",
+      "notes": [
+        "beat_emphasis",
+        "enumeration"
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "text": "What are the main points of this system?"
+        },
+        {
+          "role": "robot",
+          "text": "There are three main points. First, it can respond to short conversations in real time. Second, the arm moves in sync with speech boundaries. Finally, it can choose motions that match the content.",
+          "utterance_index": 0,
+          "utterance_id": "question_robot_1",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U1_emphasis_enumeration/answer_wav/0_pred.wav",
+          "alignment_json": "U1_emphasis_enumeration/answer_alignment.json",
+          "intent_anchor_input_json": "U1_emphasis_enumeration/intent_anchor_input_0.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U1_emphasis_enumeration/intent_anchor_slots_C0_0.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U1_emphasis_enumeration/intent_anchor_slots_C1_0.json",
+              "gesture_plan_lines": "U1_emphasis_enumeration/gesture_plan_lines_C1_0.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U1_emphasis_enumeration/intent_anchor_slots_C2_0.json",
+              "gesture_plan_lines": "U1_emphasis_enumeration/gesture_plan_lines_C2_0.tsv"
+            }
+          }
+        },
+        {
+          "role": "user",
+          "text": "Which one is the most important?"
+        },
+        {
+          "role": "robot",
+          "text": "The most important point is that the motion matches what is being said.",
+          "utterance_index": 1,
+          "utterance_id": "question_robot_2",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U1_emphasis_enumeration/answer_wav/1_pred.wav",
+          "alignment_json": "U1_emphasis_enumeration/answer_alignment.json",
+          "intent_anchor_input_json": "U1_emphasis_enumeration/intent_anchor_input_1.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U1_emphasis_enumeration/intent_anchor_slots_C0_1.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U1_emphasis_enumeration/intent_anchor_slots_C1_1.json",
+              "gesture_plan_lines": "U1_emphasis_enumeration/gesture_plan_lines_C1_1.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U1_emphasis_enumeration/intent_anchor_slots_C2_1.json",
+              "gesture_plan_lines": "U1_emphasis_enumeration/gesture_plan_lines_C2_1.tsv"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": "U2_deictic_reference",
+      "notes": [
+        "deictic_here",
+        "pause_boundary"
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "text": "Where should I look?"
+        },
+        {
+          "role": "robot",
+          "text": "Please look here, at this robot arm. The arm supports the intention of the speech.",
+          "utterance_index": 0,
+          "utterance_id": "question_robot_1",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U2_deictic_reference/answer_wav/0_pred.wav",
+          "alignment_json": "U2_deictic_reference/answer_alignment.json",
+          "intent_anchor_input_json": "U2_deictic_reference/intent_anchor_input_0.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U2_deictic_reference/intent_anchor_slots_C0_0.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U2_deictic_reference/intent_anchor_slots_C1_0.json",
+              "gesture_plan_lines": "U2_deictic_reference/gesture_plan_lines_C1_0.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U2_deictic_reference/intent_anchor_slots_C2_0.json",
+              "gesture_plan_lines": "U2_deictic_reference/gesture_plan_lines_C2_0.tsv"
+            }
+          }
+        },
+        {
+          "role": "user",
+          "text": "What do you mean by \"speech boundaries\"?"
+        },
+        {
+          "role": "robot",
+          "text": "For example, at the end of a sentence or before a correction. At those moments, the motion pauses briefly.",
+          "utterance_index": 1,
+          "utterance_id": "question_robot_2",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U2_deictic_reference/answer_wav/1_pred.wav",
+          "alignment_json": "U2_deictic_reference/answer_alignment.json",
+          "intent_anchor_input_json": "U2_deictic_reference/intent_anchor_input_1.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U2_deictic_reference/intent_anchor_slots_C0_1.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U2_deictic_reference/intent_anchor_slots_C1_1.json",
+              "gesture_plan_lines": "U2_deictic_reference/gesture_plan_lines_C1_1.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U2_deictic_reference/intent_anchor_slots_C2_1.json",
+              "gesture_plan_lines": "U2_deictic_reference/gesture_plan_lines_C2_1.tsv"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": "U3_iconic_summary",
+      "notes": [
+        "iconic_closure",
+        "summary"
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "text": "What improves when there is motion?"
+        },
+        {
+          "role": "robot",
+          "text": "Explanations become easier to understand. Important parts are emphasized, and the flow of speech is clearer.",
+          "utterance_index": 0,
+          "utterance_id": "question_robot_1",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U3_iconic_summary/answer_wav/0_pred.wav",
+          "alignment_json": "U3_iconic_summary/answer_alignment.json",
+          "intent_anchor_input_json": "U3_iconic_summary/intent_anchor_input_0.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U3_iconic_summary/intent_anchor_slots_C0_0.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U3_iconic_summary/intent_anchor_slots_C1_0.json",
+              "gesture_plan_lines": "U3_iconic_summary/gesture_plan_lines_C1_0.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U3_iconic_summary/intent_anchor_slots_C2_0.json",
+              "gesture_plan_lines": "U3_iconic_summary/gesture_plan_lines_C2_0.tsv"
+            }
+          }
+        },
+        {
+          "role": "user",
+          "text": "I see. Could you summarize it?"
+        },
+        {
+          "role": "robot",
+          "text": "In summary, even in short conversations, we aim to improve clarity through arm motions.",
+          "utterance_index": 1,
+          "utterance_id": "question_robot_2",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U3_iconic_summary/answer_wav/1_pred.wav",
+          "alignment_json": "U3_iconic_summary/answer_alignment.json",
+          "intent_anchor_input_json": "U3_iconic_summary/intent_anchor_input_1.json",
+          "conditions": {
+            "C0": {
+              "intent_anchor_slots_json": "U3_iconic_summary/intent_anchor_slots_C0_1.json",
+              "gesture_plan_lines": null
+            },
+            "C1": {
+              "intent_anchor_slots_json": "U3_iconic_summary/intent_anchor_slots_C1_1.json",
+              "gesture_plan_lines": "U3_iconic_summary/gesture_plan_lines_C1_1.tsv",
+              "gesture_id": "ACK_DOUBLE_NOD"
+            },
+            "C2": {
+              "intent_anchor_slots_json": "U3_iconic_summary/intent_anchor_slots_C2_1.json",
+              "gesture_plan_lines": "U3_iconic_summary/gesture_plan_lines_C2_1.tsv"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

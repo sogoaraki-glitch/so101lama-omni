@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_16",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "OTHER",
+      "sentence": "And now...  let's see what happens next.",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 6,
+      "start_ms": 0.0,
+      "end_ms": 2380.0,
+      "duration_ms": 2380.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 2,
+      "span_end_idx": 2,
+      "anchor_text": "let's",
+      "anchor_start_ms": 560.0,
+      "anchor_end_ms": 860.0,
+      "reason": "[OTHER] marker",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "gesture_start_ms": -1090.0,
+      "gesture_end_ms": 3410.0,
+      "gesture_peak_ms": 710.0,
+      "word_peak_ms": 710.0,
+      "intent": "OTHER",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=OTHER]And now...  let's see what happens next.",
+  "intent_text_raw": "And now... [OTHER] let's see what happens next.",
+  "intent_labels": [
+    "OTHER"
+  ],
+  "speech_text": "And now...  let's see what happens next.",
+  "text": "And now,\nlet's see what happens next."
+}

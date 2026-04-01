@@ -1,0 +1,19 @@
+{
+  "gesture_plan_lines": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/gesture_plan_lines_C2_12.tsv",
+  "alignment_json": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_alignment.json",
+  "intent_anchor_slots_json": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/intent_anchor_slots_C2_12.json",
+  "utterance_index": 12,
+  "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/intent_compare_v1/U_intent_random/answer_wav/12_pred.wav",
+  "schedule": [
+    {
+      "slot_id": "slot_1",
+      "gesture_id": "ATTN_DRAW_CIRCLE",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/ATTN_DRAW_CIRCLE_ep8_take1.npz",
+      "start_ms": -360.0,
+      "duration_ms": 2866.6666666666665,
+      "fps": 30.0,
+      "speed": 1.0,
+      "amplitude": null
+    }
+  ]
+}

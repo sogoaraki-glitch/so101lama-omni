@@ -1,0 +1,192 @@
+{
+  "utterance_id": "question_robot_9",
+  "text": "First we do step A.\nThen we move on to step B.",
+  "language": "en",
+  "total_duration_ms": 3280.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "First",
+      "start_ms": 0.0,
+      "end_ms": 560.0,
+      "prosody": {
+        "mean_f0_hz": 157.22377771630246,
+        "mean_energy_db": -29.577543509633916,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "we",
+      "start_ms": 560.0,
+      "end_ms": 720.0,
+      "prosody": {
+        "mean_f0_hz": 230.19091070146553,
+        "mean_energy_db": -25.691246593699734,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "do",
+      "start_ms": 720.0,
+      "end_ms": 940.0,
+      "prosody": {
+        "mean_f0_hz": 209.65686994716668,
+        "mean_energy_db": -24.116062827732254,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "step",
+      "start_ms": 940.0,
+      "end_ms": 1300.0,
+      "prosody": {
+        "mean_f0_hz": 171.40416324868545,
+        "mean_energy_db": -23.45487339432175,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 230.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "A.",
+      "start_ms": 1300.0,
+      "end_ms": 1540.0,
+      "prosody": {
+        "mean_f0_hz": 212.276335935068,
+        "mean_energy_db": -57.07047836303711,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "Then",
+      "start_ms": 1540.0,
+      "end_ms": 1900.0,
+      "prosody": {
+        "mean_f0_hz": 191.51021169115518,
+        "mean_energy_db": -27.564137690776104,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "we",
+      "start_ms": 1900.0,
+      "end_ms": 2060.0,
+      "prosody": {
+        "mean_f0_hz": 203.975777525337,
+        "mean_energy_db": -20.873379931730383,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "move",
+      "start_ms": 2060.0,
+      "end_ms": 2420.0,
+      "prosody": {
+        "mean_f0_hz": 219.16627427128032,
+        "mean_energy_db": -23.462718989398027,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "on",
+      "start_ms": 2420.0,
+      "end_ms": 2560.0,
+      "prosody": {
+        "mean_f0_hz": 143.95337432327918,
+        "mean_energy_db": -32.324042256673174,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "to",
+      "start_ms": 2560.0,
+      "end_ms": 2780.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -23.85021524843962,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 90.0
+      }
+    },
+    {
+      "index": 10,
+      "text": "step",
+      "start_ms": 2780.0,
+      "end_ms": 3180.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -33.47635380814715,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 11,
+      "text": "B.",
+      "start_ms": 3180.0,
+      "end_ms": 3280.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -62.377925179221414,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 0.0,
+      "end_ms": 90.0,
+      "dur_ms": 90.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1360.0,
+      "end_ms": 1590.0,
+      "dur_ms": 230.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2870.0,
+      "end_ms": 2960.0,
+      "dur_ms": 90.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3140.0,
+      "end_ms": 3290.0,
+      "dur_ms": 150.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=EXPLAIN]First we do step A.  Then we move on to step B.",
+  "intent_text_raw": "First we do step A. [EXPLAIN] Then we move on to step B.",
+  "intent_labels": [
+    "EXPLAIN"
+  ],
+  "speech_text": "First we do step A.  Then we move on to step B.",
+  "utterance_lines": [
+    {
+      "line_id": 1,
+      "intent": "EXPLAIN",
+      "sentence": "First we do step A.  Then we move on to step B.",
+      "continue": 0
+    }
+  ]
+}

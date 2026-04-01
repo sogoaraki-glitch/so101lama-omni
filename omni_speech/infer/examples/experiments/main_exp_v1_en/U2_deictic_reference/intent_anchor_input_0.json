@@ -1,0 +1,254 @@
+{
+  "utterance_id": "question_robot_1",
+  "text": "Please look here,\nat this robot arm.\nThe arm supports the intention of the speech.",
+  "language": "en",
+  "total_duration_ms": 5460.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "Please",
+      "start_ms": 0.0,
+      "end_ms": 440.0,
+      "prosody": {
+        "mean_f0_hz": 235.13976416359057,
+        "mean_energy_db": -29.984911558363173,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "look",
+      "start_ms": 440.0,
+      "end_ms": 700.0,
+      "prosody": {
+        "mean_f0_hz": 203.19311331399174,
+        "mean_energy_db": -27.87234613630507,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "here,",
+      "start_ms": 700.0,
+      "end_ms": 1220.0,
+      "prosody": {
+        "mean_f0_hz": 180.13241744542034,
+        "mean_energy_db": -29.591636549751712,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "at",
+      "start_ms": 1220.0,
+      "end_ms": 1380.0,
+      "prosody": {
+        "mean_f0_hz": 184.87881491698377,
+        "mean_energy_db": -20.841812133789062,
+        "pre_pause_ms": 90.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "this",
+      "start_ms": 1380.0,
+      "end_ms": 1680.0,
+      "prosody": {
+        "mean_f0_hz": 235.7045840961198,
+        "mean_energy_db": -26.5345642951227,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "robot",
+      "start_ms": 1680.0,
+      "end_ms": 2020.0,
+      "prosody": {
+        "mean_f0_hz": 223.43552003394507,
+        "mean_energy_db": -19.453046880449566,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "arm.",
+      "start_ms": 2020.0,
+      "end_ms": 2320.0,
+      "prosody": {
+        "mean_f0_hz": 147.08615736159578,
+        "mean_energy_db": -32.45026514607091,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 410.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "The",
+      "start_ms": 2320.0,
+      "end_ms": 2580.0,
+      "prosody": {
+        "mean_f0_hz": 126.72196982870621,
+        "mean_energy_db": -60.32676739162869,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "arm",
+      "start_ms": 2580.0,
+      "end_ms": 2860.0,
+      "prosody": {
+        "mean_f0_hz": 232.20742589112092,
+        "mean_energy_db": -50.01634827975569,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "supports",
+      "start_ms": 2860.0,
+      "end_ms": 3440.0,
+      "prosody": {
+        "mean_f0_hz": 196.58681603724446,
+        "mean_energy_db": -24.718257580773304,
+        "pre_pause_ms": 410.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 10,
+      "text": "the",
+      "start_ms": 3440.0,
+      "end_ms": 3700.0,
+      "prosody": {
+        "mean_f0_hz": 154.14733371240004,
+        "mean_energy_db": -26.919931835598415,
+        "pre_pause_ms": 100.0,
+        "post_pause_ms": 90.0
+      }
+    },
+    {
+      "index": 11,
+      "text": "intention",
+      "start_ms": 3700.0,
+      "end_ms": 4360.0,
+      "prosody": {
+        "mean_f0_hz": 203.4587891076451,
+        "mean_energy_db": -27.78324352093597,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "text": "of",
+      "start_ms": 4360.0,
+      "end_ms": 4520.0,
+      "prosody": {
+        "mean_f0_hz": 165.08035355806877,
+        "mean_energy_db": -31.519067988676184,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 13,
+      "text": "the",
+      "start_ms": 4520.0,
+      "end_ms": 4760.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -34.01857406616211,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 14,
+      "text": "speech.",
+      "start_ms": 4760.0,
+      "end_ms": 5460.0,
+      "prosody": {
+        "mean_f0_hz": 50.0,
+        "mean_energy_db": -47.94010385325257,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 50.0,
+      "end_ms": 170.0,
+      "dur_ms": 120.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 960.0,
+      "end_ms": 1050.0,
+      "dur_ms": 90.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 2330.0,
+      "end_ms": 2740.0,
+      "dur_ms": 410.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3280.0,
+      "end_ms": 3380.0,
+      "dur_ms": 100.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 3750.0,
+      "end_ms": 3840.0,
+      "dur_ms": 90.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 5140.0,
+      "end_ms": 5470.0,
+      "dur_ms": 330.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=ATTN]Please look here,\n[INTENT=SHOW]at this robot arm.\n[INTENT=EMPHASIS]The arm supports the intention of the speech.",
+  "intent_text_raw": "[ATTN] Please look here, [SHOW] at this robot arm. The arm supports [EMPHASIS] the intention of the speech.",
+  "intent_labels": [
+    "ATTN",
+    "SHOW",
+    "EMPHASIS"
+  ],
+  "speech_text": "Please look here,\nat this robot arm.\nThe arm supports the intention of the speech.",
+  "utterance_lines": [
+    {
+      "intent": "ATTN",
+      "sentence": "Please look here,",
+      "line_id": 1,
+      "continue": 1
+    },
+    {
+      "intent": "SHOW",
+      "sentence": "at this robot arm.",
+      "line_id": 2,
+      "continue": 1
+    },
+    {
+      "intent": "EMPHASIS",
+      "sentence": "The arm supports the intention of the speech.",
+      "line_id": 3,
+      "continue": 0
+    }
+  ]
+}

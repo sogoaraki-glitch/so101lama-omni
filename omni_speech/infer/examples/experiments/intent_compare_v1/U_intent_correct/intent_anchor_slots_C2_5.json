@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_6",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "ATTN",
+      "sentence": "Please listen carefully.  Look at this point here.",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 7,
+      "start_ms": 0.0,
+      "end_ms": 2760.0,
+      "duration_ms": 2760.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 3,
+      "span_end_idx": 3,
+      "anchor_text": "Look",
+      "anchor_start_ms": 1600.0,
+      "anchor_end_ms": 1780.0,
+      "reason": "[ATTN] marker",
+      "gesture_id": "ATTN_DRAW_CIRCLE",
+      "gesture_start_ms": 1290.0,
+      "gesture_end_ms": 4157.0,
+      "gesture_peak_ms": 1690.0,
+      "word_peak_ms": 1690.0,
+      "intent": "ATTN",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=ATTN]Please listen carefully.  Look at this point here.",
+  "intent_text_raw": "Please listen carefully. [ATTN] Look at this point here.",
+  "intent_labels": [
+    "ATTN"
+  ],
+  "speech_text": "Please listen carefully.  Look at this point here.",
+  "text": "Please listen carefully.\nLook at this point here."
+}

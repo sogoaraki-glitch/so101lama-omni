@@ -1,0 +1,43 @@
+{
+  "utterance_id": "question_robot_13",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "REQUEST",
+      "sentence": "Excuse me.  Could you help me with this task?",
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 8,
+      "start_ms": 0.0,
+      "end_ms": 2140.0,
+      "duration_ms": 2140.0
+    }
+  ],
+  "gesture_slots": [
+    {
+      "slot_id": "slot_1",
+      "span_start_index": 2,
+      "span_end_idx": 2,
+      "anchor_text": "could",
+      "anchor_start_ms": 500.0,
+      "anchor_end_ms": 780.0,
+      "reason": "[REQUEST] marker",
+      "gesture_id": "REQUEST_NUZZLE_LEAN",
+      "gesture_start_ms": -593.0,
+      "gesture_end_ms": 2840.0,
+      "gesture_peak_ms": 1140.0,
+      "word_peak_ms": 640.0,
+      "intent": "REQUEST",
+      "line_id": 1,
+      "marker_explicit": true,
+      "anchor_type": null
+    }
+  ],
+  "intent_text": "[INTENT=REQUEST]Excuse me.  Could you help me with this task?",
+  "intent_text_raw": "Excuse me. [REQUEST] Could you help me with this task?",
+  "intent_labels": [
+    "REQUEST"
+  ],
+  "speech_text": "Excuse me.  Could you help me with this task?",
+  "text": "Excuse me,\ncould you help me with this task?"
+}

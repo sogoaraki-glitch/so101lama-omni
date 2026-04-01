@@ -1,0 +1,101 @@
+{
+  "experiment_id": "main_exp_v1_en",
+  "language": "en",
+  "units": [
+    {
+      "unit_id": "U1_emphasis_enumeration",
+      "turns": [
+        {
+          "role": "user",
+          "text": "What are the main points of this system?"
+        },
+        {
+          "role": "robot",
+          "text": "There are three main points. First, it can respond to short conversations in real time. Second, the arm moves in sync with speech boundaries. Finally, it can choose motions that match the content.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U1_emphasis_enumeration/answer_wav/0_pred.wav"
+        },
+        {
+          "role": "user",
+          "text": "Which one is the most important?"
+        },
+        {
+          "role": "robot",
+          "text": "The most important point is that the motion matches what is being said.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U1_emphasis_enumeration/answer_wav/1_pred.wav"
+        }
+      ],
+      "notes": [
+        "beat_emphasis",
+        "enumeration"
+      ]
+    },
+    {
+      "unit_id": "U2_deictic_reference",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Where should I look?"
+        },
+        {
+          "role": "robot",
+          "text": "Please look here, at this robot arm. The arm supports the intention of the speech.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U2_deictic_reference/answer_wav/0_pred.wav"
+        },
+        {
+          "role": "user",
+          "text": "What do you mean by \"speech boundaries\"?"
+        },
+        {
+          "role": "robot",
+          "text": "For example, at the end of a sentence or before a correction. At those moments, the motion pauses briefly.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U2_deictic_reference/answer_wav/1_pred.wav"
+        }
+      ],
+      "notes": [
+        "deictic_here",
+        "pause_boundary"
+      ]
+    },
+    {
+      "unit_id": "U3_iconic_summary",
+      "turns": [
+        {
+          "role": "user",
+          "text": "What improves when there is motion?"
+        },
+        {
+          "role": "robot",
+          "text": "Explanations become easier to understand. Important parts are emphasized, and the flow of speech is clearer.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U3_iconic_summary/answer_wav/0_pred.wav"
+        },
+        {
+          "role": "user",
+          "text": "I see. Could you summarize it?"
+        },
+        {
+          "role": "robot",
+          "text": "In summary, even in short conversations, we aim to improve clarity through arm motions.",
+          "audio_path": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/U3_iconic_summary/answer_wav/1_pred.wav"
+        }
+      ],
+      "notes": [
+        "iconic_closure",
+        "summary"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "cond_id": "C0",
+      "desc": "no_gesture"
+    },
+    {
+      "cond_id": "C1",
+      "desc": "non_context_gesture"
+    },
+    {
+      "cond_id": "C2",
+      "desc": "context_aware_gesture"
+    }
+  ]
+}

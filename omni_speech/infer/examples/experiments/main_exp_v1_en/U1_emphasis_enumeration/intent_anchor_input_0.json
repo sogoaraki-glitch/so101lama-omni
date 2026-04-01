@@ -1,0 +1,564 @@
+{
+  "utterance_id": "question_robot_1",
+  "text": "There are three main points.\n[enumerate] First,\nit can respond to short conversations in real time.\n[enumerate] Second,\nthe arm moves in sync with speech boundaries.\n[enumerate] Finally,\nit can choose motions that match the content.",
+  "language": "en",
+  "total_duration_ms": 14180.0,
+  "words": [
+    {
+      "index": 0,
+      "text": "There",
+      "start_ms": 0.0,
+      "end_ms": 380.0,
+      "prosody": {
+        "mean_f0_hz": 193.52848242803523,
+        "mean_energy_db": -32.60450964707594,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "text": "are",
+      "start_ms": 380.0,
+      "end_ms": 600.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -34.15754144088082,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 140.0
+      }
+    },
+    {
+      "index": 2,
+      "text": "three",
+      "start_ms": 600.0,
+      "end_ms": 980.0,
+      "prosody": {
+        "mean_f0_hz": 269.46728548743107,
+        "mean_energy_db": -33.91731550754645,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "text": "main",
+      "start_ms": 980.0,
+      "end_ms": 1240.0,
+      "prosody": {
+        "mean_f0_hz": 229.80029202514964,
+        "mean_energy_db": -16.60342686264603,
+        "pre_pause_ms": 140.0,
+        "post_pause_ms": 110.0
+      }
+    },
+    {
+      "index": 4,
+      "text": "points.",
+      "start_ms": 1240.0,
+      "end_ms": 1660.0,
+      "prosody": {
+        "mean_f0_hz": 231.34751250713168,
+        "mean_energy_db": -35.102039071016534,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 600.0
+      }
+    },
+    {
+      "index": 5,
+      "text": "[enumerate]",
+      "start_ms": 1660.0,
+      "end_ms": 2700.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -50.624877239408946,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "text": "First,",
+      "start_ms": 2700.0,
+      "end_ms": 3100.0,
+      "prosody": {
+        "mean_f0_hz": 264.7145355437192,
+        "mean_energy_db": -33.29437427985959,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "text": "it",
+      "start_ms": 3100.0,
+      "end_ms": 3200.0,
+      "prosody": {
+        "mean_f0_hz": 229.2751151154207,
+        "mean_energy_db": -17.096202156760476,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "text": "can",
+      "start_ms": 3200.0,
+      "end_ms": 3340.0,
+      "prosody": {
+        "mean_f0_hz": 162.28415866928262,
+        "mean_energy_db": -22.49103151957194,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "text": "respond",
+      "start_ms": 3340.0,
+      "end_ms": 3920.0,
+      "prosody": {
+        "mean_f0_hz": 171.91386404719657,
+        "mean_energy_db": -27.44787432783741,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 10,
+      "text": "to",
+      "start_ms": 3920.0,
+      "end_ms": 4040.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -19.240070196298454,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 11,
+      "text": "short",
+      "start_ms": 4040.0,
+      "end_ms": 4300.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -37.27781465318468,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "text": "conversations",
+      "start_ms": 4300.0,
+      "end_ms": 5160.0,
+      "prosody": {
+        "mean_f0_hz": 184.5222149022307,
+        "mean_energy_db": -25.47424388753957,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 13,
+      "text": "in",
+      "start_ms": 5160.0,
+      "end_ms": 5260.0,
+      "prosody": {
+        "mean_f0_hz": 153.3024918034939,
+        "mean_energy_db": -27.49898303638805,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 14,
+      "text": "real",
+      "start_ms": 5260.0,
+      "end_ms": 5520.0,
+      "prosody": {
+        "mean_f0_hz": 147.65968427562242,
+        "mean_energy_db": -22.70481625309697,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 15,
+      "text": "time.",
+      "start_ms": 5520.0,
+      "end_ms": 5900.0,
+      "prosody": {
+        "mean_f0_hz": 167.42420031754676,
+        "mean_energy_db": -29.922018344585712,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 400.0
+      }
+    },
+    {
+      "index": 16,
+      "text": "[enumerate]",
+      "start_ms": 5900.0,
+      "end_ms": 6980.0,
+      "prosody": {
+        "mean_f0_hz": 167.2332719300925,
+        "mean_energy_db": -50.14609363100944,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 17,
+      "text": "Second,",
+      "start_ms": 6980.0,
+      "end_ms": 7400.0,
+      "prosody": {
+        "mean_f0_hz": 196.40508556858427,
+        "mean_energy_db": -27.388829652653182,
+        "pre_pause_ms": 270.0,
+        "post_pause_ms": 140.0
+      }
+    },
+    {
+      "index": 18,
+      "text": "the",
+      "start_ms": 7400.0,
+      "end_ms": 7540.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -53.55995254516601,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 19,
+      "text": "arm",
+      "start_ms": 7540.0,
+      "end_ms": 7720.0,
+      "prosody": {
+        "mean_f0_hz": 217.52644338550192,
+        "mean_energy_db": -26.749728805140446,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 20,
+      "text": "moves",
+      "start_ms": 7720.0,
+      "end_ms": 8120.0,
+      "prosody": {
+        "mean_f0_hz": 203.3153895579528,
+        "mean_energy_db": -18.151437433754527,
+        "pre_pause_ms": 140.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 21,
+      "text": "in",
+      "start_ms": 8120.0,
+      "end_ms": 8220.0,
+      "prosody": {
+        "mean_f0_hz": 196.01543153309726,
+        "mean_energy_db": -29.436152076721193,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 22,
+      "text": "sync",
+      "start_ms": 8220.0,
+      "end_ms": 8460.0,
+      "prosody": {
+        "mean_f0_hz": 150.38064147127577,
+        "mean_energy_db": -24.008185653686525,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 23,
+      "text": "with",
+      "start_ms": 8460.0,
+      "end_ms": 8680.0,
+      "prosody": {
+        "mean_f0_hz": 169.05289509290563,
+        "mean_energy_db": -29.047913592794668,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 24,
+      "text": "speech",
+      "start_ms": 8680.0,
+      "end_ms": 9120.0,
+      "prosody": {
+        "mean_f0_hz": 195.067565119237,
+        "mean_energy_db": -29.133118862575955,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 25,
+      "text": "boundaries.",
+      "start_ms": 9120.0,
+      "end_ms": 9880.0,
+      "prosody": {
+        "mean_f0_hz": 171.20182609487134,
+        "mean_energy_db": -28.030982128985517,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 320.0
+      }
+    },
+    {
+      "index": 26,
+      "text": "[enumerate]",
+      "start_ms": 9880.0,
+      "end_ms": 10920.0,
+      "prosody": {
+        "mean_f0_hz": 152.2972877773505,
+        "mean_energy_db": -52.284996287027994,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 27,
+      "text": "Finally,",
+      "start_ms": 10920.0,
+      "end_ms": 11480.0,
+      "prosody": {
+        "mean_f0_hz": 227.90577000164956,
+        "mean_energy_db": -28.659564787881415,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 28,
+      "text": "it",
+      "start_ms": 11480.0,
+      "end_ms": 11640.0,
+      "prosody": {
+        "mean_f0_hz": null,
+        "mean_energy_db": -34.222129821777344,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 29,
+      "text": "can",
+      "start_ms": 11640.0,
+      "end_ms": 11800.0,
+      "prosody": {
+        "mean_f0_hz": 229.45150908994253,
+        "mean_energy_db": -27.25266793194939,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 30,
+      "text": "choose",
+      "start_ms": 11800.0,
+      "end_ms": 12260.0,
+      "prosody": {
+        "mean_f0_hz": 230.76450138172956,
+        "mean_energy_db": -24.25847605441479,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 31,
+      "text": "motions",
+      "start_ms": 12260.0,
+      "end_ms": 12820.0,
+      "prosody": {
+        "mean_f0_hz": 183.1441193960175,
+        "mean_energy_db": -25.36903229094388,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 32,
+      "text": "that",
+      "start_ms": 12820.0,
+      "end_ms": 13120.0,
+      "prosody": {
+        "mean_f0_hz": 183.384791464202,
+        "mean_energy_db": -24.382745988907352,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 33,
+      "text": "match",
+      "start_ms": 13120.0,
+      "end_ms": 13420.0,
+      "prosody": {
+        "mean_f0_hz": 179.23777083832883,
+        "mean_energy_db": -31.060564717938824,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 34,
+      "text": "the",
+      "start_ms": 13420.0,
+      "end_ms": 13560.0,
+      "prosody": {
+        "mean_f0_hz": 178.41935399087794,
+        "mean_energy_db": -24.179016876220704,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    },
+    {
+      "index": 35,
+      "text": "content.",
+      "start_ms": 13560.0,
+      "end_ms": 14180.0,
+      "prosody": {
+        "mean_f0_hz": 176.54248169236462,
+        "mean_energy_db": -53.35239540584504,
+        "pre_pause_ms": 0.0,
+        "post_pause_ms": 0.0
+      }
+    }
+  ],
+  "silences": [
+    {
+      "start_ms": 0.0,
+      "end_ms": 90.0,
+      "dur_ms": 90.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 660.0,
+      "end_ms": 800.0,
+      "dur_ms": 140.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1300.0,
+      "end_ms": 1410.0,
+      "dur_ms": 110.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1620.0,
+      "end_ms": 1700.0,
+      "dur_ms": 80.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 1840.0,
+      "end_ms": 2440.0,
+      "dur_ms": 600.0,
+      "type": "long_pause"
+    },
+    {
+      "start_ms": 5960.0,
+      "end_ms": 6360.0,
+      "dur_ms": 400.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 6660.0,
+      "end_ms": 6930.0,
+      "dur_ms": 270.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 7440.0,
+      "end_ms": 7580.0,
+      "dur_ms": 140.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 9900.0,
+      "end_ms": 10220.0,
+      "dur_ms": 320.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 10540.0,
+      "end_ms": 11020.0,
+      "dur_ms": 480.0,
+      "type": "short_pause"
+    },
+    {
+      "start_ms": 13860.0,
+      "end_ms": 14190.0,
+      "dur_ms": 330.0,
+      "type": "short_pause"
+    }
+  ],
+  "intent_text": "[INTENT=EMPHASIS]There are three main points.\n[INTENT=OTHER][enumerate] First,\n[INTENT=OTHER]it can respond to short conversations in real time.\n[INTENT=OTHER][enumerate] Second,\n[INTENT=OTHER]the arm moves in sync with speech boundaries.\n[INTENT=OTHER][enumerate] Finally,\n[INTENT=OTHER]it can choose motions that match the content.",
+  "intent_text_raw": "[EMPHASIS] There are [ENUMERATE] three main points. [enumerate] First, it can respond to short conversations in real time. [enumerate] Second, the arm moves in sync with speech boundaries. [enumerate] Finally, it can choose motions that match the content.",
+  "intent_labels": [
+    "EMPHASIS",
+    "OTHER",
+    "OTHER",
+    "OTHER",
+    "OTHER",
+    "OTHER",
+    "OTHER"
+  ],
+  "speech_text": "There are three main points.\n[enumerate] First,\nit can respond to short conversations in real time.\n[enumerate] Second,\nthe arm moves in sync with speech boundaries.\n[enumerate] Finally,\nit can choose motions that match the content.",
+  "utterance_lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "There are three main points.",
+      "line_id": 1,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "[enumerate] First,",
+      "line_id": 2,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "it can respond to short conversations in real time.",
+      "line_id": 3,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "[enumerate] Second,",
+      "line_id": 4,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "the arm moves in sync with speech boundaries.",
+      "line_id": 5,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "[enumerate] Finally,",
+      "line_id": 6,
+      "continue": 1
+    },
+    {
+      "intent": "OTHER",
+      "sentence": "it can choose motions that match the content.",
+      "line_id": 7,
+      "continue": 0
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "gesture_plan_lines": "U1_emphasis_enumeration/gesture_plan_lines_C2_1.tsv",
+  "intent_anchor_slots_json": "U1_emphasis_enumeration/intent_anchor_slots_C2_1.json",
+  "alignment_json": "U1_emphasis_enumeration/answer_alignment.json",
+  "utterance_index": 0,
+  "audio_path": "U1_emphasis_enumeration/answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "The most important point is that the motion matches what is being said.",
+      "line_id": 1,
+      "continue": 0,
+      "start_idx": 0,
+      "end_idx": 12,
+      "start_ms": 0.0,
+      "end_ms": 3820.0,
+      "duration_ms": 3820.0
+    }
+  ],
+  "schedule": [
+    {
+      "slot_id": "slot_1",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "params": "default",
+      "why": "[EMPHASIS] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/EMPHASIS_FORWARD_POP_ep12_take1.npz",
+      "start_ms": -977.0,
+      "duration_ms": 4233.0,
+      "gesture_peak_ms": 90.0,
+      "word_peak_ms": 90.0,
+      "line_id": 1,
+      "intent": "EMPHASIS",
+      "sentence": "The most important point is that the motion matches what is being said.",
+      "line_duration_ms": 3820.0,
+      "intent_anchor_raw_output": ""
+    }
+  ]
+}

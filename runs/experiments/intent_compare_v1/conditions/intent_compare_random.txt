@@ -1,0 +1,16 @@
+[SORRY] Hello there. This unit is happy to see you.
+I have checked the results. [GREET] That is absolutely correct.
+I am afraid I cannot do that. [EMPHASIS] That is not possible.
+You have been very helpful. [EXPLAIN] Thank you very much.
+Oh, I made a mistake. [EXPLAIN] I am terribly sorry.
+Please listen carefully. [SORRY] Look at this point here.
+I see what you mean. [THANKS] Please continue your story.
+Well... [NO] Let me think about that for a moment.
+First we do step A. [SUGGEST] Then we move on to step B.
+Remember this rule. It is [YES] extremely important.
+If you look here, [GREET] you can see the specific details.
+If you are interested, [NO] please feel free to take one.
+Excuse me. [ACK] Could you help me with this task?
+I have an idea. [THINK] Why don't we try this method?
+That concludes our session. [GREET] Goodbye, and have a nice day.
+And now... [ACK] let's see what happens next.

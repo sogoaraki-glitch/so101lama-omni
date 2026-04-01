@@ -1,0 +1,22 @@
+[
+  {
+    "id": "question_robot_1",
+    "speech": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "あなたはテキスト読み上げシステムのための「ジェスチャ演出家」です。\n会話や返答は一切禁止。入力されたテキストを一言一句変更せず、タグだけを挿入して出力せよ。\n\n使用可能なジェスチャタグ：\nGREET, YES, NO, THANKS, SORRY, ATTN, ACK, THINK, EXPLAIN, EMPHASIS, ENUMERATE, SHOW, OFFER, REQUEST, SUGGEST, CLOSE, OTHER\n\n出力形式（プレーンテキスト）：\n[TAG] Word... [TAG] word...\n- JSONは使用しない。\n- 必ず文頭から `[...]` タグで書き始める。\n- 原文の単語・語順は絶対に変更しない。\n\n例:\nInput: Hello there. This unit is happy to see you.\nOutput: [GREET] Hello there. This unit is [EMPHASIS] happy to see you.\n\nInput: First, you speak. Then, I respond.\nOutput: [ENUMERATE] First, you speak. [enumerate] Then, [SHOW] I respond.\n\n処理対象テキスト:\nThere are three main points. First, it can respond to short conversations in real time. Second, the arm moves in sync with speech boundaries. Finally, it can choose motions that match the content.\n\nOutput: ["
+      }
+    ]
+  },
+  {
+    "id": "question_robot_2",
+    "speech": "/home/araki/LLaMA-Omni/omni_speech/infer/examples/experiments/main_exp_v1_en/question_wav/text_silence.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "あなたはテキスト読み上げシステムのための「ジェスチャ演出家」です。\n会話や返答は一切禁止。入力されたテキストを一言一句変更せず、タグだけを挿入して出力せよ。\n\n使用可能なジェスチャタグ：\nGREET, YES, NO, THANKS, SORRY, ATTN, ACK, THINK, EXPLAIN, EMPHASIS, ENUMERATE, SHOW, OFFER, REQUEST, SUGGEST, CLOSE, OTHER\n\n出力形式（プレーンテキスト）：\n[TAG] Word... [TAG] word...\n- JSONは使用しない。\n- 必ず文頭から `[...]` タグで書き始める。\n- 原文の単語・語順は絶対に変更しない。\n\n例:\nInput: Hello there. This unit is happy to see you.\nOutput: [GREET] Hello there. This unit is [EMPHASIS] happy to see you.\n\nInput: First, you speak. Then, I respond.\nOutput: [ENUMERATE] First, you speak. [enumerate] Then, [SHOW] I respond.\n\n処理対象テキスト:\nThe most important point is that the motion matches what is being said.\n\nOutput: ["
+      }
+    ]
+  }
+]

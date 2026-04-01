@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_4",
+  "combined_audio_path": "answer_wav/3_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "You have been very helpful.",
+      "audio_path": "answer_line_wav/question_robot_4_intent_1.wav",
+      "duration_ms": 1520.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "EXPLAIN",
+      "sentence": "Thank you very much.",
+      "audio_path": "answer_line_wav/question_robot_4_intent_2.wav",
+      "duration_ms": 1080.0,
+      "offset_ms": null
+    }
+  ]
+}

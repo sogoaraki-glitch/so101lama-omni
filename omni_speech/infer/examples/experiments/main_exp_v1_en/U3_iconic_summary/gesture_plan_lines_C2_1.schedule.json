@@ -1,0 +1,108 @@
+{
+  "gesture_plan_lines": "U3_iconic_summary/gesture_plan_lines_C2_1.tsv",
+  "intent_anchor_slots_json": "U3_iconic_summary/intent_anchor_slots_C2_1.json",
+  "alignment_json": "U3_iconic_summary/answer_alignment.json",
+  "utterance_index": 0,
+  "audio_path": "U3_iconic_summary/answer_wav/0_pred.wav",
+  "lines": [
+    {
+      "intent": "EMPHASIS",
+      "sentence": "In summary,",
+      "line_id": 1,
+      "continue": 1,
+      "start_idx": 0,
+      "end_idx": 1,
+      "start_ms": 0.0,
+      "end_ms": 800.0,
+      "duration_ms": 800.0
+    },
+    {
+      "intent": "ENUMERATE",
+      "sentence": "even in short conversations,",
+      "line_id": 2,
+      "continue": 1,
+      "start_idx": 2,
+      "end_idx": 5,
+      "start_ms": 800.0,
+      "end_ms": 2660.0,
+      "duration_ms": 1860.0
+    },
+    {
+      "intent": "EMPHASIS",
+      "sentence": "we aim to improve clarity through arm motions.",
+      "line_id": 3,
+      "continue": 0,
+      "start_idx": 6,
+      "end_idx": 13,
+      "start_ms": 2660.0,
+      "end_ms": 6420.0,
+      "duration_ms": 3760.0
+    }
+  ],
+  "schedule": [
+    {
+      "slot_id": "slot_1",
+      "gesture_id": "OTHER_PROSODY_PULL_PUSH",
+      "params": "default",
+      "why": "[SUMMARY] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/OTHER_PROSODY_PULL_PUSH_ep20_take1.npz",
+      "start_ms": -1730.0,
+      "duration_ms": 4500.0,
+      "gesture_peak_ms": 70.0,
+      "word_peak_ms": 70.0,
+      "line_id": 1,
+      "intent": "OTHER",
+      "sentence": "In summary,",
+      "line_duration_ms": 800.0,
+      "intent_anchor_raw_output": ""
+    },
+    {
+      "slot_id": "slot_2",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "params": "default",
+      "why": "[EMPHASIS] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/EMPHASIS_FORWARD_POP_ep12_take1.npz",
+      "start_ms": -597.0,
+      "duration_ms": 4233.0,
+      "gesture_peak_ms": 470.0,
+      "word_peak_ms": 470.0,
+      "line_id": 1,
+      "intent": "EMPHASIS",
+      "sentence": "In summary,",
+      "line_duration_ms": 800.0,
+      "intent_anchor_raw_output": ""
+    },
+    {
+      "slot_id": "slot_3",
+      "gesture_id": "ENUMERATE_ALTERNATE_SIDES",
+      "params": "default",
+      "why": "[ENUMERATE] marker",
+      "canonical_path": null,
+      "start_ms": 890.0,
+      "duration_ms": 2000.0,
+      "gesture_peak_ms": 1440.0,
+      "word_peak_ms": 1440.0,
+      "line_id": 2,
+      "intent": "ENUMERATE",
+      "sentence": "even in short conversations,",
+      "line_duration_ms": 1860.0,
+      "intent_anchor_raw_output": ""
+    },
+    {
+      "slot_id": "slot_4",
+      "gesture_id": "EMPHASIS_FORWARD_POP",
+      "params": "default",
+      "why": "[EMPHASIS] marker",
+      "canonical_path": "/home/araki/so101_gestures/canonical_trajectories/EMPHASIS_FORWARD_POP_ep12_take1.npz",
+      "start_ms": 3153.0,
+      "duration_ms": 4233.0,
+      "gesture_peak_ms": 4220.0,
+      "word_peak_ms": 4220.0,
+      "line_id": 3,
+      "intent": "EMPHASIS",
+      "sentence": "we aim to improve clarity through arm motions.",
+      "line_duration_ms": 3760.0,
+      "intent_anchor_raw_output": ""
+    }
+  ]
+}

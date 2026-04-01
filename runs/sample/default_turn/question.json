@@ -1,0 +1,102 @@
+[
+  {
+    "id": "helpful_base_1",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "helpful_base_2",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "helpful_base_3",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "helpful_base_4",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "helpful_base_5",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "vicuna_1",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "vicuna_2",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "vicuna_3",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "vicuna_4",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  },
+  {
+    "id": "vicuna_5",
+    "speech": "question_wav/input.wav",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<speech>\nPlease directly answer the questions in the user's speech."
+      }
+    ]
+  }
+]

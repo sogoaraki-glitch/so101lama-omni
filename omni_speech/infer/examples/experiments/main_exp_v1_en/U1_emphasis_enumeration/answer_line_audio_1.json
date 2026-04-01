@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_2",
+  "combined_audio_path": "answer_wav/1_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": "EMPHASIS",
+      "sentence": "The most important point is that the motion matches what is being said.",
+      "audio_path": "answer_line_wav/question_robot_2_intent_1.wav",
+      "duration_ms": 3820.0,
+      "offset_ms": null
+    }
+  ]
+}

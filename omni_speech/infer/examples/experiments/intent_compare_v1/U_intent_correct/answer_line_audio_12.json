@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_13",
+  "combined_audio_path": "answer_wav/12_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "Excuse me,",
+      "audio_path": "answer_line_wav/question_robot_13_intent_1.wav",
+      "duration_ms": 500.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "REQUEST",
+      "sentence": "could you help me with this task?",
+      "audio_path": "answer_line_wav/question_robot_13_intent_2.wav",
+      "duration_ms": 1640.0,
+      "offset_ms": null
+    }
+  ]
+}

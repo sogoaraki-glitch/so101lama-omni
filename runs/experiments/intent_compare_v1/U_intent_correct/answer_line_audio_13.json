@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "turn_id": "question_robot_14",
+  "combined_audio_path": "answer_wav/13_pred.wav",
+  "lines": [
+    {
+      "line_id": 1,
+      "intent": null,
+      "sentence": "I have an idea.",
+      "audio_path": "answer_line_wav/question_robot_14_intent_1.wav",
+      "duration_ms": 1040.0,
+      "offset_ms": null
+    },
+    {
+      "line_id": 2,
+      "intent": "SUGGEST",
+      "sentence": "Why don't we try this method?",
+      "audio_path": "answer_line_wav/question_robot_14_intent_2.wav",
+      "duration_ms": 1840.0,
+      "offset_ms": null
+    }
+  ]
+}

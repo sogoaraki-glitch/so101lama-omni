@@ -1,0 +1,90 @@
+[OUTPUT]
+THANKS
+```
+```
+[TEXT]
+What is your name?
+
+[OUTPUT]
+OTHER
+```
+```
+[TEXT]
+I'm sorry to hear that.
+
+[OUTPUT]
+SORRY
+```
+```
+[TEXT]
+Can you help me?
+
+[OUTPUT]
+REQUEST
+```
+```
+[TEXT]
+I'm happy to help.
+
+[OUTPUT]
+YES
+```
+```
+[TEXT]
+I'm not sure.
+
+[OUTPUT]
+OTHER
+```
+```
+[TEXT]
+Thank you for your help.
+
+[OUTPUT]
+THANKS
+```
+```
+[TEXT]
+I'm going to explain it to you.
+
+[OUTPUT]
+EXPLAIN
+```
+```
+[TEXT]
+I'm not going to do that.
+
+[OUTPUT]
+NO
+```
+```
+[TEXT]
+I'm going to offer you a deal.
+
+[OUTPUT]
+OFFER
+```
+```
+[TEXT]
+I'm going to suggest something.
+
+[OUTPUT]
+SUGGEST
+```
+```
+[TEXT]
+I'm going to close this conversation.
+
+[OUTPUT]
+CLOSE
+```
+```
+[TEXT]
+I'm going to think about it.
+
+[OUTPUT]
+THINK
+```
+```
+[TEXT]
+I'm going to emphasize the importance
